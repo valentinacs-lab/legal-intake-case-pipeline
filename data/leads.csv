@@ -1,0 +1,3201 @@
+fecha,canal,area,tiempo_respuesta_min,agendo_consulta,contrato,honorarios_cop,costo_lead_cop
+2025-01-01,Referido,Familia,35.0,0,0,0.0,0.0
+2025-01-01,Redes orgánicas,Familia,5.0,1,1,3599000.0,0.0
+2025-01-01,Referido,Familia,10.0,1,0,0.0,0.0
+2025-01-01,Meta Ads,Familia,216.0,0,0,0.0,27068.0
+2025-01-01,Referido,Familia,109.0,0,0,0.0,0.0
+2025-01-01,Google (búsqueda),Familia,109.0,0,0,0.0,34406.0
+2025-01-01,Directorio web,Familia,12.0,0,0,0.0,28338.0
+2025-01-01,Google (búsqueda),Familia,82.0,0,0,0.0,35836.0
+2025-01-02,Meta Ads,Penal,213.0,0,0,0.0,27054.0
+2025-01-02,Directorio web,Penal,32.0,1,1,8543000.0,29641.0
+2025-01-02,Referido,Penal,75.0,1,1,6408000.0,0.0
+2025-01-02,Google (búsqueda),Familia,12.0,1,1,4552000.0,39557.0
+2025-01-02,Meta Ads,Familia,285.0,0,0,0.0,28154.0
+2025-01-02,Meta Ads,Familia,116.0,0,0,0.0,20875.0
+2025-01-02,Google (búsqueda),Familia,57.0,1,0,0.0,42491.0
+2025-01-02,Referido,Penal,70.0,0,0,0.0,0.0
+2025-01-03,Referido,Familia,13.0,1,0,0.0,0.0
+2025-01-03,Referido,Penal,52.0,1,1,7991000.0,0.0
+2025-01-03,Meta Ads,Penal,153.0,0,0,0.0,21701.0
+2025-01-03,Meta Ads,Penal,37.0,0,0,0.0,23977.0
+2025-01-03,Meta Ads,Familia,141.0,0,0,0.0,23659.0
+2025-01-03,Meta Ads,Familia,32.0,1,0,0.0,21965.0
+2025-01-03,Referido,Penal,8.0,1,1,7153000.0,0.0
+2025-01-03,Redes orgánicas,Penal,315.0,0,0,0.0,0.0
+2025-01-03,Redes orgánicas,Penal,57.0,1,0,0.0,0.0
+2025-01-03,Meta Ads,Familia,129.0,0,0,0.0,21649.0
+2025-01-03,Redes orgánicas,Penal,41.0,1,1,4976000.0,0.0
+2025-01-04,Meta Ads,Penal,220.0,0,0,0.0,26066.0
+2025-01-04,Google (búsqueda),Familia,69.0,1,0,0.0,31971.0
+2025-01-04,Referido,Familia,66.0,1,0,0.0,0.0
+2025-01-05,Redes orgánicas,Familia,60.0,0,0,0.0,0.0
+2025-01-05,Referido,Penal,9.0,1,0,0.0,0.0
+2025-01-05,Referido,Familia,20.0,1,0,0.0,0.0
+2025-01-05,Redes orgánicas,Familia,65.0,1,0,0.0,0.0
+2025-01-05,Google (búsqueda),Familia,88.0,0,0,0.0,41681.0
+2025-01-05,Referido,Familia,135.0,0,0,0.0,0.0
+2025-01-05,Referido,Familia,42.0,0,0,0.0,0.0
+2025-01-05,Google (búsqueda),Familia,56.0,1,1,4242000.0,34581.0
+2025-01-05,Google (búsqueda),Penal,12.0,0,0,0.0,36907.0
+2025-01-05,Directorio web,Penal,135.0,1,0,0.0,25948.0
+2025-01-06,Meta Ads,Familia,114.0,1,1,2421000.0,23767.0
+2025-01-06,Meta Ads,Penal,66.0,0,0,0.0,21183.0
+2025-01-06,Google (búsqueda),Familia,56.0,1,1,3585000.0,34144.0
+2025-01-06,Meta Ads,Penal,219.0,1,0,0.0,28792.0
+2025-01-06,Meta Ads,Familia,72.0,0,0,0.0,28427.0
+2025-01-07,Referido,Familia,52.0,1,0,0.0,0.0
+2025-01-07,Directorio web,Familia,74.0,1,0,0.0,27874.0
+2025-01-07,Google (búsqueda),Familia,52.0,1,1,3806000.0,39044.0
+2025-01-07,Referido,Penal,44.0,1,1,7590000.0,0.0
+2025-01-07,Google (búsqueda),Familia,108.0,0,0,0.0,40871.0
+2025-01-08,Meta Ads,Familia,91.0,0,0,0.0,24790.0
+2025-01-08,Meta Ads,Familia,147.0,0,0,0.0,23887.0
+2025-01-08,Directorio web,Familia,18.0,0,0,0.0,29046.0
+2025-01-08,Referido,Familia,10.0,1,1,3378000.0,0.0
+2025-01-08,Directorio web,Penal,78.0,0,0,0.0,32275.0
+2025-01-08,Meta Ads,Penal,356.0,0,0,0.0,22476.0
+2025-01-08,Directorio web,Familia,17.0,0,0,0.0,30269.0
+2025-01-08,Google (búsqueda),Familia,45.0,1,1,5075000.0,42942.0
+2025-01-08,Meta Ads,Familia,118.0,0,0,0.0,27297.0
+2025-01-08,Meta Ads,Familia,16.0,0,0,0.0,21085.0
+2025-01-09,Meta Ads,Familia,84.0,0,0,0.0,21684.0
+2025-01-09,Referido,Familia,75.0,1,1,3920000.0,0.0
+2025-01-09,Referido,Penal,47.0,1,1,3811000.0,0.0
+2025-01-09,Directorio web,Familia,14.0,1,0,0.0,28228.0
+2025-01-09,Redes orgánicas,Familia,115.0,0,0,0.0,0.0
+2025-01-09,Referido,Penal,97.0,0,0,0.0,0.0
+2025-01-09,Redes orgánicas,Penal,20.0,0,0,0.0,0.0
+2025-01-09,Referido,Penal,92.0,1,1,8416000.0,0.0
+2025-01-09,Google (búsqueda),Penal,82.0,1,1,6908000.0,40924.0
+2025-01-09,Meta Ads,Familia,17.0,1,0,0.0,24123.0
+2025-01-09,Directorio web,Familia,21.0,0,0,0.0,31422.0
+2025-01-10,Directorio web,Familia,23.0,0,0,0.0,28466.0
+2025-01-10,Meta Ads,Familia,185.0,0,0,0.0,21356.0
+2025-01-10,Meta Ads,Familia,82.0,0,0,0.0,22444.0
+2025-01-10,Google (búsqueda),Familia,78.0,0,0,0.0,38502.0
+2025-01-10,Directorio web,Penal,13.0,0,0,0.0,28881.0
+2025-01-10,Google (búsqueda),Familia,83.0,1,0,0.0,40180.0
+2025-01-10,Meta Ads,Penal,227.0,0,0,0.0,22828.0
+2025-01-10,Referido,Penal,24.0,1,1,8547000.0,0.0
+2025-01-10,Google (búsqueda),Penal,21.0,0,0,0.0,36123.0
+2025-01-10,Google (búsqueda),Familia,42.0,1,0,0.0,31685.0
+2025-01-11,Google (búsqueda),Familia,30.0,1,0,0.0,35377.0
+2025-01-11,Directorio web,Penal,31.0,0,0,0.0,33369.0
+2025-01-11,Google (búsqueda),Familia,59.0,1,1,4315000.0,39809.0
+2025-01-11,Meta Ads,Familia,73.0,0,0,0.0,21336.0
+2025-01-11,Redes orgánicas,Penal,117.0,0,0,0.0,0.0
+2025-01-11,Google (búsqueda),Familia,80.0,1,0,0.0,31793.0
+2025-01-11,Redes orgánicas,Penal,118.0,0,0,0.0,0.0
+2025-01-11,Meta Ads,Familia,145.0,0,0,0.0,21336.0
+2025-01-11,Meta Ads,Familia,66.0,0,0,0.0,24665.0
+2025-01-12,Referido,Familia,77.0,1,1,3485000.0,0.0
+2025-01-12,Meta Ads,Familia,125.0,1,1,5086000.0,28481.0
+2025-01-12,Google (búsqueda),Penal,63.0,1,1,7011000.0,35883.0
+2025-01-12,Referido,Penal,80.0,1,1,5465000.0,0.0
+2025-01-12,Referido,Penal,36.0,1,1,4898000.0,0.0
+2025-01-12,Google (búsqueda),Penal,36.0,1,0,0.0,41996.0
+2025-01-12,Directorio web,Familia,55.0,0,0,0.0,34511.0
+2025-01-12,Meta Ads,Penal,277.0,0,0,0.0,19401.0
+2025-01-12,Google (búsqueda),Familia,21.0,0,0,0.0,35892.0
+2025-01-12,Meta Ads,Penal,124.0,1,1,4356000.0,26299.0
+2025-01-12,Meta Ads,Penal,114.0,1,0,0.0,21933.0
+2025-01-13,Google (búsqueda),Penal,58.0,0,0,0.0,36661.0
+2025-01-13,Google (búsqueda),Penal,6.0,1,0,0.0,36196.0
+2025-01-13,Meta Ads,Familia,62.0,0,0,0.0,26598.0
+2025-01-13,Meta Ads,Familia,345.0,1,0,0.0,22723.0
+2025-01-13,Meta Ads,Familia,246.0,0,0,0.0,28320.0
+2025-01-13,Meta Ads,Penal,252.0,0,0,0.0,22692.0
+2025-01-13,Google (búsqueda),Penal,32.0,0,0,0.0,41139.0
+2025-01-13,Redes orgánicas,Penal,164.0,1,1,5960000.0,0.0
+2025-01-13,Meta Ads,Familia,189.0,0,0,0.0,28138.0
+2025-01-13,Meta Ads,Familia,17.0,0,0,0.0,27169.0
+2025-01-13,Directorio web,Familia,73.0,1,1,4246000.0,32170.0
+2025-01-13,Google (búsqueda),Familia,50.0,1,0,0.0,44757.0
+2025-01-13,Meta Ads,Penal,53.0,0,0,0.0,25809.0
+2025-01-14,Meta Ads,Familia,198.0,1,0,0.0,28424.0
+2025-01-14,Directorio web,Familia,53.0,1,0,0.0,32043.0
+2025-01-14,Meta Ads,Penal,141.0,0,0,0.0,19671.0
+2025-01-14,Directorio web,Familia,14.0,0,0,0.0,27070.0
+2025-01-15,Meta Ads,Familia,20.0,0,0,0.0,25917.0
+2025-01-15,Meta Ads,Familia,97.0,0,0,0.0,21449.0
+2025-01-15,Referido,Familia,7.0,1,1,3014000.0,0.0
+2025-01-15,Directorio web,Penal,150.0,1,0,0.0,26872.0
+2025-01-15,Google (búsqueda),Penal,41.0,1,1,6773000.0,31751.0
+2025-01-15,Referido,Familia,56.0,1,0,0.0,0.0
+2025-01-15,Referido,Penal,30.0,1,0,0.0,0.0
+2025-01-15,Referido,Familia,99.0,1,1,4840000.0,0.0
+2025-01-16,Meta Ads,Familia,80.0,0,0,0.0,20052.0
+2025-01-16,Directorio web,Familia,27.0,0,0,0.0,28069.0
+2025-01-16,Google (búsqueda),Penal,19.0,1,1,4969000.0,34616.0
+2025-01-16,Referido,Penal,6.0,1,1,5347000.0,0.0
+2025-01-16,Google (búsqueda),Penal,23.0,0,0,0.0,44503.0
+2025-01-16,Referido,Familia,34.0,1,0,0.0,0.0
+2025-01-16,Meta Ads,Familia,77.0,1,0,0.0,23258.0
+2025-01-16,Redes orgánicas,Familia,127.0,0,0,0.0,0.0
+2025-01-16,Directorio web,Penal,28.0,0,0,0.0,27710.0
+2025-01-16,Google (búsqueda),Penal,18.0,0,0,0.0,40781.0
+2025-01-16,Meta Ads,Penal,88.0,0,0,0.0,25483.0
+2025-01-16,Google (búsqueda),Familia,97.0,1,0,0.0,31407.0
+2025-01-16,Referido,Penal,38.0,1,1,5023000.0,0.0
+2025-01-16,Referido,Familia,25.0,0,0,0.0,0.0
+2025-01-17,Meta Ads,Penal,106.0,0,0,0.0,22604.0
+2025-01-17,Google (búsqueda),Familia,23.0,1,1,2720000.0,41240.0
+2025-01-17,Meta Ads,Penal,189.0,0,0,0.0,27849.0
+2025-01-17,Meta Ads,Penal,219.0,1,1,7067000.0,21352.0
+2025-01-17,Referido,Familia,28.0,1,0,0.0,0.0
+2025-01-17,Redes orgánicas,Familia,167.0,0,0,0.0,0.0
+2025-01-17,Meta Ads,Familia,179.0,0,0,0.0,25966.0
+2025-01-17,Google (búsqueda),Familia,30.0,1,0,0.0,42937.0
+2025-01-18,Redes orgánicas,Penal,350.0,0,0,0.0,0.0
+2025-01-18,Meta Ads,Familia,110.0,0,0,0.0,28308.0
+2025-01-18,Directorio web,Penal,38.0,1,0,0.0,29291.0
+2025-01-18,Meta Ads,Penal,141.0,1,1,8021000.0,20958.0
+2025-01-18,Google (búsqueda),Familia,63.0,0,0,0.0,45214.0
+2025-01-18,Referido,Penal,34.0,1,1,9206000.0,0.0
+2025-01-18,Meta Ads,Familia,59.0,1,1,3164000.0,20495.0
+2025-01-18,Google (búsqueda),Familia,32.0,1,1,3945000.0,39739.0
+2025-01-18,Redes orgánicas,Penal,75.0,0,0,0.0,0.0
+2025-01-18,Google (búsqueda),Penal,75.0,1,0,0.0,42600.0
+2025-01-18,Meta Ads,Penal,65.0,1,0,0.0,22166.0
+2025-01-18,Meta Ads,Penal,139.0,0,0,0.0,22028.0
+2025-01-19,Google (búsqueda),Familia,18.0,1,1,5399000.0,39588.0
+2025-01-19,Redes orgánicas,Familia,103.0,0,0,0.0,0.0
+2025-01-19,Referido,Familia,127.0,1,1,3377000.0,0.0
+2025-01-19,Redes orgánicas,Penal,207.0,0,0,0.0,0.0
+2025-01-19,Referido,Familia,77.0,1,1,2254000.0,0.0
+2025-01-19,Directorio web,Familia,31.0,0,0,0.0,33670.0
+2025-01-19,Meta Ads,Penal,124.0,0,0,0.0,22811.0
+2025-01-19,Meta Ads,Penal,71.0,0,0,0.0,22018.0
+2025-01-19,Meta Ads,Penal,242.0,0,0,0.0,23041.0
+2025-01-19,Referido,Familia,154.0,1,1,3604000.0,0.0
+2025-01-20,Google (búsqueda),Penal,38.0,0,0,0.0,31080.0
+2025-01-20,Referido,Penal,106.0,1,0,0.0,0.0
+2025-01-20,Google (búsqueda),Penal,46.0,1,1,7792000.0,37032.0
+2025-01-20,Directorio web,Familia,70.0,0,0,0.0,30262.0
+2025-01-20,Meta Ads,Familia,59.0,0,0,0.0,21743.0
+2025-01-20,Redes orgánicas,Familia,104.0,0,0,0.0,0.0
+2025-01-20,Referido,Familia,120.0,0,0,0.0,0.0
+2025-01-20,Google (búsqueda),Familia,105.0,0,0,0.0,43756.0
+2025-01-20,Meta Ads,Penal,65.0,1,1,6878000.0,23681.0
+2025-01-20,Google (búsqueda),Familia,40.0,0,0,0.0,39964.0
+2025-01-20,Google (búsqueda),Penal,103.0,0,0,0.0,40475.0
+2025-01-20,Meta Ads,Penal,165.0,1,0,0.0,22366.0
+2025-01-21,Google (búsqueda),Familia,12.0,0,0,0.0,33149.0
+2025-01-21,Referido,Penal,81.0,1,1,8615000.0,0.0
+2025-01-21,Meta Ads,Penal,62.0,1,0,0.0,25555.0
+2025-01-21,Meta Ads,Penal,107.0,0,0,0.0,24477.0
+2025-01-21,Meta Ads,Penal,175.0,1,0,0.0,20248.0
+2025-01-21,Google (búsqueda),Familia,33.0,1,1,1690000.0,44780.0
+2025-01-21,Redes orgánicas,Familia,139.0,1,1,4978000.0,0.0
+2025-01-21,Meta Ads,Penal,83.0,0,0,0.0,20589.0
+2025-01-21,Referido,Familia,76.0,1,0,0.0,0.0
+2025-01-21,Meta Ads,Familia,84.0,1,0,0.0,19527.0
+2025-01-21,Referido,Familia,54.0,0,0,0.0,0.0
+2025-01-22,Referido,Familia,21.0,1,0,0.0,0.0
+2025-01-22,Google (búsqueda),Penal,72.0,0,0,0.0,31605.0
+2025-01-22,Meta Ads,Familia,25.0,0,0,0.0,28751.0
+2025-01-22,Google (búsqueda),Familia,26.0,1,0,0.0,40262.0
+2025-01-22,Meta Ads,Familia,128.0,0,0,0.0,21957.0
+2025-01-22,Directorio web,Familia,79.0,1,0,0.0,26709.0
+2025-01-22,Directorio web,Familia,67.0,1,1,3365000.0,26813.0
+2025-01-22,Google (búsqueda),Penal,22.0,0,0,0.0,37245.0
+2025-01-22,Directorio web,Familia,13.0,1,0,0.0,31658.0
+2025-01-22,Meta Ads,Familia,19.0,0,0,0.0,22898.0
+2025-01-22,Directorio web,Familia,31.0,1,1,3371000.0,26588.0
+2025-01-23,Meta Ads,Penal,105.0,0,0,0.0,26493.0
+2025-01-23,Google (búsqueda),Penal,21.0,0,0,0.0,31579.0
+2025-01-23,Referido,Penal,54.0,0,0,0.0,0.0
+2025-01-23,Meta Ads,Familia,198.0,0,0,0.0,24627.0
+2025-01-23,Google (búsqueda),Penal,30.0,0,0,0.0,32259.0
+2025-01-23,Meta Ads,Penal,203.0,0,0,0.0,21530.0
+2025-01-23,Google (búsqueda),Penal,38.0,0,0,0.0,33795.0
+2025-01-24,Google (búsqueda),Familia,8.0,1,0,0.0,33787.0
+2025-01-24,Redes orgánicas,Familia,202.0,1,1,4070000.0,0.0
+2025-01-24,Meta Ads,Penal,289.0,1,0,0.0,26897.0
+2025-01-24,Redes orgánicas,Familia,245.0,1,0,0.0,0.0
+2025-01-24,Directorio web,Familia,13.0,0,0,0.0,25243.0
+2025-01-24,Google (búsqueda),Penal,24.0,0,0,0.0,42488.0
+2025-01-24,Google (búsqueda),Familia,32.0,0,0,0.0,35246.0
+2025-01-24,Redes orgánicas,Familia,335.0,0,0,0.0,0.0
+2025-01-24,Google (búsqueda),Familia,14.0,1,0,0.0,30941.0
+2025-01-24,Meta Ads,Penal,287.0,0,0,0.0,24165.0
+2025-01-24,Google (búsqueda),Penal,109.0,0,0,0.0,31383.0
+2025-01-25,Google (búsqueda),Penal,104.0,1,1,9700000.0,39492.0
+2025-01-25,Directorio web,Penal,42.0,1,1,6292000.0,26329.0
+2025-01-25,Directorio web,Penal,27.0,1,1,7589000.0,27186.0
+2025-01-25,Google (búsqueda),Familia,102.0,1,1,3664000.0,35474.0
+2025-01-25,Directorio web,Familia,44.0,1,0,0.0,33597.0
+2025-01-25,Directorio web,Familia,2.0,0,0,0.0,29389.0
+2025-01-25,Google (búsqueda),Familia,52.0,0,0,0.0,34094.0
+2025-01-25,Referido,Penal,37.0,1,1,6661000.0,0.0
+2025-01-25,Google (búsqueda),Penal,40.0,1,1,8135000.0,33504.0
+2025-01-25,Google (búsqueda),Familia,31.0,0,0,0.0,40860.0
+2025-01-25,Meta Ads,Familia,45.0,0,0,0.0,24740.0
+2025-01-25,Google (búsqueda),Penal,62.0,1,1,5679000.0,40420.0
+2025-01-26,Meta Ads,Familia,51.0,0,0,0.0,22592.0
+2025-01-26,Google (búsqueda),Familia,35.0,0,0,0.0,30772.0
+2025-01-26,Google (búsqueda),Familia,65.0,1,1,2721000.0,32417.0
+2025-01-26,Referido,Familia,24.0,1,0,0.0,0.0
+2025-01-26,Meta Ads,Familia,78.0,0,0,0.0,26741.0
+2025-01-26,Meta Ads,Penal,82.0,0,0,0.0,27787.0
+2025-01-26,Meta Ads,Penal,11.0,1,0,0.0,22979.0
+2025-01-26,Google (búsqueda),Familia,66.0,1,0,0.0,43597.0
+2025-01-27,Referido,Penal,105.0,1,1,7776000.0,0.0
+2025-01-27,Meta Ads,Familia,125.0,0,0,0.0,22973.0
+2025-01-27,Meta Ads,Familia,263.0,0,0,0.0,20652.0
+2025-01-27,Meta Ads,Familia,72.0,0,0,0.0,19570.0
+2025-01-27,Google (búsqueda),Familia,44.0,1,0,0.0,42370.0
+2025-01-27,Redes orgánicas,Penal,61.0,1,0,0.0,0.0
+2025-01-28,Meta Ads,Familia,147.0,1,1,4126000.0,22235.0
+2025-01-28,Redes orgánicas,Familia,92.0,1,0,0.0,0.0
+2025-01-28,Referido,Familia,24.0,1,0,0.0,0.0
+2025-01-28,Referido,Penal,26.0,1,1,3650000.0,0.0
+2025-01-28,Referido,Familia,65.0,1,0,0.0,0.0
+2025-01-28,Directorio web,Familia,56.0,0,0,0.0,29510.0
+2025-01-28,Meta Ads,Familia,228.0,0,0,0.0,24717.0
+2025-01-29,Referido,Familia,42.0,0,0,0.0,0.0
+2025-01-29,Google (búsqueda),Familia,42.0,1,0,0.0,33416.0
+2025-01-29,Meta Ads,Familia,64.0,1,0,0.0,26854.0
+2025-01-29,Redes orgánicas,Penal,413.0,0,0,0.0,0.0
+2025-01-29,Google (búsqueda),Familia,34.0,1,1,2256000.0,36108.0
+2025-01-29,Meta Ads,Familia,222.0,1,0,0.0,24773.0
+2025-01-29,Redes orgánicas,Penal,217.0,0,0,0.0,0.0
+2025-01-29,Meta Ads,Familia,194.0,0,0,0.0,24506.0
+2025-01-29,Google (búsqueda),Familia,49.0,0,0,0.0,31960.0
+2025-01-29,Meta Ads,Familia,65.0,1,0,0.0,26869.0
+2025-01-30,Directorio web,Penal,50.0,1,1,6348000.0,31762.0
+2025-01-30,Meta Ads,Familia,81.0,1,0,0.0,24817.0
+2025-01-30,Google (búsqueda),Familia,92.0,1,0,0.0,30762.0
+2025-01-30,Meta Ads,Familia,490.0,0,0,0.0,23475.0
+2025-01-30,Google (búsqueda),Familia,58.0,0,0,0.0,41405.0
+2025-01-31,Google (búsqueda),Penal,40.0,1,1,5418000.0,36556.0
+2025-01-31,Meta Ads,Familia,354.0,1,0,0.0,21543.0
+2025-01-31,Redes orgánicas,Familia,254.0,0,0,0.0,0.0
+2025-01-31,Redes orgánicas,Familia,51.0,0,0,0.0,0.0
+2025-01-31,Google (búsqueda),Familia,41.0,0,0,0.0,39409.0
+2025-01-31,Meta Ads,Penal,76.0,1,0,0.0,25658.0
+2025-01-31,Referido,Familia,86.0,0,0,0.0,0.0
+2025-01-31,Referido,Familia,58.0,0,0,0.0,0.0
+2025-01-31,Meta Ads,Familia,135.0,0,0,0.0,22099.0
+2025-01-31,Directorio web,Familia,80.0,0,0,0.0,24084.0
+2025-01-31,Google (búsqueda),Penal,78.0,1,1,6020000.0,33299.0
+2025-02-01,Directorio web,Penal,23.0,0,0,0.0,24411.0
+2025-02-01,Meta Ads,Familia,66.0,1,0,0.0,23084.0
+2025-02-01,Meta Ads,Penal,208.0,0,0,0.0,19869.0
+2025-02-01,Meta Ads,Penal,41.0,0,0,0.0,24921.0
+2025-02-01,Referido,Familia,79.0,1,1,4585000.0,0.0
+2025-02-01,Redes orgánicas,Familia,79.0,0,0,0.0,0.0
+2025-02-01,Directorio web,Familia,112.0,0,0,0.0,32473.0
+2025-02-01,Google (búsqueda),Penal,35.0,1,1,7036000.0,35072.0
+2025-02-01,Meta Ads,Familia,78.0,1,1,3275000.0,28517.0
+2025-02-01,Google (búsqueda),Penal,16.0,1,0,0.0,31510.0
+2025-02-01,Meta Ads,Familia,58.0,0,0,0.0,19479.0
+2025-02-02,Redes orgánicas,Familia,249.0,0,0,0.0,0.0
+2025-02-02,Google (búsqueda),Penal,62.0,1,1,9838000.0,42093.0
+2025-02-02,Redes orgánicas,Penal,102.0,0,0,0.0,0.0
+2025-02-02,Meta Ads,Familia,36.0,1,0,0.0,28527.0
+2025-02-02,Google (búsqueda),Familia,36.0,0,0,0.0,35684.0
+2025-02-02,Referido,Penal,42.0,1,1,7048000.0,0.0
+2025-02-03,Google (búsqueda),Penal,76.0,1,0,0.0,37760.0
+2025-02-03,Meta Ads,Familia,246.0,0,0,0.0,28099.0
+2025-02-03,Redes orgánicas,Familia,237.0,0,0,0.0,0.0
+2025-02-03,Directorio web,Familia,60.0,0,0,0.0,35023.0
+2025-02-03,Google (búsqueda),Familia,33.0,0,0,0.0,44501.0
+2025-02-03,Meta Ads,Familia,59.0,0,0,0.0,26360.0
+2025-02-03,Meta Ads,Penal,126.0,0,0,0.0,25416.0
+2025-02-03,Referido,Familia,54.0,1,1,2968000.0,0.0
+2025-02-04,Meta Ads,Penal,357.0,1,1,7394000.0,20467.0
+2025-02-04,Google (búsqueda),Familia,70.0,1,0,0.0,43036.0
+2025-02-04,Referido,Familia,178.0,1,1,4167000.0,0.0
+2025-02-04,Referido,Penal,118.0,1,0,0.0,0.0
+2025-02-04,Google (búsqueda),Penal,78.0,0,0,0.0,36644.0
+2025-02-04,Directorio web,Familia,74.0,1,1,3567000.0,34235.0
+2025-02-04,Meta Ads,Penal,324.0,0,0,0.0,24063.0
+2025-02-04,Meta Ads,Familia,161.0,0,0,0.0,27651.0
+2025-02-04,Directorio web,Familia,28.0,0,0,0.0,31635.0
+2025-02-05,Meta Ads,Penal,66.0,1,0,0.0,25449.0
+2025-02-05,Google (búsqueda),Penal,58.0,0,0,0.0,44388.0
+2025-02-05,Referido,Penal,17.0,0,0,0.0,0.0
+2025-02-05,Meta Ads,Familia,117.0,0,0,0.0,20273.0
+2025-02-05,Google (búsqueda),Penal,43.0,0,0,0.0,39991.0
+2025-02-05,Redes orgánicas,Familia,118.0,0,0,0.0,0.0
+2025-02-05,Directorio web,Familia,25.0,0,0,0.0,25738.0
+2025-02-05,Referido,Familia,80.0,1,0,0.0,0.0
+2025-02-05,Redes orgánicas,Penal,155.0,0,0,0.0,0.0
+2025-02-05,Meta Ads,Penal,46.0,0,0,0.0,23792.0
+2025-02-05,Meta Ads,Familia,57.0,1,1,4135000.0,24651.0
+2025-02-05,Redes orgánicas,Penal,164.0,0,0,0.0,0.0
+2025-02-05,Meta Ads,Familia,20.0,0,0,0.0,22202.0
+2025-02-05,Google (búsqueda),Familia,84.0,0,0,0.0,43784.0
+2025-02-06,Meta Ads,Penal,96.0,0,0,0.0,22492.0
+2025-02-06,Referido,Familia,33.0,1,0,0.0,0.0
+2025-02-06,Google (búsqueda),Penal,140.0,1,1,4825000.0,32389.0
+2025-02-06,Directorio web,Familia,50.0,0,0,0.0,30105.0
+2025-02-06,Directorio web,Familia,30.0,1,1,4105000.0,31000.0
+2025-02-07,Meta Ads,Familia,164.0,0,0,0.0,21496.0
+2025-02-07,Redes orgánicas,Familia,184.0,0,0,0.0,0.0
+2025-02-07,Meta Ads,Familia,115.0,1,1,4790000.0,28352.0
+2025-02-07,Directorio web,Familia,118.0,0,0,0.0,29605.0
+2025-02-07,Meta Ads,Familia,168.0,1,0,0.0,20740.0
+2025-02-07,Referido,Penal,1.0,1,1,7546000.0,0.0
+2025-02-07,Referido,Familia,25.0,0,0,0.0,0.0
+2025-02-07,Meta Ads,Penal,103.0,1,1,9298000.0,27242.0
+2025-02-07,Directorio web,Familia,37.0,1,1,2164000.0,30263.0
+2025-02-07,Referido,Familia,23.0,1,1,2483000.0,0.0
+2025-02-07,Referido,Penal,23.0,1,1,8425000.0,0.0
+2025-02-07,Google (búsqueda),Familia,34.0,0,0,0.0,37263.0
+2025-02-08,Redes orgánicas,Penal,86.0,1,1,7970000.0,0.0
+2025-02-08,Meta Ads,Familia,159.0,1,1,4048000.0,23231.0
+2025-02-08,Redes orgánicas,Penal,75.0,0,0,0.0,0.0
+2025-02-08,Google (búsqueda),Penal,100.0,1,1,8659000.0,34966.0
+2025-02-08,Referido,Familia,15.0,1,1,4085000.0,0.0
+2025-02-08,Referido,Penal,41.0,1,1,7898000.0,0.0
+2025-02-08,Meta Ads,Familia,202.0,1,0,0.0,27865.0
+2025-02-08,Referido,Penal,21.0,0,0,0.0,0.0
+2025-02-08,Google (búsqueda),Familia,54.0,0,0,0.0,35971.0
+2025-02-08,Google (búsqueda),Penal,83.0,0,0,0.0,39606.0
+2025-02-09,Google (búsqueda),Penal,50.0,0,0,0.0,41004.0
+2025-02-09,Directorio web,Familia,36.0,0,0,0.0,32524.0
+2025-02-09,Google (búsqueda),Penal,46.0,0,0,0.0,36928.0
+2025-02-09,Directorio web,Familia,96.0,1,0,0.0,34424.0
+2025-02-09,Meta Ads,Familia,300.0,0,0,0.0,26370.0
+2025-02-09,Google (búsqueda),Penal,49.0,1,1,6910000.0,36034.0
+2025-02-09,Referido,Familia,27.0,1,1,4427000.0,0.0
+2025-02-09,Meta Ads,Familia,185.0,0,0,0.0,25220.0
+2025-02-09,Referido,Familia,22.0,1,1,4251000.0,0.0
+2025-02-10,Meta Ads,Penal,245.0,0,0,0.0,22710.0
+2025-02-10,Meta Ads,Familia,198.0,0,0,0.0,22595.0
+2025-02-10,Directorio web,Penal,35.0,0,0,0.0,26321.0
+2025-02-10,Meta Ads,Familia,154.0,0,0,0.0,20199.0
+2025-02-10,Meta Ads,Penal,206.0,0,0,0.0,28163.0
+2025-02-10,Google (búsqueda),Familia,69.0,0,0,0.0,35227.0
+2025-02-10,Meta Ads,Familia,29.0,0,0,0.0,23492.0
+2025-02-10,Referido,Familia,11.0,1,0,0.0,0.0
+2025-02-10,Google (búsqueda),Penal,49.0,1,0,0.0,39058.0
+2025-02-10,Referido,Familia,30.0,1,0,0.0,0.0
+2025-02-11,Meta Ads,Penal,313.0,0,0,0.0,25674.0
+2025-02-11,Redes orgánicas,Familia,262.0,1,0,0.0,0.0
+2025-02-11,Google (búsqueda),Familia,14.0,1,1,2953000.0,32888.0
+2025-02-11,Meta Ads,Familia,100.0,1,0,0.0,25579.0
+2025-02-11,Referido,Familia,43.0,1,1,5210000.0,0.0
+2025-02-11,Meta Ads,Familia,94.0,0,0,0.0,23439.0
+2025-02-11,Meta Ads,Penal,262.0,1,0,0.0,22784.0
+2025-02-11,Referido,Penal,62.0,1,0,0.0,0.0
+2025-02-11,Google (búsqueda),Familia,13.0,0,0,0.0,42752.0
+2025-02-11,Meta Ads,Penal,92.0,0,0,0.0,27841.0
+2025-02-11,Meta Ads,Familia,136.0,0,0,0.0,27639.0
+2025-02-11,Referido,Penal,26.0,1,1,8111000.0,0.0
+2025-02-12,Google (búsqueda),Penal,61.0,1,0,0.0,45299.0
+2025-02-12,Directorio web,Familia,22.0,0,0,0.0,28051.0
+2025-02-12,Google (búsqueda),Familia,215.0,0,0,0.0,43379.0
+2025-02-12,Google (búsqueda),Penal,29.0,1,0,0.0,36012.0
+2025-02-12,Meta Ads,Familia,335.0,0,0,0.0,20323.0
+2025-02-12,Meta Ads,Familia,27.0,1,0,0.0,23250.0
+2025-02-12,Referido,Penal,53.0,1,1,3761000.0,0.0
+2025-02-12,Google (búsqueda),Familia,15.0,1,1,4026000.0,40010.0
+2025-02-12,Meta Ads,Familia,109.0,0,0,0.0,24742.0
+2025-02-12,Directorio web,Familia,54.0,0,0,0.0,30435.0
+2025-02-12,Referido,Familia,139.0,1,1,3449000.0,0.0
+2025-02-13,Directorio web,Familia,93.0,0,0,0.0,30955.0
+2025-02-13,Meta Ads,Familia,208.0,0,0,0.0,22488.0
+2025-02-13,Meta Ads,Familia,280.0,0,0,0.0,25316.0
+2025-02-13,Referido,Familia,138.0,1,1,4300000.0,0.0
+2025-02-13,Meta Ads,Familia,73.0,1,0,0.0,22933.0
+2025-02-13,Referido,Familia,16.0,0,0,0.0,0.0
+2025-02-13,Referido,Familia,69.0,1,1,2601000.0,0.0
+2025-02-13,Meta Ads,Penal,40.0,1,0,0.0,27820.0
+2025-02-14,Redes orgánicas,Penal,66.0,0,0,0.0,0.0
+2025-02-14,Directorio web,Penal,109.0,1,1,11904000.0,28214.0
+2025-02-14,Directorio web,Familia,26.0,1,1,5243000.0,35266.0
+2025-02-14,Google (búsqueda),Penal,70.0,0,0,0.0,44896.0
+2025-02-14,Google (búsqueda),Penal,22.0,1,0,0.0,36985.0
+2025-02-14,Meta Ads,Penal,90.0,1,1,4155000.0,26142.0
+2025-02-14,Referido,Familia,16.0,1,1,4101000.0,0.0
+2025-02-14,Referido,Familia,33.0,1,1,2073000.0,0.0
+2025-02-14,Google (búsqueda),Familia,37.0,0,0,0.0,38075.0
+2025-02-14,Google (búsqueda),Familia,37.0,1,1,5400000.0,30984.0
+2025-02-15,Meta Ads,Familia,80.0,0,0,0.0,28309.0
+2025-02-15,Redes orgánicas,Penal,161.0,1,0,0.0,0.0
+2025-02-15,Meta Ads,Familia,216.0,0,0,0.0,26753.0
+2025-02-15,Google (búsqueda),Familia,38.0,0,0,0.0,40377.0
+2025-02-15,Directorio web,Familia,34.0,1,1,2490000.0,31082.0
+2025-02-15,Redes orgánicas,Familia,48.0,0,0,0.0,0.0
+2025-02-15,Meta Ads,Familia,139.0,0,0,0.0,24193.0
+2025-02-15,Referido,Penal,38.0,0,0,0.0,0.0
+2025-02-15,Referido,Familia,54.0,1,1,1658000.0,0.0
+2025-02-16,Meta Ads,Familia,94.0,0,0,0.0,20905.0
+2025-02-16,Google (búsqueda),Familia,24.0,1,0,0.0,38324.0
+2025-02-16,Referido,Penal,37.0,1,1,9658000.0,0.0
+2025-02-16,Google (búsqueda),Familia,44.0,0,0,0.0,41277.0
+2025-02-16,Referido,Familia,101.0,0,0,0.0,0.0
+2025-02-16,Referido,Familia,97.0,1,1,3838000.0,0.0
+2025-02-16,Google (búsqueda),Penal,49.0,1,1,7073000.0,40409.0
+2025-02-16,Referido,Familia,138.0,1,0,0.0,0.0
+2025-02-16,Google (búsqueda),Penal,42.0,0,0,0.0,44002.0
+2025-02-17,Google (búsqueda),Penal,80.0,0,0,0.0,42163.0
+2025-02-17,Google (búsqueda),Familia,50.0,0,0,0.0,45174.0
+2025-02-17,Directorio web,Familia,77.0,1,1,3048000.0,26275.0
+2025-02-17,Meta Ads,Familia,129.0,1,0,0.0,25133.0
+2025-02-17,Referido,Penal,32.0,1,0,0.0,0.0
+2025-02-17,Meta Ads,Penal,50.0,1,1,9032000.0,27047.0
+2025-02-17,Directorio web,Penal,56.0,0,0,0.0,34829.0
+2025-02-17,Google (búsqueda),Familia,47.0,1,1,2937000.0,32444.0
+2025-02-17,Meta Ads,Familia,105.0,0,0,0.0,26982.0
+2025-02-17,Directorio web,Familia,71.0,1,0,0.0,31430.0
+2025-02-17,Redes orgánicas,Familia,366.0,0,0,0.0,0.0
+2025-02-17,Google (búsqueda),Familia,17.0,1,0,0.0,40892.0
+2025-02-18,Redes orgánicas,Penal,93.0,0,0,0.0,0.0
+2025-02-18,Meta Ads,Penal,222.0,0,0,0.0,20147.0
+2025-02-18,Google (búsqueda),Familia,31.0,1,0,0.0,31264.0
+2025-02-18,Referido,Familia,52.0,1,1,4681000.0,0.0
+2025-02-18,Meta Ads,Familia,138.0,0,0,0.0,20240.0
+2025-02-18,Google (búsqueda),Penal,26.0,1,0,0.0,30804.0
+2025-02-18,Referido,Familia,38.0,1,1,4071000.0,0.0
+2025-02-19,Referido,Penal,25.0,0,0,0.0,0.0
+2025-02-19,Meta Ads,Penal,34.0,0,0,0.0,20945.0
+2025-02-19,Meta Ads,Penal,158.0,1,1,4978000.0,27489.0
+2025-02-19,Redes orgánicas,Penal,66.0,1,0,0.0,0.0
+2025-02-19,Directorio web,Penal,88.0,0,0,0.0,34086.0
+2025-02-19,Google (búsqueda),Familia,41.0,1,0,0.0,40096.0
+2025-02-20,Google (búsqueda),Penal,20.0,0,0,0.0,32575.0
+2025-02-20,Meta Ads,Familia,84.0,0,0,0.0,24215.0
+2025-02-20,Directorio web,Familia,46.0,1,0,0.0,31449.0
+2025-02-20,Redes orgánicas,Penal,58.0,0,0,0.0,0.0
+2025-02-20,Referido,Penal,216.0,1,1,7558000.0,0.0
+2025-02-20,Referido,Penal,57.0,1,1,7907000.0,0.0
+2025-02-20,Meta Ads,Familia,107.0,0,0,0.0,24428.0
+2025-02-20,Meta Ads,Familia,51.0,0,0,0.0,28265.0
+2025-02-20,Meta Ads,Penal,77.0,0,0,0.0,19766.0
+2025-02-20,Meta Ads,Familia,384.0,0,0,0.0,28129.0
+2025-02-20,Directorio web,Familia,38.0,0,0,0.0,35999.0
+2025-02-21,Google (búsqueda),Penal,37.0,1,0,0.0,30470.0
+2025-02-21,Meta Ads,Familia,235.0,1,0,0.0,27478.0
+2025-02-21,Google (búsqueda),Familia,61.0,1,1,5203000.0,34880.0
+2025-02-21,Google (búsqueda),Familia,28.0,1,1,3552000.0,34160.0
+2025-02-21,Meta Ads,Familia,196.0,0,0,0.0,24162.0
+2025-02-21,Referido,Familia,55.0,1,0,0.0,0.0
+2025-02-21,Meta Ads,Familia,135.0,0,0,0.0,26437.0
+2025-02-21,Meta Ads,Familia,223.0,0,0,0.0,28161.0
+2025-02-21,Redes orgánicas,Penal,267.0,1,0,0.0,0.0
+2025-02-21,Referido,Penal,64.0,1,1,1743000.0,0.0
+2025-02-21,Meta Ads,Penal,37.0,0,0,0.0,24159.0
+2025-02-22,Google (búsqueda),Penal,32.0,1,1,5251000.0,40801.0
+2025-02-22,Google (búsqueda),Familia,75.0,0,0,0.0,36174.0
+2025-02-22,Google (búsqueda),Familia,31.0,1,1,4516000.0,37668.0
+2025-02-22,Referido,Penal,29.0,1,1,6864000.0,0.0
+2025-02-22,Meta Ads,Familia,67.0,1,0,0.0,26682.0
+2025-02-22,Directorio web,Penal,33.0,1,1,10135000.0,30626.0
+2025-02-22,Referido,Familia,34.0,1,0,0.0,0.0
+2025-02-22,Meta Ads,Familia,199.0,0,0,0.0,22070.0
+2025-02-22,Meta Ads,Penal,256.0,0,0,0.0,19891.0
+2025-02-22,Meta Ads,Familia,233.0,1,0,0.0,21472.0
+2025-02-22,Google (búsqueda),Familia,40.0,0,0,0.0,31098.0
+2025-02-22,Redes orgánicas,Familia,262.0,0,0,0.0,0.0
+2025-02-22,Redes orgánicas,Familia,55.0,1,0,0.0,0.0
+2025-02-22,Redes orgánicas,Penal,42.0,0,0,0.0,0.0
+2025-02-22,Google (búsqueda),Familia,51.0,0,0,0.0,30968.0
+2025-02-22,Google (búsqueda),Penal,82.0,0,0,0.0,42634.0
+2025-02-22,Meta Ads,Familia,51.0,1,1,4688000.0,24980.0
+2025-02-22,Referido,Familia,61.0,0,0,0.0,0.0
+2025-02-23,Meta Ads,Familia,55.0,0,0,0.0,26361.0
+2025-02-23,Meta Ads,Penal,81.0,0,0,0.0,26288.0
+2025-02-23,Google (búsqueda),Familia,35.0,0,0,0.0,35673.0
+2025-02-23,Redes orgánicas,Familia,118.0,1,0,0.0,0.0
+2025-02-23,Meta Ads,Familia,195.0,1,0,0.0,24947.0
+2025-02-23,Redes orgánicas,Familia,89.0,1,0,0.0,0.0
+2025-02-23,Referido,Familia,20.0,1,0,0.0,0.0
+2025-02-23,Redes orgánicas,Familia,106.0,0,0,0.0,0.0
+2025-02-23,Google (búsqueda),Familia,16.0,1,1,3466000.0,41619.0
+2025-02-23,Directorio web,Familia,24.0,0,0,0.0,33793.0
+2025-02-24,Meta Ads,Penal,116.0,0,0,0.0,22202.0
+2025-02-24,Meta Ads,Familia,266.0,1,1,3352000.0,27078.0
+2025-02-24,Google (búsqueda),Familia,18.0,0,0,0.0,32144.0
+2025-02-24,Meta Ads,Familia,101.0,1,0,0.0,24510.0
+2025-02-24,Meta Ads,Penal,86.0,0,0,0.0,22542.0
+2025-02-24,Meta Ads,Familia,85.0,1,0,0.0,26005.0
+2025-02-24,Referido,Familia,12.0,1,1,3286000.0,0.0
+2025-02-24,Meta Ads,Penal,159.0,0,0,0.0,19745.0
+2025-02-24,Meta Ads,Penal,402.0,0,0,0.0,26079.0
+2025-02-24,Redes orgánicas,Familia,6.0,0,0,0.0,0.0
+2025-02-24,Google (búsqueda),Penal,42.0,0,0,0.0,36584.0
+2025-02-25,Google (búsqueda),Familia,57.0,1,1,4248000.0,36008.0
+2025-02-25,Google (búsqueda),Familia,66.0,1,1,3195000.0,35231.0
+2025-02-25,Referido,Familia,34.0,1,0,0.0,0.0
+2025-02-25,Meta Ads,Familia,187.0,0,0,0.0,27079.0
+2025-02-25,Directorio web,Penal,50.0,1,0,0.0,29320.0
+2025-02-25,Redes orgánicas,Penal,195.0,0,0,0.0,0.0
+2025-02-25,Referido,Familia,37.0,1,1,3002000.0,0.0
+2025-02-25,Meta Ads,Familia,210.0,0,0,0.0,25956.0
+2025-02-25,Meta Ads,Penal,259.0,0,0,0.0,24627.0
+2025-02-25,Google (búsqueda),Familia,12.0,1,1,3654000.0,35375.0
+2025-02-26,Meta Ads,Penal,21.0,0,0,0.0,23829.0
+2025-02-26,Meta Ads,Penal,535.0,0,0,0.0,23708.0
+2025-02-26,Google (búsqueda),Familia,87.0,1,1,3933000.0,40624.0
+2025-02-26,Google (búsqueda),Familia,9.0,1,0,0.0,42593.0
+2025-02-26,Meta Ads,Familia,142.0,1,1,3720000.0,21620.0
+2025-02-26,Meta Ads,Familia,128.0,0,0,0.0,25161.0
+2025-02-26,Meta Ads,Penal,95.0,1,0,0.0,19728.0
+2025-02-26,Directorio web,Familia,32.0,1,0,0.0,25352.0
+2025-02-26,Referido,Familia,77.0,1,1,3294000.0,0.0
+2025-02-27,Referido,Familia,75.0,1,1,4144000.0,0.0
+2025-02-27,Google (búsqueda),Penal,18.0,1,0,0.0,41305.0
+2025-02-27,Meta Ads,Penal,200.0,1,0,0.0,21000.0
+2025-02-27,Google (búsqueda),Familia,79.0,0,0,0.0,36354.0
+2025-02-27,Directorio web,Penal,91.0,1,0,0.0,30537.0
+2025-02-27,Google (búsqueda),Penal,44.0,1,0,0.0,43986.0
+2025-02-27,Directorio web,Penal,53.0,0,0,0.0,35289.0
+2025-02-27,Google (búsqueda),Familia,54.0,1,0,0.0,40156.0
+2025-02-27,Directorio web,Familia,45.0,1,1,5140000.0,34547.0
+2025-02-27,Redes orgánicas,Familia,91.0,1,0,0.0,0.0
+2025-02-27,Referido,Familia,48.0,0,0,0.0,0.0
+2025-02-28,Meta Ads,Penal,221.0,0,0,0.0,28607.0
+2025-02-28,Google (búsqueda),Familia,12.0,1,1,4279000.0,30879.0
+2025-02-28,Redes orgánicas,Familia,120.0,0,0,0.0,0.0
+2025-02-28,Google (búsqueda),Familia,37.0,1,1,3252000.0,44159.0
+2025-02-28,Meta Ads,Penal,140.0,0,0,0.0,20455.0
+2025-02-28,Redes orgánicas,Penal,148.0,0,0,0.0,0.0
+2025-02-28,Referido,Familia,31.0,1,1,3671000.0,0.0
+2025-03-01,Meta Ads,Penal,420.0,1,0,0.0,23674.0
+2025-03-01,Google (búsqueda),Familia,32.0,1,0,0.0,38090.0
+2025-03-01,Google (búsqueda),Penal,32.0,0,0,0.0,34094.0
+2025-03-01,Meta Ads,Penal,131.0,0,0,0.0,25762.0
+2025-03-01,Redes orgánicas,Familia,113.0,0,0,0.0,0.0
+2025-03-01,Directorio web,Penal,59.0,1,0,0.0,28810.0
+2025-03-01,Referido,Familia,29.0,1,1,4399000.0,0.0
+2025-03-01,Google (búsqueda),Familia,12.0,0,0,0.0,38189.0
+2025-03-02,Google (búsqueda),Familia,87.0,1,0,0.0,34729.0
+2025-03-02,Meta Ads,Familia,182.0,0,0,0.0,24445.0
+2025-03-02,Meta Ads,Penal,72.0,1,0,0.0,20378.0
+2025-03-02,Directorio web,Familia,55.0,1,0,0.0,33422.0
+2025-03-02,Meta Ads,Familia,322.0,0,0,0.0,20573.0
+2025-03-02,Meta Ads,Penal,201.0,0,0,0.0,22809.0
+2025-03-02,Meta Ads,Penal,147.0,0,0,0.0,22959.0
+2025-03-02,Referido,Familia,6.0,1,1,3826000.0,0.0
+2025-03-02,Meta Ads,Penal,95.0,0,0,0.0,26573.0
+2025-03-03,Google (búsqueda),Familia,40.0,1,0,0.0,33497.0
+2025-03-03,Meta Ads,Penal,55.0,0,0,0.0,22536.0
+2025-03-03,Referido,Familia,34.0,1,1,3715000.0,0.0
+2025-03-03,Meta Ads,Familia,157.0,1,0,0.0,28287.0
+2025-03-03,Referido,Penal,139.0,0,0,0.0,0.0
+2025-03-03,Referido,Familia,34.0,1,1,2715000.0,0.0
+2025-03-03,Meta Ads,Familia,502.0,0,0,0.0,21215.0
+2025-03-03,Meta Ads,Penal,227.0,1,1,7531000.0,23113.0
+2025-03-03,Directorio web,Familia,198.0,0,0,0.0,26667.0
+2025-03-03,Meta Ads,Penal,374.0,1,0,0.0,23471.0
+2025-03-03,Directorio web,Penal,28.0,1,0,0.0,31396.0
+2025-03-03,Directorio web,Familia,20.0,0,0,0.0,28322.0
+2025-03-04,Google (búsqueda),Familia,58.0,0,0,0.0,37376.0
+2025-03-05,Referido,Penal,28.0,0,0,0.0,0.0
+2025-03-05,Meta Ads,Familia,330.0,1,0,0.0,22260.0
+2025-03-05,Referido,Familia,21.0,1,0,0.0,0.0
+2025-03-05,Directorio web,Penal,16.0,1,1,6815000.0,31259.0
+2025-03-05,Google (búsqueda),Penal,162.0,1,0,0.0,35247.0
+2025-03-05,Google (búsqueda),Penal,62.0,1,1,4646000.0,37156.0
+2025-03-05,Redes orgánicas,Familia,97.0,0,0,0.0,0.0
+2025-03-05,Referido,Penal,76.0,1,1,4675000.0,0.0
+2025-03-05,Meta Ads,Penal,110.0,0,0,0.0,22142.0
+2025-03-05,Referido,Familia,59.0,1,1,2271000.0,0.0
+2025-03-05,Referido,Penal,19.0,1,0,0.0,0.0
+2025-03-05,Google (búsqueda),Penal,14.0,1,1,8345000.0,30467.0
+2025-03-05,Directorio web,Penal,99.0,1,0,0.0,26352.0
+2025-03-06,Referido,Penal,132.0,0,0,0.0,0.0
+2025-03-06,Directorio web,Penal,22.0,0,0,0.0,28334.0
+2025-03-06,Referido,Penal,25.0,1,1,8966000.0,0.0
+2025-03-06,Referido,Penal,82.0,1,1,8567000.0,0.0
+2025-03-06,Redes orgánicas,Familia,54.0,1,1,3238000.0,0.0
+2025-03-06,Google (búsqueda),Familia,41.0,0,0,0.0,44064.0
+2025-03-06,Google (búsqueda),Familia,50.0,0,0,0.0,31464.0
+2025-03-06,Redes orgánicas,Familia,236.0,0,0,0.0,0.0
+2025-03-06,Referido,Familia,19.0,0,0,0.0,0.0
+2025-03-07,Meta Ads,Familia,170.0,1,1,2172000.0,22472.0
+2025-03-07,Referido,Familia,21.0,1,0,0.0,0.0
+2025-03-07,Google (búsqueda),Familia,33.0,0,0,0.0,38554.0
+2025-03-07,Meta Ads,Familia,49.0,0,0,0.0,22086.0
+2025-03-07,Google (búsqueda),Penal,55.0,0,0,0.0,43613.0
+2025-03-07,Referido,Familia,34.0,0,0,0.0,0.0
+2025-03-07,Redes orgánicas,Penal,83.0,1,0,0.0,0.0
+2025-03-07,Redes orgánicas,Familia,61.0,0,0,0.0,0.0
+2025-03-07,Referido,Familia,34.0,1,0,0.0,0.0
+2025-03-07,Meta Ads,Penal,170.0,1,1,11610000.0,22780.0
+2025-03-08,Google (búsqueda),Familia,39.0,1,1,2818000.0,42680.0
+2025-03-08,Meta Ads,Familia,80.0,0,0,0.0,23108.0
+2025-03-08,Google (búsqueda),Familia,161.0,0,0,0.0,35552.0
+2025-03-08,Meta Ads,Familia,56.0,0,0,0.0,22298.0
+2025-03-08,Meta Ads,Penal,88.0,1,0,0.0,20517.0
+2025-03-08,Meta Ads,Familia,168.0,1,1,3137000.0,22960.0
+2025-03-08,Meta Ads,Penal,168.0,0,0,0.0,27853.0
+2025-03-09,Meta Ads,Familia,88.0,1,0,0.0,22308.0
+2025-03-09,Meta Ads,Familia,91.0,0,0,0.0,24643.0
+2025-03-09,Google (búsqueda),Familia,49.0,0,0,0.0,42899.0
+2025-03-09,Meta Ads,Penal,176.0,1,0,0.0,21574.0
+2025-03-09,Google (búsqueda),Familia,23.0,1,1,4718000.0,43756.0
+2025-03-09,Meta Ads,Familia,23.0,0,0,0.0,25040.0
+2025-03-09,Directorio web,Familia,10.0,0,0,0.0,27368.0
+2025-03-10,Meta Ads,Familia,164.0,1,1,2929000.0,24968.0
+2025-03-10,Google (búsqueda),Penal,53.0,0,0,0.0,40472.0
+2025-03-10,Meta Ads,Penal,106.0,1,0,0.0,26292.0
+2025-03-10,Directorio web,Penal,67.0,0,0,0.0,30259.0
+2025-03-10,Meta Ads,Familia,207.0,0,0,0.0,28584.0
+2025-03-10,Referido,Familia,34.0,1,1,4474000.0,0.0
+2025-03-10,Google (búsqueda),Familia,45.0,0,0,0.0,41538.0
+2025-03-10,Meta Ads,Penal,187.0,1,1,6185000.0,25243.0
+2025-03-11,Meta Ads,Familia,51.0,0,0,0.0,19696.0
+2025-03-11,Google (búsqueda),Penal,23.0,0,0,0.0,30688.0
+2025-03-11,Meta Ads,Penal,142.0,0,0,0.0,22927.0
+2025-03-11,Meta Ads,Familia,130.0,0,0,0.0,23546.0
+2025-03-11,Meta Ads,Penal,438.0,0,0,0.0,25291.0
+2025-03-11,Meta Ads,Penal,335.0,1,0,0.0,21606.0
+2025-03-12,Google (búsqueda),Familia,69.0,1,1,1916000.0,39104.0
+2025-03-12,Redes orgánicas,Familia,156.0,0,0,0.0,0.0
+2025-03-12,Referido,Familia,15.0,1,0,0.0,0.0
+2025-03-12,Meta Ads,Familia,223.0,1,0,0.0,24519.0
+2025-03-12,Redes orgánicas,Familia,227.0,1,1,3266000.0,0.0
+2025-03-12,Redes orgánicas,Penal,38.0,0,0,0.0,0.0
+2025-03-12,Google (búsqueda),Penal,116.0,0,0,0.0,32728.0
+2025-03-13,Google (búsqueda),Familia,37.0,0,0,0.0,32733.0
+2025-03-13,Redes orgánicas,Familia,88.0,1,0,0.0,0.0
+2025-03-13,Google (búsqueda),Penal,27.0,0,0,0.0,38358.0
+2025-03-13,Directorio web,Penal,58.0,0,0,0.0,26263.0
+2025-03-13,Redes orgánicas,Familia,44.0,1,1,1648000.0,0.0
+2025-03-14,Meta Ads,Familia,73.0,1,0,0.0,21626.0
+2025-03-14,Referido,Familia,6.0,1,1,2901000.0,0.0
+2025-03-14,Redes orgánicas,Familia,451.0,1,0,0.0,0.0
+2025-03-14,Referido,Familia,31.0,1,0,0.0,0.0
+2025-03-14,Meta Ads,Penal,172.0,0,0,0.0,26430.0
+2025-03-14,Directorio web,Familia,13.0,0,0,0.0,24492.0
+2025-03-14,Google (búsqueda),Familia,117.0,0,0,0.0,44397.0
+2025-03-14,Google (búsqueda),Familia,65.0,0,0,0.0,31262.0
+2025-03-14,Google (búsqueda),Familia,60.0,0,0,0.0,35892.0
+2025-03-14,Google (búsqueda),Familia,36.0,1,1,2133000.0,40970.0
+2025-03-14,Google (búsqueda),Familia,63.0,1,1,3691000.0,33073.0
+2025-03-14,Google (búsqueda),Familia,44.0,0,0,0.0,44029.0
+2025-03-14,Referido,Penal,112.0,1,0,0.0,0.0
+2025-03-14,Redes orgánicas,Familia,131.0,0,0,0.0,0.0
+2025-03-14,Meta Ads,Penal,23.0,0,0,0.0,25883.0
+2025-03-15,Meta Ads,Familia,91.0,0,0,0.0,25057.0
+2025-03-15,Meta Ads,Penal,28.0,0,0,0.0,28441.0
+2025-03-15,Meta Ads,Familia,163.0,0,0,0.0,24668.0
+2025-03-15,Google (búsqueda),Penal,18.0,1,0,0.0,34397.0
+2025-03-15,Meta Ads,Familia,251.0,0,0,0.0,19704.0
+2025-03-15,Referido,Familia,61.0,1,0,0.0,0.0
+2025-03-15,Referido,Penal,23.0,0,0,0.0,0.0
+2025-03-15,Meta Ads,Penal,271.0,0,0,0.0,21949.0
+2025-03-15,Directorio web,Penal,60.0,1,0,0.0,29039.0
+2025-03-15,Referido,Familia,34.0,1,0,0.0,0.0
+2025-03-15,Referido,Penal,24.0,1,1,4967000.0,0.0
+2025-03-15,Referido,Penal,43.0,1,1,6685000.0,0.0
+2025-03-15,Meta Ads,Familia,158.0,0,0,0.0,28091.0
+2025-03-16,Redes orgánicas,Familia,103.0,1,1,3211000.0,0.0
+2025-03-16,Meta Ads,Familia,264.0,1,0,0.0,24288.0
+2025-03-16,Directorio web,Familia,34.0,0,0,0.0,26350.0
+2025-03-16,Referido,Familia,23.0,1,1,4254000.0,0.0
+2025-03-16,Meta Ads,Familia,113.0,0,0,0.0,23756.0
+2025-03-16,Google (búsqueda),Familia,6.0,0,0,0.0,36472.0
+2025-03-16,Referido,Familia,46.0,0,0,0.0,0.0
+2025-03-16,Google (búsqueda),Familia,88.0,0,0,0.0,38949.0
+2025-03-16,Meta Ads,Familia,185.0,0,0,0.0,24444.0
+2025-03-16,Meta Ads,Familia,343.0,0,0,0.0,20453.0
+2025-03-17,Meta Ads,Familia,240.0,0,0,0.0,21045.0
+2025-03-17,Redes orgánicas,Familia,219.0,0,0,0.0,0.0
+2025-03-17,Google (búsqueda),Familia,68.0,1,1,2575000.0,42040.0
+2025-03-17,Referido,Penal,64.0,1,1,6782000.0,0.0
+2025-03-17,Google (búsqueda),Familia,43.0,1,0,0.0,45576.0
+2025-03-17,Referido,Familia,26.0,0,0,0.0,0.0
+2025-03-17,Referido,Familia,30.0,1,1,4430000.0,0.0
+2025-03-17,Redes orgánicas,Familia,54.0,0,0,0.0,0.0
+2025-03-17,Meta Ads,Penal,112.0,0,0,0.0,19492.0
+2025-03-17,Google (búsqueda),Familia,108.0,1,0,0.0,34456.0
+2025-03-17,Google (búsqueda),Penal,17.0,1,0,0.0,43327.0
+2025-03-18,Meta Ads,Penal,89.0,0,0,0.0,21041.0
+2025-03-18,Redes orgánicas,Familia,197.0,1,0,0.0,0.0
+2025-03-18,Meta Ads,Familia,41.0,0,0,0.0,26326.0
+2025-03-18,Meta Ads,Penal,173.0,0,0,0.0,26881.0
+2025-03-18,Referido,Penal,3.0,1,1,6547000.0,0.0
+2025-03-18,Meta Ads,Familia,95.0,1,0,0.0,21702.0
+2025-03-18,Google (búsqueda),Familia,85.0,1,0,0.0,39712.0
+2025-03-18,Redes orgánicas,Familia,221.0,0,0,0.0,0.0
+2025-03-18,Meta Ads,Familia,150.0,0,0,0.0,19825.0
+2025-03-18,Google (búsqueda),Penal,26.0,1,1,2980000.0,38525.0
+2025-03-19,Google (búsqueda),Familia,8.0,1,0,0.0,39276.0
+2025-03-19,Redes orgánicas,Penal,64.0,0,0,0.0,0.0
+2025-03-19,Meta Ads,Familia,149.0,0,0,0.0,27647.0
+2025-03-19,Google (búsqueda),Penal,25.0,1,0,0.0,35706.0
+2025-03-19,Meta Ads,Familia,201.0,1,0,0.0,21192.0
+2025-03-19,Meta Ads,Penal,402.0,0,0,0.0,28143.0
+2025-03-19,Referido,Penal,106.0,1,1,3385000.0,0.0
+2025-03-19,Google (búsqueda),Familia,35.0,0,0,0.0,44246.0
+2025-03-19,Referido,Familia,14.0,1,0,0.0,0.0
+2025-03-19,Meta Ads,Familia,167.0,1,0,0.0,19773.0
+2025-03-19,Google (búsqueda),Penal,65.0,1,0,0.0,44140.0
+2025-03-20,Google (búsqueda),Familia,63.0,0,0,0.0,40298.0
+2025-03-20,Google (búsqueda),Familia,58.0,1,0,0.0,44029.0
+2025-03-20,Google (búsqueda),Penal,16.0,0,0,0.0,40771.0
+2025-03-20,Google (búsqueda),Familia,16.0,0,0,0.0,31719.0
+2025-03-20,Meta Ads,Penal,186.0,0,0,0.0,26200.0
+2025-03-20,Meta Ads,Familia,127.0,1,1,3986000.0,24222.0
+2025-03-20,Google (búsqueda),Familia,16.0,1,0,0.0,37906.0
+2025-03-20,Google (búsqueda),Familia,84.0,1,1,3574000.0,38605.0
+2025-03-20,Meta Ads,Familia,186.0,0,0,0.0,20661.0
+2025-03-20,Referido,Familia,36.0,0,0,0.0,0.0
+2025-03-20,Meta Ads,Familia,335.0,0,0,0.0,19406.0
+2025-03-20,Redes orgánicas,Familia,121.0,0,0,0.0,0.0
+2025-03-20,Google (búsqueda),Familia,40.0,1,1,3000000.0,41538.0
+2025-03-21,Google (búsqueda),Familia,56.0,1,1,3115000.0,40277.0
+2025-03-21,Meta Ads,Familia,59.0,1,0,0.0,19985.0
+2025-03-21,Redes orgánicas,Familia,188.0,0,0,0.0,0.0
+2025-03-21,Meta Ads,Familia,169.0,0,0,0.0,25252.0
+2025-03-21,Meta Ads,Penal,89.0,0,0,0.0,22905.0
+2025-03-21,Meta Ads,Familia,43.0,0,0,0.0,19873.0
+2025-03-21,Redes orgánicas,Familia,95.0,0,0,0.0,0.0
+2025-03-21,Directorio web,Familia,116.0,1,1,3287000.0,28574.0
+2025-03-21,Referido,Familia,69.0,1,1,2851000.0,0.0
+2025-03-21,Google (búsqueda),Familia,64.0,1,1,4525000.0,41942.0
+2025-03-21,Meta Ads,Familia,29.0,0,0,0.0,27300.0
+2025-03-21,Redes orgánicas,Familia,88.0,0,0,0.0,0.0
+2025-03-22,Meta Ads,Familia,163.0,1,1,2527000.0,22528.0
+2025-03-22,Google (búsqueda),Familia,199.0,1,0,0.0,34403.0
+2025-03-22,Redes orgánicas,Familia,176.0,1,1,4518000.0,0.0
+2025-03-22,Meta Ads,Penal,122.0,0,0,0.0,24319.0
+2025-03-22,Meta Ads,Familia,142.0,0,0,0.0,25084.0
+2025-03-23,Meta Ads,Familia,90.0,1,0,0.0,27918.0
+2025-03-23,Meta Ads,Familia,36.0,1,0,0.0,26620.0
+2025-03-23,Google (búsqueda),Familia,42.0,1,0,0.0,44429.0
+2025-03-23,Meta Ads,Familia,19.0,1,0,0.0,24396.0
+2025-03-23,Google (búsqueda),Penal,17.0,1,1,6896000.0,37921.0
+2025-03-23,Meta Ads,Familia,353.0,0,0,0.0,23110.0
+2025-03-23,Directorio web,Penal,40.0,0,0,0.0,31743.0
+2025-03-23,Meta Ads,Penal,78.0,0,0,0.0,22748.0
+2025-03-24,Meta Ads,Penal,138.0,1,1,6148000.0,20162.0
+2025-03-24,Meta Ads,Familia,141.0,0,0,0.0,22609.0
+2025-03-24,Referido,Penal,15.0,1,0,0.0,0.0
+2025-03-24,Google (búsqueda),Familia,15.0,1,0,0.0,35806.0
+2025-03-24,Redes orgánicas,Familia,120.0,0,0,0.0,0.0
+2025-03-24,Meta Ads,Familia,71.0,1,0,0.0,27336.0
+2025-03-24,Referido,Familia,64.0,1,0,0.0,0.0
+2025-03-24,Referido,Familia,20.0,1,1,4430000.0,0.0
+2025-03-24,Meta Ads,Penal,38.0,1,1,6241000.0,22749.0
+2025-03-24,Meta Ads,Familia,256.0,0,0,0.0,28115.0
+2025-03-24,Meta Ads,Penal,158.0,0,0,0.0,20341.0
+2025-03-25,Meta Ads,Familia,204.0,1,1,2914000.0,21795.0
+2025-03-25,Redes orgánicas,Penal,91.0,1,1,5435000.0,0.0
+2025-03-25,Meta Ads,Penal,50.0,0,0,0.0,19606.0
+2025-03-25,Google (búsqueda),Familia,65.0,1,0,0.0,41311.0
+2025-03-25,Referido,Penal,62.0,0,0,0.0,0.0
+2025-03-26,Google (búsqueda),Familia,21.0,0,0,0.0,35870.0
+2025-03-26,Meta Ads,Familia,64.0,1,0,0.0,26095.0
+2025-03-26,Meta Ads,Familia,106.0,1,0,0.0,21604.0
+2025-03-26,Directorio web,Familia,82.0,0,0,0.0,33448.0
+2025-03-26,Meta Ads,Familia,191.0,0,0,0.0,24649.0
+2025-03-26,Meta Ads,Familia,77.0,0,0,0.0,26020.0
+2025-03-26,Meta Ads,Familia,45.0,0,0,0.0,25659.0
+2025-03-26,Meta Ads,Penal,219.0,0,0,0.0,28700.0
+2025-03-26,Redes orgánicas,Familia,129.0,0,0,0.0,0.0
+2025-03-27,Referido,Penal,44.0,1,1,4269000.0,0.0
+2025-03-27,Meta Ads,Penal,175.0,0,0,0.0,19265.0
+2025-03-27,Referido,Familia,85.0,1,1,4114000.0,0.0
+2025-03-27,Meta Ads,Familia,139.0,0,0,0.0,26170.0
+2025-03-27,Google (búsqueda),Familia,96.0,1,0,0.0,35000.0
+2025-03-27,Meta Ads,Penal,248.0,1,1,5857000.0,20015.0
+2025-03-27,Google (búsqueda),Familia,137.0,1,0,0.0,36528.0
+2025-03-28,Meta Ads,Penal,124.0,0,0,0.0,24235.0
+2025-03-28,Meta Ads,Penal,170.0,1,0,0.0,19657.0
+2025-03-28,Referido,Familia,7.0,1,0,0.0,0.0
+2025-03-28,Google (búsqueda),Familia,61.0,1,1,3661000.0,41341.0
+2025-03-28,Referido,Familia,29.0,1,1,3333000.0,0.0
+2025-03-28,Referido,Familia,29.0,1,1,2934000.0,0.0
+2025-03-28,Meta Ads,Penal,244.0,1,0,0.0,23791.0
+2025-03-28,Directorio web,Penal,51.0,1,0,0.0,30804.0
+2025-03-28,Meta Ads,Penal,20.0,0,0,0.0,22760.0
+2025-03-28,Directorio web,Familia,51.0,0,0,0.0,24254.0
+2025-03-28,Redes orgánicas,Penal,97.0,0,0,0.0,0.0
+2025-03-28,Directorio web,Familia,68.0,1,0,0.0,24112.0
+2025-03-28,Referido,Familia,29.0,1,0,0.0,0.0
+2025-03-28,Directorio web,Penal,39.0,1,0,0.0,33183.0
+2025-03-28,Google (búsqueda),Familia,63.0,0,0,0.0,43815.0
+2025-03-29,Directorio web,Familia,50.0,1,0,0.0,35517.0
+2025-03-29,Referido,Penal,55.0,1,0,0.0,0.0
+2025-03-29,Referido,Familia,10.0,0,0,0.0,0.0
+2025-03-29,Referido,Penal,14.0,1,0,0.0,0.0
+2025-03-29,Meta Ads,Familia,526.0,1,0,0.0,19788.0
+2025-03-29,Google (búsqueda),Familia,35.0,0,0,0.0,31234.0
+2025-03-29,Meta Ads,Penal,140.0,0,0,0.0,26366.0
+2025-03-29,Google (búsqueda),Familia,11.0,1,1,3583000.0,31299.0
+2025-03-29,Meta Ads,Penal,31.0,0,0,0.0,20098.0
+2025-03-29,Redes orgánicas,Familia,79.0,1,1,4222000.0,0.0
+2025-03-29,Referido,Familia,111.0,1,1,3140000.0,0.0
+2025-03-29,Redes orgánicas,Familia,26.0,0,0,0.0,0.0
+2025-03-30,Google (búsqueda),Penal,37.0,0,0,0.0,36517.0
+2025-03-30,Redes orgánicas,Penal,137.0,1,0,0.0,0.0
+2025-03-30,Google (búsqueda),Penal,15.0,1,0,0.0,36716.0
+2025-03-30,Directorio web,Penal,18.0,0,0,0.0,32579.0
+2025-03-30,Referido,Familia,84.0,1,1,2382000.0,0.0
+2025-03-30,Meta Ads,Penal,118.0,1,0,0.0,20855.0
+2025-03-31,Meta Ads,Familia,164.0,0,0,0.0,22466.0
+2025-03-31,Meta Ads,Familia,143.0,0,0,0.0,24501.0
+2025-03-31,Google (búsqueda),Familia,156.0,1,0,0.0,36563.0
+2025-03-31,Meta Ads,Familia,30.0,0,0,0.0,28712.0
+2025-03-31,Referido,Familia,104.0,0,0,0.0,0.0
+2025-03-31,Referido,Familia,53.0,1,1,1960000.0,0.0
+2025-04-01,Meta Ads,Penal,77.0,0,0,0.0,24101.0
+2025-04-01,Redes orgánicas,Familia,211.0,1,0,0.0,0.0
+2025-04-01,Directorio web,Familia,31.0,1,0,0.0,30594.0
+2025-04-01,Meta Ads,Penal,112.0,0,0,0.0,24463.0
+2025-04-01,Meta Ads,Familia,236.0,0,0,0.0,26654.0
+2025-04-01,Referido,Penal,49.0,0,0,0.0,0.0
+2025-04-02,Redes orgánicas,Familia,70.0,0,0,0.0,0.0
+2025-04-02,Google (búsqueda),Penal,15.0,0,0,0.0,39141.0
+2025-04-02,Meta Ads,Familia,161.0,0,0,0.0,22778.0
+2025-04-02,Meta Ads,Familia,39.0,0,0,0.0,28596.0
+2025-04-02,Meta Ads,Familia,98.0,0,0,0.0,23816.0
+2025-04-02,Meta Ads,Familia,106.0,1,0,0.0,23167.0
+2025-04-02,Redes orgánicas,Penal,56.0,1,1,8946000.0,0.0
+2025-04-02,Referido,Penal,40.0,1,1,7060000.0,0.0
+2025-04-02,Meta Ads,Familia,90.0,0,0,0.0,28070.0
+2025-04-03,Google (búsqueda),Familia,69.0,1,1,1261000.0,33999.0
+2025-04-03,Meta Ads,Penal,37.0,1,0,0.0,22059.0
+2025-04-03,Redes orgánicas,Penal,523.0,0,0,0.0,0.0
+2025-04-03,Meta Ads,Penal,90.0,0,0,0.0,27464.0
+2025-04-03,Google (búsqueda),Familia,83.0,1,0,0.0,35716.0
+2025-04-03,Google (búsqueda),Familia,39.0,0,0,0.0,36253.0
+2025-04-03,Meta Ads,Familia,356.0,1,1,3443000.0,26233.0
+2025-04-03,Referido,Penal,50.0,0,0,0.0,0.0
+2025-04-04,Google (búsqueda),Familia,13.0,1,0,0.0,42806.0
+2025-04-04,Meta Ads,Penal,176.0,0,0,0.0,20127.0
+2025-04-04,Google (búsqueda),Familia,212.0,1,0,0.0,44682.0
+2025-04-04,Meta Ads,Penal,96.0,0,0,0.0,20946.0
+2025-04-05,Meta Ads,Penal,264.0,1,0,0.0,25843.0
+2025-04-05,Google (búsqueda),Familia,24.0,0,0,0.0,41258.0
+2025-04-05,Meta Ads,Familia,126.0,0,0,0.0,24884.0
+2025-04-06,Referido,Familia,73.0,1,0,0.0,0.0
+2025-04-06,Referido,Familia,94.0,1,0,0.0,0.0
+2025-04-06,Directorio web,Penal,42.0,1,1,7169000.0,33296.0
+2025-04-06,Directorio web,Familia,56.0,0,0,0.0,34697.0
+2025-04-07,Directorio web,Penal,28.0,0,0,0.0,30515.0
+2025-04-07,Google (búsqueda),Familia,31.0,0,0,0.0,31862.0
+2025-04-07,Referido,Familia,23.0,0,0,0.0,0.0
+2025-04-08,Meta Ads,Penal,104.0,0,0,0.0,19287.0
+2025-04-08,Directorio web,Familia,30.0,0,0,0.0,25544.0
+2025-04-08,Meta Ads,Familia,173.0,0,0,0.0,26758.0
+2025-04-08,Meta Ads,Familia,130.0,1,0,0.0,24294.0
+2025-04-08,Meta Ads,Penal,51.0,0,0,0.0,23621.0
+2025-04-08,Google (búsqueda),Penal,16.0,1,1,6496000.0,35273.0
+2025-04-08,Redes orgánicas,Penal,362.0,0,0,0.0,0.0
+2025-04-08,Meta Ads,Penal,177.0,0,0,0.0,28090.0
+2025-04-08,Directorio web,Penal,27.0,0,0,0.0,24091.0
+2025-04-08,Referido,Familia,61.0,1,0,0.0,0.0
+2025-04-08,Meta Ads,Familia,303.0,0,0,0.0,26692.0
+2025-04-09,Google (búsqueda),Familia,89.0,0,0,0.0,38991.0
+2025-04-09,Referido,Penal,12.0,1,0,0.0,0.0
+2025-04-09,Redes orgánicas,Familia,93.0,0,0,0.0,0.0
+2025-04-09,Google (búsqueda),Familia,35.0,0,0,0.0,37856.0
+2025-04-09,Redes orgánicas,Penal,91.0,0,0,0.0,0.0
+2025-04-09,Redes orgánicas,Familia,104.0,0,0,0.0,0.0
+2025-04-09,Google (búsqueda),Familia,31.0,1,1,4738000.0,33354.0
+2025-04-09,Meta Ads,Familia,112.0,0,0,0.0,24260.0
+2025-04-09,Directorio web,Familia,46.0,0,0,0.0,32038.0
+2025-04-09,Directorio web,Familia,26.0,1,0,0.0,35117.0
+2025-04-09,Google (búsqueda),Familia,110.0,1,0,0.0,44187.0
+2025-04-10,Google (búsqueda),Penal,40.0,0,0,0.0,33805.0
+2025-04-10,Google (búsqueda),Familia,36.0,1,0,0.0,32373.0
+2025-04-10,Google (búsqueda),Familia,25.0,1,1,4090000.0,33026.0
+2025-04-10,Redes orgánicas,Penal,105.0,0,0,0.0,0.0
+2025-04-10,Meta Ads,Familia,167.0,0,0,0.0,19388.0
+2025-04-10,Meta Ads,Penal,440.0,1,0,0.0,22783.0
+2025-04-10,Referido,Familia,130.0,1,0,0.0,0.0
+2025-04-11,Directorio web,Familia,16.0,1,0,0.0,35698.0
+2025-04-11,Referido,Familia,92.0,1,1,2410000.0,0.0
+2025-04-11,Meta Ads,Familia,142.0,1,1,4427000.0,19614.0
+2025-04-11,Meta Ads,Familia,209.0,0,0,0.0,22933.0
+2025-04-11,Referido,Familia,34.0,0,0,0.0,0.0
+2025-04-11,Meta Ads,Penal,254.0,0,0,0.0,23341.0
+2025-04-11,Meta Ads,Penal,168.0,0,0,0.0,25678.0
+2025-04-11,Google (búsqueda),Familia,39.0,1,0,0.0,31086.0
+2025-04-11,Directorio web,Familia,26.0,0,0,0.0,31686.0
+2025-04-11,Meta Ads,Penal,199.0,1,1,6446000.0,23949.0
+2025-04-11,Meta Ads,Familia,90.0,0,0,0.0,25817.0
+2025-04-12,Directorio web,Familia,38.0,0,0,0.0,32858.0
+2025-04-12,Referido,Familia,58.0,1,0,0.0,0.0
+2025-04-12,Meta Ads,Familia,473.0,1,0,0.0,26450.0
+2025-04-12,Redes orgánicas,Familia,129.0,1,0,0.0,0.0
+2025-04-12,Referido,Familia,147.0,1,1,2407000.0,0.0
+2025-04-12,Meta Ads,Penal,111.0,0,0,0.0,24659.0
+2025-04-12,Google (búsqueda),Penal,48.0,0,0,0.0,33145.0
+2025-04-12,Google (búsqueda),Penal,9.0,1,0,0.0,38500.0
+2025-04-12,Directorio web,Penal,20.0,1,1,7433000.0,31496.0
+2025-04-13,Referido,Penal,75.0,1,0,0.0,0.0
+2025-04-13,Meta Ads,Familia,50.0,1,1,3480000.0,25391.0
+2025-04-13,Meta Ads,Familia,99.0,0,0,0.0,26321.0
+2025-04-13,Google (búsqueda),Familia,77.0,1,0,0.0,43097.0
+2025-04-13,Google (búsqueda),Familia,114.0,1,0,0.0,35415.0
+2025-04-13,Meta Ads,Penal,64.0,1,0,0.0,20628.0
+2025-04-13,Meta Ads,Familia,108.0,0,0,0.0,22494.0
+2025-04-13,Referido,Familia,44.0,1,1,4134000.0,0.0
+2025-04-14,Meta Ads,Familia,22.0,1,1,4252000.0,22265.0
+2025-04-14,Redes orgánicas,Familia,86.0,0,0,0.0,0.0
+2025-04-14,Referido,Familia,103.0,0,0,0.0,0.0
+2025-04-14,Referido,Familia,26.0,1,0,0.0,0.0
+2025-04-14,Redes orgánicas,Familia,41.0,1,1,3006000.0,0.0
+2025-04-14,Meta Ads,Familia,130.0,0,0,0.0,21689.0
+2025-04-14,Directorio web,Familia,121.0,1,0,0.0,34256.0
+2025-04-14,Google (búsqueda),Familia,23.0,1,1,3227000.0,35740.0
+2025-04-14,Google (búsqueda),Familia,35.0,0,0,0.0,32626.0
+2025-04-14,Google (búsqueda),Familia,22.0,0,0,0.0,32800.0
+2025-04-15,Referido,Familia,44.0,1,1,3668000.0,0.0
+2025-04-15,Referido,Familia,84.0,1,1,2603000.0,0.0
+2025-04-15,Directorio web,Penal,10.0,0,0,0.0,34411.0
+2025-04-15,Google (búsqueda),Penal,78.0,0,0,0.0,39584.0
+2025-04-15,Directorio web,Penal,22.0,0,0,0.0,24148.0
+2025-04-15,Google (búsqueda),Penal,23.0,0,0,0.0,40857.0
+2025-04-15,Google (búsqueda),Familia,16.0,1,0,0.0,36366.0
+2025-04-15,Google (búsqueda),Familia,17.0,1,0,0.0,38538.0
+2025-04-15,Google (búsqueda),Familia,154.0,0,0,0.0,38223.0
+2025-04-16,Google (búsqueda),Familia,69.0,1,0,0.0,39165.0
+2025-04-16,Directorio web,Penal,31.0,1,0,0.0,33383.0
+2025-04-16,Referido,Penal,89.0,1,0,0.0,0.0
+2025-04-16,Google (búsqueda),Familia,66.0,1,1,2973000.0,39044.0
+2025-04-16,Meta Ads,Penal,356.0,1,0,0.0,19454.0
+2025-04-17,Referido,Familia,92.0,1,1,2536000.0,0.0
+2025-04-17,Referido,Penal,166.0,1,1,4950000.0,0.0
+2025-04-17,Directorio web,Penal,76.0,1,1,8163000.0,30770.0
+2025-04-17,Google (búsqueda),Familia,12.0,1,0,0.0,34076.0
+2025-04-17,Meta Ads,Familia,199.0,0,0,0.0,27631.0
+2025-04-17,Meta Ads,Penal,190.0,1,0,0.0,25419.0
+2025-04-18,Google (búsqueda),Penal,51.0,0,0,0.0,33257.0
+2025-04-18,Meta Ads,Familia,89.0,0,0,0.0,22427.0
+2025-04-18,Meta Ads,Familia,307.0,0,0,0.0,20331.0
+2025-04-18,Google (búsqueda),Penal,74.0,0,0,0.0,35746.0
+2025-04-18,Meta Ads,Familia,60.0,1,1,4924000.0,23339.0
+2025-04-18,Referido,Familia,67.0,1,0,0.0,0.0
+2025-04-18,Meta Ads,Familia,98.0,0,0,0.0,20309.0
+2025-04-18,Referido,Familia,16.0,0,0,0.0,0.0
+2025-04-18,Meta Ads,Familia,106.0,0,0,0.0,24289.0
+2025-04-19,Google (búsqueda),Penal,66.0,1,0,0.0,39044.0
+2025-04-19,Meta Ads,Familia,187.0,0,0,0.0,22765.0
+2025-04-19,Referido,Penal,59.0,1,1,8342000.0,0.0
+2025-04-19,Redes orgánicas,Familia,55.0,0,0,0.0,0.0
+2025-04-19,Google (búsqueda),Familia,42.0,0,0,0.0,35617.0
+2025-04-19,Google (búsqueda),Familia,29.0,1,1,3645000.0,31485.0
+2025-04-19,Referido,Familia,95.0,1,1,3881000.0,0.0
+2025-04-20,Meta Ads,Familia,169.0,1,0,0.0,27440.0
+2025-04-20,Meta Ads,Familia,233.0,0,0,0.0,26487.0
+2025-04-20,Meta Ads,Familia,313.0,0,0,0.0,23544.0
+2025-04-20,Google (búsqueda),Familia,5.0,1,1,3854000.0,39953.0
+2025-04-20,Google (búsqueda),Familia,65.0,0,0,0.0,34197.0
+2025-04-21,Meta Ads,Familia,51.0,0,0,0.0,25532.0
+2025-04-21,Redes orgánicas,Familia,22.0,0,0,0.0,0.0
+2025-04-21,Google (búsqueda),Familia,10.0,0,0,0.0,44823.0
+2025-04-21,Meta Ads,Familia,268.0,1,0,0.0,27084.0
+2025-04-21,Redes orgánicas,Penal,335.0,1,0,0.0,0.0
+2025-04-21,Google (búsqueda),Penal,44.0,1,1,9671000.0,44076.0
+2025-04-22,Referido,Penal,42.0,1,0,0.0,0.0
+2025-04-22,Meta Ads,Familia,203.0,0,0,0.0,28007.0
+2025-04-22,Meta Ads,Familia,200.0,0,0,0.0,19603.0
+2025-04-22,Meta Ads,Familia,83.0,1,1,3351000.0,28724.0
+2025-04-22,Directorio web,Familia,24.0,1,0,0.0,30865.0
+2025-04-22,Meta Ads,Familia,111.0,0,0,0.0,26402.0
+2025-04-22,Redes orgánicas,Familia,18.0,1,0,0.0,0.0
+2025-04-22,Meta Ads,Penal,201.0,0,0,0.0,23299.0
+2025-04-22,Redes orgánicas,Familia,147.0,1,1,3662000.0,0.0
+2025-04-22,Meta Ads,Familia,305.0,0,0,0.0,26336.0
+2025-04-23,Referido,Penal,20.0,1,1,3142000.0,0.0
+2025-04-23,Google (búsqueda),Familia,36.0,0,0,0.0,44847.0
+2025-04-23,Meta Ads,Familia,353.0,0,0,0.0,22491.0
+2025-04-23,Google (búsqueda),Familia,199.0,1,0,0.0,31802.0
+2025-04-23,Google (búsqueda),Penal,29.0,0,0,0.0,40203.0
+2025-04-24,Meta Ads,Penal,97.0,0,0,0.0,19490.0
+2025-04-24,Redes orgánicas,Penal,25.0,0,0,0.0,0.0
+2025-04-24,Referido,Penal,59.0,0,0,0.0,0.0
+2025-04-24,Meta Ads,Penal,43.0,0,0,0.0,23994.0
+2025-04-24,Meta Ads,Penal,100.0,1,0,0.0,20682.0
+2025-04-24,Directorio web,Familia,53.0,0,0,0.0,28422.0
+2025-04-24,Meta Ads,Penal,220.0,1,0,0.0,20417.0
+2025-04-25,Google (búsqueda),Familia,88.0,0,0,0.0,36478.0
+2025-04-25,Meta Ads,Familia,402.0,1,0,0.0,20745.0
+2025-04-25,Google (búsqueda),Familia,105.0,0,0,0.0,32150.0
+2025-04-25,Meta Ads,Familia,233.0,0,0,0.0,25704.0
+2025-04-25,Meta Ads,Familia,131.0,1,1,3585000.0,21153.0
+2025-04-25,Redes orgánicas,Familia,199.0,1,0,0.0,0.0
+2025-04-25,Meta Ads,Familia,60.0,1,0,0.0,22020.0
+2025-04-25,Google (búsqueda),Familia,34.0,1,0,0.0,41878.0
+2025-04-25,Referido,Penal,16.0,1,0,0.0,0.0
+2025-04-25,Meta Ads,Familia,125.0,1,0,0.0,22107.0
+2025-04-25,Google (búsqueda),Penal,36.0,1,0,0.0,44295.0
+2025-04-25,Directorio web,Familia,80.0,0,0,0.0,32610.0
+2025-04-26,Google (búsqueda),Penal,68.0,1,0,0.0,39767.0
+2025-04-26,Directorio web,Familia,21.0,0,0,0.0,26258.0
+2025-04-26,Redes orgánicas,Penal,56.0,1,1,5691000.0,0.0
+2025-04-26,Directorio web,Penal,42.0,0,0,0.0,32694.0
+2025-04-26,Meta Ads,Penal,59.0,1,1,5247000.0,28190.0
+2025-04-27,Google (búsqueda),Familia,31.0,0,0,0.0,37986.0
+2025-04-27,Referido,Penal,82.0,1,1,7441000.0,0.0
+2025-04-27,Redes orgánicas,Familia,205.0,1,0,0.0,0.0
+2025-04-27,Redes orgánicas,Familia,117.0,1,0,0.0,0.0
+2025-04-27,Meta Ads,Familia,32.0,1,0,0.0,20435.0
+2025-04-27,Google (búsqueda),Familia,9.0,0,0,0.0,39560.0
+2025-04-28,Google (búsqueda),Familia,122.0,0,0,0.0,39050.0
+2025-04-28,Meta Ads,Penal,289.0,0,0,0.0,25380.0
+2025-04-28,Google (búsqueda),Familia,21.0,0,0,0.0,31036.0
+2025-04-28,Meta Ads,Penal,74.0,0,0,0.0,26789.0
+2025-04-28,Redes orgánicas,Familia,87.0,0,0,0.0,0.0
+2025-04-28,Meta Ads,Penal,92.0,1,1,2249000.0,21602.0
+2025-04-28,Referido,Familia,17.0,1,1,3339000.0,0.0
+2025-04-28,Meta Ads,Penal,90.0,1,1,7056000.0,25738.0
+2025-04-29,Redes orgánicas,Penal,72.0,0,0,0.0,0.0
+2025-04-29,Meta Ads,Familia,60.0,1,1,4230000.0,25621.0
+2025-04-29,Directorio web,Penal,9.0,1,0,0.0,34597.0
+2025-04-29,Redes orgánicas,Familia,184.0,0,0,0.0,0.0
+2025-04-29,Referido,Familia,49.0,1,1,4958000.0,0.0
+2025-04-29,Meta Ads,Penal,76.0,1,1,7068000.0,19485.0
+2025-04-29,Google (búsqueda),Familia,59.0,1,0,0.0,37185.0
+2025-04-29,Directorio web,Familia,60.0,1,1,2655000.0,32680.0
+2025-04-29,Google (búsqueda),Familia,68.0,1,1,4242000.0,31820.0
+2025-04-29,Directorio web,Familia,60.0,0,0,0.0,26668.0
+2025-04-29,Referido,Penal,9.0,1,1,7209000.0,0.0
+2025-04-29,Redes orgánicas,Familia,187.0,0,0,0.0,0.0
+2025-04-29,Meta Ads,Familia,200.0,0,0,0.0,28561.0
+2025-04-29,Meta Ads,Penal,157.0,1,1,7247000.0,19612.0
+2025-04-30,Redes orgánicas,Penal,463.0,1,1,8631000.0,0.0
+2025-04-30,Referido,Familia,62.0,1,0,0.0,0.0
+2025-04-30,Redes orgánicas,Familia,429.0,0,0,0.0,0.0
+2025-04-30,Meta Ads,Familia,87.0,1,0,0.0,23752.0
+2025-04-30,Redes orgánicas,Penal,143.0,0,0,0.0,0.0
+2025-04-30,Google (búsqueda),Familia,98.0,1,1,1432000.0,44516.0
+2025-04-30,Meta Ads,Familia,140.0,0,0,0.0,28700.0
+2025-04-30,Referido,Familia,63.0,0,0,0.0,0.0
+2025-04-30,Meta Ads,Familia,620.0,1,0,0.0,19364.0
+2025-04-30,Meta Ads,Familia,24.0,1,0,0.0,19740.0
+2025-04-30,Google (búsqueda),Familia,78.0,0,0,0.0,31275.0
+2025-05-01,Meta Ads,Familia,343.0,0,0,0.0,21428.0
+2025-05-01,Google (búsqueda),Familia,18.0,0,0,0.0,44719.0
+2025-05-01,Meta Ads,Familia,72.0,0,0,0.0,25529.0
+2025-05-01,Meta Ads,Penal,354.0,1,0,0.0,24313.0
+2025-05-01,Referido,Familia,22.0,1,1,2656000.0,0.0
+2025-05-01,Redes orgánicas,Familia,165.0,0,0,0.0,0.0
+2025-05-01,Meta Ads,Familia,207.0,1,0,0.0,19370.0
+2025-05-01,Directorio web,Familia,85.0,1,1,5132000.0,27244.0
+2025-05-01,Meta Ads,Familia,145.0,1,1,3674000.0,25861.0
+2025-05-02,Redes orgánicas,Familia,115.0,1,1,3925000.0,0.0
+2025-05-02,Google (búsqueda),Penal,62.0,1,1,6730000.0,43757.0
+2025-05-02,Redes orgánicas,Penal,146.0,0,0,0.0,0.0
+2025-05-02,Referido,Familia,77.0,1,0,0.0,0.0
+2025-05-02,Referido,Penal,47.0,1,1,4342000.0,0.0
+2025-05-03,Directorio web,Familia,16.0,1,1,3266000.0,30529.0
+2025-05-03,Google (búsqueda),Familia,43.0,1,1,5092000.0,37517.0
+2025-05-03,Meta Ads,Familia,56.0,0,0,0.0,26634.0
+2025-05-03,Meta Ads,Familia,181.0,1,0,0.0,20382.0
+2025-05-03,Directorio web,Penal,77.0,0,0,0.0,32805.0
+2025-05-03,Redes orgánicas,Familia,87.0,0,0,0.0,0.0
+2025-05-03,Meta Ads,Familia,269.0,1,1,2902000.0,20581.0
+2025-05-03,Referido,Familia,15.0,1,1,2541000.0,0.0
+2025-05-04,Referido,Familia,75.0,1,1,3860000.0,0.0
+2025-05-04,Redes orgánicas,Penal,149.0,0,0,0.0,0.0
+2025-05-04,Google (búsqueda),Penal,35.0,0,0,0.0,43386.0
+2025-05-05,Google (búsqueda),Penal,170.0,0,0,0.0,36855.0
+2025-05-05,Referido,Familia,24.0,1,0,0.0,0.0
+2025-05-05,Redes orgánicas,Familia,258.0,0,0,0.0,0.0
+2025-05-05,Referido,Penal,17.0,1,0,0.0,0.0
+2025-05-05,Directorio web,Penal,32.0,1,1,4432000.0,33453.0
+2025-05-05,Meta Ads,Penal,83.0,0,0,0.0,25634.0
+2025-05-05,Meta Ads,Familia,57.0,0,0,0.0,20410.0
+2025-05-06,Google (búsqueda),Penal,94.0,0,0,0.0,43819.0
+2025-05-06,Meta Ads,Familia,39.0,0,0,0.0,26460.0
+2025-05-06,Google (búsqueda),Familia,35.0,1,0,0.0,33360.0
+2025-05-06,Redes orgánicas,Penal,424.0,0,0,0.0,0.0
+2025-05-06,Redes orgánicas,Familia,27.0,0,0,0.0,0.0
+2025-05-06,Google (búsqueda),Penal,48.0,0,0,0.0,35887.0
+2025-05-06,Meta Ads,Familia,416.0,1,0,0.0,26590.0
+2025-05-06,Referido,Familia,22.0,0,0,0.0,0.0
+2025-05-06,Redes orgánicas,Penal,91.0,1,0,0.0,0.0
+2025-05-07,Google (búsqueda),Familia,66.0,1,0,0.0,33111.0
+2025-05-07,Referido,Penal,28.0,0,0,0.0,0.0
+2025-05-07,Meta Ads,Familia,186.0,0,0,0.0,19337.0
+2025-05-07,Google (búsqueda),Penal,52.0,1,1,8526000.0,33765.0
+2025-05-07,Directorio web,Familia,52.0,1,0,0.0,34011.0
+2025-05-07,Redes orgánicas,Familia,85.0,0,0,0.0,0.0
+2025-05-07,Meta Ads,Penal,103.0,0,0,0.0,20197.0
+2025-05-07,Redes orgánicas,Penal,632.0,0,0,0.0,0.0
+2025-05-07,Meta Ads,Familia,67.0,0,0,0.0,27815.0
+2025-05-07,Meta Ads,Familia,88.0,0,0,0.0,23067.0
+2025-05-08,Meta Ads,Familia,143.0,0,0,0.0,25916.0
+2025-05-08,Redes orgánicas,Familia,76.0,0,0,0.0,0.0
+2025-05-08,Meta Ads,Familia,67.0,1,0,0.0,26927.0
+2025-05-08,Meta Ads,Familia,20.0,1,1,3894000.0,22207.0
+2025-05-08,Google (búsqueda),Penal,19.0,1,1,7517000.0,36600.0
+2025-05-08,Referido,Familia,7.0,1,1,3175000.0,0.0
+2025-05-08,Google (búsqueda),Penal,67.0,1,0,0.0,37544.0
+2025-05-08,Directorio web,Familia,60.0,1,0,0.0,29082.0
+2025-05-08,Directorio web,Penal,50.0,0,0,0.0,27785.0
+2025-05-08,Meta Ads,Familia,152.0,0,0,0.0,23921.0
+2025-05-08,Referido,Familia,26.0,1,1,4611000.0,0.0
+2025-05-09,Redes orgánicas,Familia,130.0,0,0,0.0,0.0
+2025-05-09,Meta Ads,Familia,163.0,1,0,0.0,20426.0
+2025-05-09,Google (búsqueda),Familia,55.0,0,0,0.0,44763.0
+2025-05-09,Meta Ads,Penal,73.0,0,0,0.0,20974.0
+2025-05-09,Google (búsqueda),Penal,102.0,0,0,0.0,31081.0
+2025-05-10,Redes orgánicas,Penal,154.0,0,0,0.0,0.0
+2025-05-10,Directorio web,Penal,49.0,1,0,0.0,28136.0
+2025-05-10,Redes orgánicas,Familia,171.0,1,0,0.0,0.0
+2025-05-10,Redes orgánicas,Penal,301.0,0,0,0.0,0.0
+2025-05-10,Directorio web,Familia,15.0,1,0,0.0,28195.0
+2025-05-10,Referido,Familia,29.0,0,0,0.0,0.0
+2025-05-10,Meta Ads,Familia,127.0,0,0,0.0,28261.0
+2025-05-10,Meta Ads,Familia,182.0,0,0,0.0,26156.0
+2025-05-10,Redes orgánicas,Familia,33.0,1,0,0.0,0.0
+2025-05-11,Directorio web,Familia,30.0,0,0,0.0,25476.0
+2025-05-11,Directorio web,Familia,28.0,1,1,3639000.0,25096.0
+2025-05-11,Google (búsqueda),Familia,23.0,0,0,0.0,38203.0
+2025-05-11,Redes orgánicas,Familia,260.0,0,0,0.0,0.0
+2025-05-11,Redes orgánicas,Familia,30.0,1,1,3643000.0,0.0
+2025-05-11,Google (búsqueda),Familia,16.0,1,0,0.0,33838.0
+2025-05-11,Meta Ads,Penal,247.0,0,0,0.0,26820.0
+2025-05-11,Referido,Penal,196.0,0,0,0.0,0.0
+2025-05-11,Directorio web,Penal,49.0,0,0,0.0,31743.0
+2025-05-11,Directorio web,Penal,121.0,0,0,0.0,28042.0
+2025-05-11,Directorio web,Familia,54.0,0,0,0.0,34203.0
+2025-05-11,Redes orgánicas,Familia,53.0,1,0,0.0,0.0
+2025-05-11,Referido,Familia,91.0,1,0,0.0,0.0
+2025-05-11,Meta Ads,Penal,28.0,0,0,0.0,26458.0
+2025-05-12,Meta Ads,Familia,94.0,1,1,3848000.0,21375.0
+2025-05-12,Referido,Familia,95.0,1,0,0.0,0.0
+2025-05-12,Referido,Familia,37.0,1,0,0.0,0.0
+2025-05-12,Google (búsqueda),Penal,13.0,1,1,4298000.0,42163.0
+2025-05-12,Meta Ads,Familia,144.0,0,0,0.0,22160.0
+2025-05-13,Referido,Familia,14.0,1,1,3112000.0,0.0
+2025-05-13,Meta Ads,Familia,76.0,1,0,0.0,20901.0
+2025-05-13,Referido,Penal,40.0,1,1,5594000.0,0.0
+2025-05-13,Google (búsqueda),Penal,27.0,1,0,0.0,35595.0
+2025-05-14,Referido,Familia,66.0,1,1,4283000.0,0.0
+2025-05-14,Meta Ads,Penal,54.0,1,0,0.0,19299.0
+2025-05-14,Redes orgánicas,Penal,105.0,0,0,0.0,0.0
+2025-05-14,Meta Ads,Familia,75.0,0,0,0.0,27770.0
+2025-05-14,Meta Ads,Familia,60.0,0,0,0.0,23183.0
+2025-05-14,Referido,Penal,11.0,0,0,0.0,0.0
+2025-05-14,Directorio web,Familia,19.0,0,0,0.0,35179.0
+2025-05-14,Meta Ads,Familia,33.0,0,0,0.0,23790.0
+2025-05-14,Meta Ads,Familia,257.0,0,0,0.0,24649.0
+2025-05-15,Referido,Penal,80.0,0,0,0.0,0.0
+2025-05-15,Meta Ads,Penal,226.0,1,0,0.0,23401.0
+2025-05-15,Referido,Familia,114.0,0,0,0.0,0.0
+2025-05-15,Referido,Familia,96.0,0,0,0.0,0.0
+2025-05-15,Directorio web,Penal,5.0,1,0,0.0,35554.0
+2025-05-15,Directorio web,Penal,72.0,0,0,0.0,31699.0
+2025-05-15,Google (búsqueda),Familia,88.0,1,0,0.0,43527.0
+2025-05-16,Meta Ads,Familia,46.0,0,0,0.0,25593.0
+2025-05-16,Meta Ads,Penal,165.0,0,0,0.0,26111.0
+2025-05-16,Google (búsqueda),Familia,4.0,1,1,4657000.0,39929.0
+2025-05-16,Google (búsqueda),Penal,16.0,1,1,7013000.0,40006.0
+2025-05-16,Google (búsqueda),Penal,54.0,0,0,0.0,30466.0
+2025-05-16,Meta Ads,Penal,106.0,1,0,0.0,20403.0
+2025-05-16,Meta Ads,Penal,154.0,1,0,0.0,27866.0
+2025-05-16,Referido,Penal,12.0,0,0,0.0,0.0
+2025-05-16,Referido,Penal,113.0,1,1,7679000.0,0.0
+2025-05-16,Google (búsqueda),Penal,50.0,1,1,5419000.0,37177.0
+2025-05-17,Google (búsqueda),Familia,39.0,1,1,3751000.0,39003.0
+2025-05-17,Meta Ads,Familia,100.0,0,0,0.0,26799.0
+2025-05-17,Meta Ads,Penal,201.0,0,0,0.0,22794.0
+2025-05-17,Directorio web,Familia,29.0,0,0,0.0,27988.0
+2025-05-17,Meta Ads,Familia,166.0,1,0,0.0,21816.0
+2025-05-17,Google (búsqueda),Familia,19.0,1,0,0.0,35646.0
+2025-05-17,Google (búsqueda),Penal,86.0,0,0,0.0,43437.0
+2025-05-17,Meta Ads,Familia,182.0,0,0,0.0,23652.0
+2025-05-18,Referido,Penal,82.0,1,1,7380000.0,0.0
+2025-05-18,Referido,Familia,81.0,1,0,0.0,0.0
+2025-05-18,Referido,Familia,119.0,0,0,0.0,0.0
+2025-05-18,Meta Ads,Penal,91.0,0,0,0.0,19555.0
+2025-05-18,Redes orgánicas,Familia,365.0,1,0,0.0,0.0
+2025-05-18,Meta Ads,Familia,114.0,1,0,0.0,20431.0
+2025-05-18,Directorio web,Familia,23.0,0,0,0.0,24185.0
+2025-05-19,Google (búsqueda),Familia,83.0,0,0,0.0,33934.0
+2025-05-19,Referido,Familia,27.0,1,1,3742000.0,0.0
+2025-05-19,Google (búsqueda),Familia,29.0,0,0,0.0,33737.0
+2025-05-19,Meta Ads,Familia,47.0,1,0,0.0,21753.0
+2025-05-19,Meta Ads,Penal,205.0,0,0,0.0,22405.0
+2025-05-19,Meta Ads,Penal,172.0,0,0,0.0,22927.0
+2025-05-19,Redes orgánicas,Penal,212.0,0,0,0.0,0.0
+2025-05-20,Referido,Familia,38.0,1,1,4965000.0,0.0
+2025-05-20,Redes orgánicas,Familia,271.0,1,1,4371000.0,0.0
+2025-05-20,Google (búsqueda),Penal,30.0,1,0,0.0,41451.0
+2025-05-20,Google (búsqueda),Penal,22.0,0,0,0.0,40377.0
+2025-05-20,Google (búsqueda),Familia,89.0,0,0,0.0,36616.0
+2025-05-20,Referido,Penal,77.0,1,1,7189000.0,0.0
+2025-05-20,Directorio web,Penal,58.0,0,0,0.0,24023.0
+2025-05-20,Referido,Familia,32.0,1,0,0.0,0.0
+2025-05-20,Referido,Familia,28.0,1,1,3370000.0,0.0
+2025-05-20,Meta Ads,Penal,278.0,0,0,0.0,28769.0
+2025-05-20,Meta Ads,Familia,128.0,1,0,0.0,21441.0
+2025-05-20,Directorio web,Penal,47.0,0,0,0.0,29217.0
+2025-05-20,Redes orgánicas,Penal,177.0,1,0,0.0,0.0
+2025-05-21,Google (búsqueda),Familia,19.0,1,1,1200000.0,33548.0
+2025-05-21,Redes orgánicas,Penal,102.0,1,0,0.0,0.0
+2025-05-21,Google (búsqueda),Familia,93.0,1,0,0.0,39748.0
+2025-05-21,Redes orgánicas,Penal,30.0,1,0,0.0,0.0
+2025-05-21,Meta Ads,Familia,90.0,0,0,0.0,20707.0
+2025-05-21,Google (búsqueda),Familia,11.0,0,0,0.0,42194.0
+2025-05-21,Google (búsqueda),Familia,21.0,0,0,0.0,36323.0
+2025-05-21,Meta Ads,Familia,25.0,0,0,0.0,28307.0
+2025-05-21,Redes orgánicas,Familia,70.0,1,0,0.0,0.0
+2025-05-22,Referido,Familia,68.0,1,1,2797000.0,0.0
+2025-05-22,Meta Ads,Familia,33.0,0,0,0.0,23911.0
+2025-05-22,Meta Ads,Penal,120.0,0,0,0.0,24463.0
+2025-05-22,Directorio web,Familia,24.0,0,0,0.0,33257.0
+2025-05-22,Google (búsqueda),Penal,59.0,0,0,0.0,44552.0
+2025-05-22,Meta Ads,Penal,111.0,0,0,0.0,26115.0
+2025-05-22,Meta Ads,Familia,171.0,0,0,0.0,26471.0
+2025-05-22,Meta Ads,Familia,237.0,1,0,0.0,25410.0
+2025-05-22,Meta Ads,Familia,350.0,0,0,0.0,25772.0
+2025-05-22,Redes orgánicas,Familia,11.0,1,0,0.0,0.0
+2025-05-23,Meta Ads,Familia,102.0,0,0,0.0,22852.0
+2025-05-23,Google (búsqueda),Familia,12.0,0,0,0.0,41630.0
+2025-05-23,Redes orgánicas,Penal,224.0,0,0,0.0,0.0
+2025-05-23,Directorio web,Penal,25.0,1,1,4575000.0,24353.0
+2025-05-23,Redes orgánicas,Familia,94.0,1,0,0.0,0.0
+2025-05-23,Directorio web,Familia,110.0,1,0,0.0,30826.0
+2025-05-23,Meta Ads,Familia,172.0,1,1,4766000.0,19991.0
+2025-05-23,Redes orgánicas,Familia,91.0,0,0,0.0,0.0
+2025-05-23,Google (búsqueda),Familia,43.0,1,1,2863000.0,33669.0
+2025-05-24,Redes orgánicas,Familia,262.0,0,0,0.0,0.0
+2025-05-24,Meta Ads,Penal,136.0,1,0,0.0,26431.0
+2025-05-24,Google (búsqueda),Penal,37.0,0,0,0.0,34111.0
+2025-05-24,Referido,Familia,76.0,1,0,0.0,0.0
+2025-05-24,Meta Ads,Familia,253.0,0,0,0.0,24324.0
+2025-05-24,Directorio web,Familia,16.0,0,0,0.0,30302.0
+2025-05-24,Meta Ads,Familia,111.0,0,0,0.0,21450.0
+2025-05-24,Referido,Penal,80.0,1,1,8213000.0,0.0
+2025-05-24,Referido,Familia,15.0,1,0,0.0,0.0
+2025-05-24,Meta Ads,Familia,28.0,1,0,0.0,24729.0
+2025-05-24,Meta Ads,Familia,94.0,1,0,0.0,28420.0
+2025-05-25,Meta Ads,Familia,242.0,0,0,0.0,27357.0
+2025-05-25,Directorio web,Penal,33.0,1,1,8916000.0,34695.0
+2025-05-25,Redes orgánicas,Penal,178.0,0,0,0.0,0.0
+2025-05-25,Meta Ads,Penal,93.0,1,0,0.0,26430.0
+2025-05-25,Google (búsqueda),Familia,58.0,1,0,0.0,39743.0
+2025-05-25,Google (búsqueda),Penal,22.0,1,0,0.0,40752.0
+2025-05-26,Referido,Penal,36.0,0,0,0.0,0.0
+2025-05-26,Google (búsqueda),Penal,29.0,1,1,7887000.0,38678.0
+2025-05-26,Meta Ads,Familia,95.0,0,0,0.0,25015.0
+2025-05-26,Meta Ads,Familia,311.0,1,0,0.0,28295.0
+2025-05-26,Meta Ads,Familia,74.0,0,0,0.0,22716.0
+2025-05-26,Meta Ads,Penal,102.0,1,1,6754000.0,27977.0
+2025-05-26,Meta Ads,Penal,202.0,0,0,0.0,23917.0
+2025-05-26,Google (búsqueda),Familia,6.0,0,0,0.0,35431.0
+2025-05-26,Referido,Penal,36.0,1,1,6604000.0,0.0
+2025-05-26,Referido,Familia,65.0,1,1,3905000.0,0.0
+2025-05-26,Directorio web,Familia,119.0,1,0,0.0,32277.0
+2025-05-27,Redes orgánicas,Familia,195.0,1,0,0.0,0.0
+2025-05-27,Directorio web,Familia,7.0,0,0,0.0,28516.0
+2025-05-27,Meta Ads,Familia,105.0,0,0,0.0,24793.0
+2025-05-27,Google (búsqueda),Penal,35.0,1,0,0.0,36620.0
+2025-05-27,Meta Ads,Familia,201.0,0,0,0.0,22522.0
+2025-05-27,Meta Ads,Penal,93.0,1,0,0.0,19296.0
+2025-05-27,Referido,Familia,50.0,1,1,4370000.0,0.0
+2025-05-27,Meta Ads,Familia,55.0,0,0,0.0,23675.0
+2025-05-27,Meta Ads,Penal,373.0,0,0,0.0,20351.0
+2025-05-27,Referido,Familia,78.0,1,1,4213000.0,0.0
+2025-05-27,Redes orgánicas,Penal,217.0,0,0,0.0,0.0
+2025-05-27,Meta Ads,Penal,98.0,0,0,0.0,23177.0
+2025-05-27,Meta Ads,Penal,311.0,0,0,0.0,27919.0
+2025-05-28,Directorio web,Familia,12.0,0,0,0.0,29303.0
+2025-05-28,Redes orgánicas,Penal,91.0,0,0,0.0,0.0
+2025-05-28,Meta Ads,Familia,136.0,0,0,0.0,24173.0
+2025-05-28,Meta Ads,Penal,65.0,0,0,0.0,24651.0
+2025-05-28,Redes orgánicas,Penal,59.0,1,1,7503000.0,0.0
+2025-05-28,Meta Ads,Penal,272.0,1,0,0.0,28123.0
+2025-05-28,Google (búsqueda),Familia,21.0,0,0,0.0,34117.0
+2025-05-28,Referido,Penal,42.0,1,1,10985000.0,0.0
+2025-05-28,Google (búsqueda),Penal,59.0,0,0,0.0,36524.0
+2025-05-28,Meta Ads,Familia,461.0,1,0,0.0,23053.0
+2025-05-28,Meta Ads,Familia,139.0,0,0,0.0,20047.0
+2025-05-28,Meta Ads,Penal,244.0,1,0,0.0,27780.0
+2025-05-28,Google (búsqueda),Penal,54.0,0,0,0.0,30531.0
+2025-05-29,Google (búsqueda),Familia,23.0,0,0,0.0,41622.0
+2025-05-29,Meta Ads,Penal,143.0,0,0,0.0,26209.0
+2025-05-29,Meta Ads,Familia,118.0,0,0,0.0,21921.0
+2025-05-29,Referido,Familia,34.0,1,0,0.0,0.0
+2025-05-29,Meta Ads,Familia,182.0,0,0,0.0,24363.0
+2025-05-29,Meta Ads,Familia,147.0,0,0,0.0,26389.0
+2025-05-29,Google (búsqueda),Penal,20.0,1,0,0.0,33988.0
+2025-05-29,Directorio web,Penal,40.0,1,0,0.0,32884.0
+2025-05-29,Referido,Familia,28.0,1,0,0.0,0.0
+2025-05-29,Meta Ads,Penal,138.0,0,0,0.0,23105.0
+2025-05-30,Referido,Familia,58.0,1,0,0.0,0.0
+2025-05-30,Google (búsqueda),Familia,43.0,1,1,2924000.0,39169.0
+2025-05-30,Meta Ads,Familia,177.0,1,0,0.0,23691.0
+2025-05-30,Meta Ads,Familia,35.0,1,0,0.0,20152.0
+2025-05-30,Meta Ads,Familia,198.0,0,0,0.0,25116.0
+2025-05-30,Meta Ads,Familia,36.0,0,0,0.0,28124.0
+2025-05-30,Directorio web,Familia,19.0,1,0,0.0,27571.0
+2025-05-31,Directorio web,Familia,24.0,0,0,0.0,28436.0
+2025-05-31,Meta Ads,Familia,100.0,1,0,0.0,24058.0
+2025-05-31,Directorio web,Familia,97.0,0,0,0.0,29872.0
+2025-05-31,Google (búsqueda),Penal,27.0,1,0,0.0,36941.0
+2025-05-31,Redes orgánicas,Penal,256.0,0,0,0.0,0.0
+2025-05-31,Redes orgánicas,Penal,262.0,0,0,0.0,0.0
+2025-05-31,Meta Ads,Familia,139.0,0,0,0.0,19240.0
+2025-06-01,Google (búsqueda),Penal,20.0,1,0,0.0,43949.0
+2025-06-01,Google (búsqueda),Familia,29.0,0,0,0.0,35107.0
+2025-06-01,Referido,Familia,12.0,1,1,3978000.0,0.0
+2025-06-01,Redes orgánicas,Penal,56.0,1,0,0.0,0.0
+2025-06-01,Meta Ads,Familia,44.0,1,0,0.0,20138.0
+2025-06-01,Redes orgánicas,Penal,123.0,1,0,0.0,0.0
+2025-06-01,Meta Ads,Familia,83.0,0,0,0.0,27256.0
+2025-06-01,Meta Ads,Familia,88.0,0,0,0.0,26616.0
+2025-06-02,Google (búsqueda),Penal,19.0,1,0,0.0,32303.0
+2025-06-02,Meta Ads,Familia,237.0,0,0,0.0,28048.0
+2025-06-02,Google (búsqueda),Penal,81.0,0,0,0.0,43879.0
+2025-06-02,Google (búsqueda),Familia,46.0,1,0,0.0,38761.0
+2025-06-02,Directorio web,Penal,30.0,0,0,0.0,31972.0
+2025-06-02,Google (búsqueda),Familia,43.0,1,0,0.0,41499.0
+2025-06-02,Referido,Familia,37.0,0,0,0.0,0.0
+2025-06-02,Directorio web,Familia,51.0,0,0,0.0,34509.0
+2025-06-02,Meta Ads,Familia,142.0,1,0,0.0,21852.0
+2025-06-02,Referido,Familia,61.0,1,0,0.0,0.0
+2025-06-02,Referido,Familia,71.0,0,0,0.0,0.0
+2025-06-02,Meta Ads,Familia,245.0,1,0,0.0,25055.0
+2025-06-03,Meta Ads,Familia,6.0,0,0,0.0,23363.0
+2025-06-04,Referido,Familia,88.0,0,0,0.0,0.0
+2025-06-04,Meta Ads,Penal,172.0,0,0,0.0,21569.0
+2025-06-04,Referido,Familia,112.0,1,0,0.0,0.0
+2025-06-04,Google (búsqueda),Familia,53.0,0,0,0.0,39742.0
+2025-06-04,Meta Ads,Penal,320.0,0,0,0.0,27481.0
+2025-06-04,Referido,Familia,54.0,0,0,0.0,0.0
+2025-06-05,Redes orgánicas,Familia,94.0,0,0,0.0,0.0
+2025-06-05,Google (búsqueda),Familia,125.0,1,0,0.0,32359.0
+2025-06-05,Meta Ads,Familia,327.0,0,0,0.0,27910.0
+2025-06-05,Meta Ads,Familia,91.0,1,1,4389000.0,26833.0
+2025-06-05,Directorio web,Familia,77.0,1,0,0.0,26726.0
+2025-06-05,Meta Ads,Familia,131.0,0,0,0.0,26608.0
+2025-06-05,Google (búsqueda),Familia,51.0,1,1,4350000.0,34534.0
+2025-06-05,Google (búsqueda),Penal,50.0,1,1,10554000.0,40473.0
+2025-06-05,Meta Ads,Familia,182.0,0,0,0.0,20506.0
+2025-06-05,Meta Ads,Familia,272.0,0,0,0.0,19975.0
+2025-06-05,Meta Ads,Penal,198.0,1,1,8927000.0,25137.0
+2025-06-05,Redes orgánicas,Penal,57.0,0,0,0.0,0.0
+2025-06-05,Meta Ads,Penal,75.0,1,1,6468000.0,25827.0
+2025-06-05,Referido,Familia,65.0,1,0,0.0,0.0
+2025-06-06,Directorio web,Penal,22.0,1,0,0.0,33905.0
+2025-06-06,Meta Ads,Familia,129.0,1,0,0.0,21553.0
+2025-06-06,Meta Ads,Penal,127.0,0,0,0.0,23838.0
+2025-06-06,Meta Ads,Familia,204.0,1,0,0.0,24251.0
+2025-06-06,Google (búsqueda),Penal,21.0,0,0,0.0,31489.0
+2025-06-06,Google (búsqueda),Familia,87.0,1,1,3454000.0,39084.0
+2025-06-07,Meta Ads,Familia,168.0,1,0,0.0,23518.0
+2025-06-07,Meta Ads,Penal,114.0,1,1,7177000.0,27872.0
+2025-06-07,Meta Ads,Familia,149.0,0,0,0.0,23777.0
+2025-06-07,Referido,Familia,59.0,1,1,3950000.0,0.0
+2025-06-07,Meta Ads,Familia,264.0,0,0,0.0,27696.0
+2025-06-07,Directorio web,Penal,63.0,0,0,0.0,32519.0
+2025-06-07,Google (búsqueda),Familia,106.0,0,0,0.0,32719.0
+2025-06-07,Referido,Penal,13.0,1,0,0.0,0.0
+2025-06-07,Meta Ads,Familia,173.0,1,1,1935000.0,23553.0
+2025-06-07,Google (búsqueda),Familia,41.0,0,0,0.0,39288.0
+2025-06-07,Meta Ads,Familia,66.0,0,0,0.0,24141.0
+2025-06-07,Meta Ads,Penal,76.0,0,0,0.0,23088.0
+2025-06-07,Google (búsqueda),Penal,61.0,1,0,0.0,40101.0
+2025-06-08,Redes orgánicas,Familia,38.0,0,0,0.0,0.0
+2025-06-08,Redes orgánicas,Familia,117.0,0,0,0.0,0.0
+2025-06-08,Google (búsqueda),Familia,58.0,1,1,3924000.0,36900.0
+2025-06-08,Meta Ads,Penal,216.0,0,0,0.0,28081.0
+2025-06-08,Google (búsqueda),Familia,58.0,0,0,0.0,31760.0
+2025-06-08,Google (búsqueda),Familia,20.0,0,0,0.0,39424.0
+2025-06-08,Directorio web,Familia,98.0,1,0,0.0,26688.0
+2025-06-08,Referido,Familia,24.0,1,1,2943000.0,0.0
+2025-06-09,Meta Ads,Familia,189.0,0,0,0.0,21540.0
+2025-06-09,Google (búsqueda),Familia,28.0,0,0,0.0,38558.0
+2025-06-09,Meta Ads,Familia,433.0,0,0,0.0,25325.0
+2025-06-09,Directorio web,Penal,104.0,0,0,0.0,30835.0
+2025-06-09,Meta Ads,Familia,86.0,0,0,0.0,23164.0
+2025-06-09,Meta Ads,Penal,172.0,1,0,0.0,25861.0
+2025-06-09,Meta Ads,Penal,54.0,1,0,0.0,25334.0
+2025-06-09,Meta Ads,Familia,139.0,0,0,0.0,22271.0
+2025-06-09,Google (búsqueda),Penal,44.0,1,1,6955000.0,43050.0
+2025-06-09,Google (búsqueda),Penal,36.0,0,0,0.0,36919.0
+2025-06-10,Google (búsqueda),Familia,43.0,1,1,2915000.0,44827.0
+2025-06-10,Meta Ads,Familia,139.0,0,0,0.0,27285.0
+2025-06-10,Meta Ads,Familia,229.0,0,0,0.0,28727.0
+2025-06-10,Meta Ads,Familia,56.0,1,0,0.0,20404.0
+2025-06-10,Google (búsqueda),Penal,58.0,1,0,0.0,44155.0
+2025-06-10,Meta Ads,Penal,152.0,1,1,4770000.0,26238.0
+2025-06-10,Meta Ads,Penal,382.0,0,0,0.0,20901.0
+2025-06-10,Google (búsqueda),Penal,35.0,1,0,0.0,42487.0
+2025-06-10,Referido,Familia,55.0,1,1,3129000.0,0.0
+2025-06-10,Google (búsqueda),Penal,35.0,1,1,9431000.0,33562.0
+2025-06-10,Redes orgánicas,Penal,207.0,1,1,4631000.0,0.0
+2025-06-11,Google (búsqueda),Familia,99.0,0,0,0.0,32591.0
+2025-06-11,Meta Ads,Penal,76.0,0,0,0.0,23092.0
+2025-06-11,Google (búsqueda),Familia,37.0,0,0,0.0,31118.0
+2025-06-11,Referido,Penal,59.0,1,1,9347000.0,0.0
+2025-06-11,Google (búsqueda),Familia,104.0,1,0,0.0,37467.0
+2025-06-11,Meta Ads,Familia,113.0,0,0,0.0,26890.0
+2025-06-11,Referido,Penal,8.0,1,1,6308000.0,0.0
+2025-06-11,Meta Ads,Familia,76.0,1,0,0.0,22780.0
+2025-06-12,Referido,Penal,50.0,1,1,7468000.0,0.0
+2025-06-12,Meta Ads,Familia,208.0,0,0,0.0,22638.0
+2025-06-12,Google (búsqueda),Familia,18.0,0,0,0.0,44239.0
+2025-06-12,Meta Ads,Penal,319.0,1,0,0.0,28192.0
+2025-06-12,Meta Ads,Familia,409.0,0,0,0.0,25208.0
+2025-06-12,Google (búsqueda),Penal,21.0,0,0,0.0,43769.0
+2025-06-12,Meta Ads,Familia,164.0,0,0,0.0,20233.0
+2025-06-12,Google (búsqueda),Familia,30.0,1,0,0.0,37316.0
+2025-06-12,Referido,Penal,12.0,1,1,5129000.0,0.0
+2025-06-12,Meta Ads,Familia,134.0,0,0,0.0,22502.0
+2025-06-12,Directorio web,Penal,9.0,1,1,4735000.0,33947.0
+2025-06-12,Google (búsqueda),Penal,5.0,1,1,8639000.0,41867.0
+2025-06-12,Redes orgánicas,Familia,97.0,0,0,0.0,0.0
+2025-06-12,Redes orgánicas,Penal,147.0,0,0,0.0,0.0
+2025-06-13,Meta Ads,Familia,299.0,0,0,0.0,23756.0
+2025-06-13,Meta Ads,Penal,201.0,1,0,0.0,27959.0
+2025-06-13,Google (búsqueda),Penal,94.0,0,0,0.0,35906.0
+2025-06-13,Meta Ads,Familia,101.0,0,0,0.0,25222.0
+2025-06-13,Meta Ads,Familia,108.0,0,0,0.0,26058.0
+2025-06-13,Meta Ads,Penal,322.0,1,1,8131000.0,22115.0
+2025-06-13,Meta Ads,Familia,110.0,0,0,0.0,19635.0
+2025-06-14,Meta Ads,Familia,123.0,1,0,0.0,28349.0
+2025-06-14,Google (búsqueda),Familia,21.0,1,1,3919000.0,30470.0
+2025-06-14,Referido,Familia,141.0,0,0,0.0,0.0
+2025-06-14,Google (búsqueda),Penal,208.0,0,0,0.0,44992.0
+2025-06-15,Referido,Familia,120.0,1,0,0.0,0.0
+2025-06-15,Redes orgánicas,Familia,204.0,1,0,0.0,0.0
+2025-06-15,Referido,Familia,67.0,1,1,3287000.0,0.0
+2025-06-15,Directorio web,Familia,84.0,0,0,0.0,26696.0
+2025-06-15,Meta Ads,Familia,212.0,0,0,0.0,24615.0
+2025-06-15,Meta Ads,Familia,249.0,0,0,0.0,23502.0
+2025-06-15,Directorio web,Penal,24.0,0,0,0.0,30450.0
+2025-06-15,Meta Ads,Penal,196.0,1,0,0.0,20975.0
+2025-06-16,Meta Ads,Familia,215.0,0,0,0.0,27734.0
+2025-06-16,Referido,Familia,23.0,1,0,0.0,0.0
+2025-06-16,Meta Ads,Familia,117.0,0,0,0.0,20574.0
+2025-06-16,Meta Ads,Penal,57.0,0,0,0.0,20746.0
+2025-06-16,Directorio web,Familia,15.0,0,0,0.0,24865.0
+2025-06-16,Directorio web,Familia,24.0,0,0,0.0,26000.0
+2025-06-16,Meta Ads,Penal,202.0,0,0,0.0,20070.0
+2025-06-16,Google (búsqueda),Familia,22.0,1,0,0.0,36243.0
+2025-06-17,Google (búsqueda),Familia,102.0,1,1,2933000.0,34262.0
+2025-06-17,Meta Ads,Familia,86.0,0,0,0.0,20997.0
+2025-06-17,Meta Ads,Penal,178.0,0,0,0.0,26862.0
+2025-06-17,Redes orgánicas,Familia,20.0,0,0,0.0,0.0
+2025-06-17,Meta Ads,Familia,124.0,1,0,0.0,22573.0
+2025-06-18,Meta Ads,Familia,68.0,0,0,0.0,27298.0
+2025-06-18,Google (búsqueda),Penal,56.0,0,0,0.0,38124.0
+2025-06-18,Meta Ads,Familia,214.0,0,0,0.0,22040.0
+2025-06-18,Directorio web,Penal,75.0,0,0,0.0,31314.0
+2025-06-18,Meta Ads,Penal,163.0,0,0,0.0,22940.0
+2025-06-18,Google (búsqueda),Penal,3.0,1,0,0.0,42504.0
+2025-06-18,Referido,Familia,65.0,1,0,0.0,0.0
+2025-06-18,Redes orgánicas,Familia,163.0,1,0,0.0,0.0
+2025-06-19,Referido,Penal,44.0,0,0,0.0,0.0
+2025-06-19,Meta Ads,Familia,297.0,0,0,0.0,22253.0
+2025-06-19,Redes orgánicas,Familia,135.0,0,0,0.0,0.0
+2025-06-19,Referido,Penal,158.0,1,1,5089000.0,0.0
+2025-06-19,Meta Ads,Familia,93.0,0,0,0.0,26333.0
+2025-06-19,Meta Ads,Penal,72.0,0,0,0.0,26435.0
+2025-06-19,Google (búsqueda),Penal,16.0,1,1,8887000.0,41686.0
+2025-06-19,Referido,Penal,55.0,0,0,0.0,0.0
+2025-06-20,Referido,Penal,14.0,1,1,5738000.0,0.0
+2025-06-20,Directorio web,Familia,24.0,1,1,3517000.0,29830.0
+2025-06-20,Google (búsqueda),Penal,21.0,0,0,0.0,36118.0
+2025-06-20,Referido,Familia,26.0,1,1,4524000.0,0.0
+2025-06-20,Directorio web,Penal,43.0,1,1,7329000.0,28898.0
+2025-06-20,Meta Ads,Penal,143.0,0,0,0.0,27737.0
+2025-06-20,Directorio web,Familia,80.0,1,1,3245000.0,32434.0
+2025-06-20,Meta Ads,Familia,233.0,0,0,0.0,22219.0
+2025-06-20,Referido,Familia,24.0,0,0,0.0,0.0
+2025-06-20,Referido,Familia,94.0,1,0,0.0,0.0
+2025-06-20,Google (búsqueda),Penal,62.0,1,0,0.0,34142.0
+2025-06-20,Meta Ads,Familia,91.0,0,0,0.0,28770.0
+2025-06-20,Meta Ads,Familia,44.0,0,0,0.0,26327.0
+2025-06-21,Directorio web,Penal,59.0,0,0,0.0,30666.0
+2025-06-21,Google (búsqueda),Familia,12.0,0,0,0.0,38768.0
+2025-06-21,Meta Ads,Familia,237.0,0,0,0.0,19935.0
+2025-06-21,Google (búsqueda),Familia,109.0,0,0,0.0,36044.0
+2025-06-21,Google (búsqueda),Penal,74.0,0,0,0.0,33276.0
+2025-06-21,Meta Ads,Familia,158.0,0,0,0.0,22451.0
+2025-06-21,Google (búsqueda),Familia,14.0,0,0,0.0,32104.0
+2025-06-21,Meta Ads,Penal,209.0,0,0,0.0,22769.0
+2025-06-21,Meta Ads,Familia,131.0,0,0,0.0,26747.0
+2025-06-22,Google (búsqueda),Familia,38.0,0,0,0.0,45285.0
+2025-06-22,Meta Ads,Familia,99.0,0,0,0.0,24388.0
+2025-06-22,Google (búsqueda),Familia,98.0,0,0,0.0,35115.0
+2025-06-22,Referido,Familia,22.0,1,0,0.0,0.0
+2025-06-22,Google (búsqueda),Familia,75.0,1,1,4190000.0,38886.0
+2025-06-22,Google (búsqueda),Familia,31.0,1,0,0.0,35509.0
+2025-06-22,Directorio web,Familia,66.0,0,0,0.0,32873.0
+2025-06-23,Redes orgánicas,Familia,236.0,0,0,0.0,0.0
+2025-06-23,Redes orgánicas,Penal,95.0,0,0,0.0,0.0
+2025-06-23,Google (búsqueda),Penal,15.0,1,1,4455000.0,30962.0
+2025-06-23,Directorio web,Familia,48.0,1,1,3374000.0,31165.0
+2025-06-23,Directorio web,Familia,36.0,1,0,0.0,29519.0
+2025-06-23,Meta Ads,Penal,187.0,0,0,0.0,26255.0
+2025-06-23,Directorio web,Familia,37.0,1,0,0.0,26670.0
+2025-06-23,Redes orgánicas,Familia,58.0,1,0,0.0,0.0
+2025-06-23,Directorio web,Penal,28.0,1,1,5824000.0,32998.0
+2025-06-23,Meta Ads,Penal,121.0,1,1,6550000.0,27747.0
+2025-06-24,Meta Ads,Penal,272.0,0,0,0.0,19294.0
+2025-06-24,Redes orgánicas,Familia,180.0,0,0,0.0,0.0
+2025-06-24,Meta Ads,Penal,157.0,0,0,0.0,25100.0
+2025-06-24,Directorio web,Familia,36.0,1,1,3376000.0,34189.0
+2025-06-25,Meta Ads,Familia,136.0,0,0,0.0,19228.0
+2025-06-25,Referido,Familia,97.0,1,1,2803000.0,0.0
+2025-06-25,Meta Ads,Familia,119.0,0,0,0.0,27567.0
+2025-06-25,Referido,Familia,11.0,1,1,3980000.0,0.0
+2025-06-25,Redes orgánicas,Familia,52.0,0,0,0.0,0.0
+2025-06-25,Google (búsqueda),Familia,46.0,1,0,0.0,37502.0
+2025-06-26,Google (búsqueda),Familia,62.0,0,0,0.0,42140.0
+2025-06-26,Referido,Penal,140.0,1,1,5421000.0,0.0
+2025-06-26,Meta Ads,Familia,99.0,0,0,0.0,27806.0
+2025-06-26,Referido,Familia,14.0,1,1,4198000.0,0.0
+2025-06-26,Referido,Penal,71.0,1,0,0.0,0.0
+2025-06-26,Redes orgánicas,Familia,224.0,0,0,0.0,0.0
+2025-06-26,Referido,Familia,33.0,0,0,0.0,0.0
+2025-06-26,Redes orgánicas,Familia,179.0,1,1,2777000.0,0.0
+2025-06-26,Google (búsqueda),Familia,55.0,1,1,3218000.0,33704.0
+2025-06-27,Directorio web,Familia,103.0,0,0,0.0,24840.0
+2025-06-27,Google (búsqueda),Familia,17.0,1,0,0.0,38347.0
+2025-06-27,Referido,Penal,11.0,1,1,8135000.0,0.0
+2025-06-27,Google (búsqueda),Familia,43.0,1,0,0.0,43766.0
+2025-06-27,Google (búsqueda),Penal,73.0,1,1,6148000.0,44603.0
+2025-06-27,Google (búsqueda),Penal,39.0,1,1,6840000.0,40582.0
+2025-06-27,Meta Ads,Familia,407.0,0,0,0.0,26996.0
+2025-06-27,Referido,Familia,36.0,1,1,4282000.0,0.0
+2025-06-27,Meta Ads,Familia,359.0,0,0,0.0,23158.0
+2025-06-27,Meta Ads,Familia,57.0,0,0,0.0,21182.0
+2025-06-27,Redes orgánicas,Penal,115.0,0,0,0.0,0.0
+2025-06-27,Directorio web,Familia,105.0,1,0,0.0,28788.0
+2025-06-27,Referido,Familia,21.0,1,0,0.0,0.0
+2025-06-27,Google (búsqueda),Penal,62.0,1,0,0.0,44593.0
+2025-06-28,Meta Ads,Familia,58.0,0,0,0.0,21134.0
+2025-06-28,Meta Ads,Penal,130.0,1,0,0.0,24902.0
+2025-06-28,Referido,Familia,41.0,0,0,0.0,0.0
+2025-06-28,Directorio web,Penal,44.0,1,0,0.0,34735.0
+2025-06-28,Referido,Penal,42.0,0,0,0.0,0.0
+2025-06-28,Meta Ads,Familia,75.0,1,0,0.0,20186.0
+2025-06-28,Referido,Familia,69.0,0,0,0.0,0.0
+2025-06-28,Referido,Familia,4.0,1,1,3463000.0,0.0
+2025-06-28,Meta Ads,Familia,90.0,0,0,0.0,26810.0
+2025-06-28,Meta Ads,Familia,122.0,0,0,0.0,25808.0
+2025-06-28,Meta Ads,Familia,126.0,1,0,0.0,24553.0
+2025-06-29,Google (búsqueda),Familia,23.0,1,0,0.0,33571.0
+2025-06-29,Redes orgánicas,Penal,225.0,0,0,0.0,0.0
+2025-06-29,Meta Ads,Familia,55.0,0,0,0.0,24566.0
+2025-06-29,Redes orgánicas,Penal,231.0,1,0,0.0,0.0
+2025-06-29,Referido,Familia,62.0,0,0,0.0,0.0
+2025-06-29,Meta Ads,Familia,174.0,0,0,0.0,21832.0
+2025-06-29,Meta Ads,Familia,46.0,1,0,0.0,19836.0
+2025-06-29,Directorio web,Penal,21.0,0,0,0.0,31451.0
+2025-06-29,Meta Ads,Familia,176.0,0,0,0.0,24774.0
+2025-06-30,Meta Ads,Penal,91.0,0,0,0.0,24453.0
+2025-06-30,Google (búsqueda),Penal,26.0,0,0,0.0,38704.0
+2025-06-30,Google (búsqueda),Familia,40.0,1,1,3318000.0,30556.0
+2025-06-30,Directorio web,Familia,146.0,1,0,0.0,32151.0
+2025-06-30,Referido,Familia,24.0,1,1,4942000.0,0.0
+2025-06-30,Directorio web,Familia,54.0,1,0,0.0,31076.0
+2025-06-30,Meta Ads,Penal,72.0,1,1,8727000.0,20283.0
+2025-06-30,Google (búsqueda),Penal,124.0,0,0,0.0,30618.0
+2025-06-30,Meta Ads,Penal,108.0,0,0,0.0,25926.0
+2025-06-30,Referido,Penal,64.0,1,1,7486000.0,0.0
+2025-07-01,Referido,Penal,44.0,1,1,7532000.0,0.0
+2025-07-01,Redes orgánicas,Penal,155.0,0,0,0.0,0.0
+2025-07-01,Google (búsqueda),Familia,62.0,0,0,0.0,39021.0
+2025-07-01,Redes orgánicas,Familia,98.0,1,0,0.0,0.0
+2025-07-01,Meta Ads,Penal,66.0,1,0,0.0,25577.0
+2025-07-01,Meta Ads,Penal,219.0,0,0,0.0,27397.0
+2025-07-01,Directorio web,Penal,58.0,0,0,0.0,33716.0
+2025-07-01,Meta Ads,Familia,397.0,0,0,0.0,23668.0
+2025-07-01,Meta Ads,Familia,88.0,0,0,0.0,20214.0
+2025-07-01,Redes orgánicas,Familia,94.0,0,0,0.0,0.0
+2025-07-01,Google (búsqueda),Familia,28.0,1,0,0.0,38838.0
+2025-07-02,Redes orgánicas,Penal,269.0,0,0,0.0,0.0
+2025-07-02,Google (búsqueda),Penal,58.0,1,0,0.0,33784.0
+2025-07-02,Meta Ads,Penal,139.0,0,0,0.0,22090.0
+2025-07-02,Redes orgánicas,Familia,142.0,0,0,0.0,0.0
+2025-07-03,Redes orgánicas,Familia,25.0,1,0,0.0,0.0
+2025-07-03,Google (búsqueda),Familia,27.0,1,0,0.0,44530.0
+2025-07-03,Google (búsqueda),Penal,49.0,1,0,0.0,36351.0
+2025-07-03,Meta Ads,Familia,195.0,1,1,4282000.0,23397.0
+2025-07-03,Referido,Penal,13.0,0,0,0.0,0.0
+2025-07-03,Redes orgánicas,Penal,92.0,0,0,0.0,0.0
+2025-07-03,Google (búsqueda),Familia,46.0,0,0,0.0,33009.0
+2025-07-03,Redes orgánicas,Familia,100.0,1,0,0.0,0.0
+2025-07-03,Google (búsqueda),Familia,109.0,1,1,1725000.0,42584.0
+2025-07-03,Google (búsqueda),Penal,19.0,0,0,0.0,40750.0
+2025-07-03,Redes orgánicas,Familia,75.0,1,1,4532000.0,0.0
+2025-07-04,Referido,Penal,16.0,1,0,0.0,0.0
+2025-07-04,Meta Ads,Familia,258.0,1,0,0.0,24664.0
+2025-07-04,Google (búsqueda),Familia,33.0,0,0,0.0,37548.0
+2025-07-04,Referido,Penal,77.0,0,0,0.0,0.0
+2025-07-04,Redes orgánicas,Familia,79.0,0,0,0.0,0.0
+2025-07-04,Meta Ads,Familia,138.0,0,0,0.0,22318.0
+2025-07-04,Meta Ads,Familia,139.0,0,0,0.0,24479.0
+2025-07-04,Meta Ads,Penal,74.0,0,0,0.0,27527.0
+2025-07-05,Meta Ads,Penal,227.0,0,0,0.0,24482.0
+2025-07-05,Meta Ads,Familia,121.0,0,0,0.0,24841.0
+2025-07-05,Meta Ads,Penal,39.0,1,0,0.0,28753.0
+2025-07-05,Google (búsqueda),Familia,38.0,0,0,0.0,45000.0
+2025-07-05,Google (búsqueda),Familia,93.0,0,0,0.0,36580.0
+2025-07-05,Referido,Familia,17.0,1,1,4789000.0,0.0
+2025-07-05,Referido,Familia,31.0,1,1,3726000.0,0.0
+2025-07-05,Meta Ads,Familia,503.0,0,0,0.0,25635.0
+2025-07-05,Meta Ads,Penal,312.0,0,0,0.0,20939.0
+2025-07-05,Google (búsqueda),Penal,22.0,0,0,0.0,38192.0
+2025-07-05,Meta Ads,Familia,247.0,1,0,0.0,25205.0
+2025-07-06,Google (búsqueda),Familia,28.0,0,0,0.0,41918.0
+2025-07-06,Google (búsqueda),Penal,127.0,0,0,0.0,34288.0
+2025-07-06,Meta Ads,Familia,31.0,0,0,0.0,22198.0
+2025-07-06,Meta Ads,Penal,171.0,1,0,0.0,22835.0
+2025-07-06,Directorio web,Penal,97.0,1,0,0.0,28686.0
+2025-07-06,Meta Ads,Familia,329.0,0,0,0.0,21722.0
+2025-07-06,Google (búsqueda),Familia,57.0,1,1,3791000.0,32273.0
+2025-07-06,Directorio web,Penal,74.0,1,1,7192000.0,25982.0
+2025-07-06,Redes orgánicas,Penal,71.0,1,0,0.0,0.0
+2025-07-07,Google (búsqueda),Familia,78.0,1,1,3160000.0,34691.0
+2025-07-07,Directorio web,Familia,39.0,0,0,0.0,31997.0
+2025-07-07,Referido,Penal,27.0,1,0,0.0,0.0
+2025-07-07,Google (búsqueda),Penal,17.0,0,0,0.0,32639.0
+2025-07-07,Meta Ads,Penal,84.0,0,0,0.0,25805.0
+2025-07-07,Google (búsqueda),Penal,7.0,1,0,0.0,36680.0
+2025-07-07,Google (búsqueda),Penal,4.0,1,0,0.0,30599.0
+2025-07-07,Meta Ads,Penal,145.0,0,0,0.0,24473.0
+2025-07-07,Meta Ads,Penal,169.0,0,0,0.0,22295.0
+2025-07-07,Meta Ads,Penal,335.0,1,0,0.0,25676.0
+2025-07-08,Directorio web,Familia,47.0,1,1,3571000.0,24556.0
+2025-07-08,Google (búsqueda),Familia,56.0,1,1,3233000.0,30672.0
+2025-07-08,Redes orgánicas,Penal,86.0,1,0,0.0,0.0
+2025-07-08,Google (búsqueda),Familia,88.0,1,0,0.0,30877.0
+2025-07-08,Meta Ads,Penal,167.0,0,0,0.0,20014.0
+2025-07-08,Directorio web,Familia,18.0,1,0,0.0,28962.0
+2025-07-08,Referido,Penal,97.0,1,1,8687000.0,0.0
+2025-07-08,Google (búsqueda),Familia,10.0,1,1,2801000.0,42837.0
+2025-07-08,Referido,Familia,45.0,1,0,0.0,0.0
+2025-07-08,Google (búsqueda),Penal,187.0,1,0,0.0,34181.0
+2025-07-08,Google (búsqueda),Penal,7.0,0,0,0.0,30954.0
+2025-07-08,Meta Ads,Familia,202.0,0,0,0.0,19941.0
+2025-07-08,Google (búsqueda),Familia,127.0,0,0,0.0,40208.0
+2025-07-09,Redes orgánicas,Familia,170.0,0,0,0.0,0.0
+2025-07-09,Meta Ads,Familia,54.0,0,0,0.0,19718.0
+2025-07-09,Redes orgánicas,Familia,139.0,1,0,0.0,0.0
+2025-07-09,Referido,Penal,26.0,0,0,0.0,0.0
+2025-07-09,Redes orgánicas,Familia,180.0,0,0,0.0,0.0
+2025-07-09,Redes orgánicas,Familia,210.0,1,0,0.0,0.0
+2025-07-09,Meta Ads,Penal,84.0,1,0,0.0,19729.0
+2025-07-09,Referido,Familia,59.0,1,1,3523000.0,0.0
+2025-07-10,Meta Ads,Familia,176.0,0,0,0.0,27273.0
+2025-07-10,Referido,Familia,56.0,1,1,2679000.0,0.0
+2025-07-10,Referido,Familia,24.0,1,0,0.0,0.0
+2025-07-10,Meta Ads,Familia,91.0,0,0,0.0,24081.0
+2025-07-10,Referido,Familia,71.0,1,1,2813000.0,0.0
+2025-07-10,Google (búsqueda),Familia,22.0,0,0,0.0,40724.0
+2025-07-11,Google (búsqueda),Penal,53.0,1,0,0.0,42497.0
+2025-07-11,Meta Ads,Familia,71.0,1,0,0.0,19560.0
+2025-07-11,Referido,Penal,46.0,1,1,6516000.0,0.0
+2025-07-11,Redes orgánicas,Penal,190.0,0,0,0.0,0.0
+2025-07-11,Meta Ads,Penal,87.0,1,1,4754000.0,27413.0
+2025-07-11,Google (búsqueda),Familia,31.0,1,1,3181000.0,43221.0
+2025-07-11,Google (búsqueda),Penal,37.0,1,1,5177000.0,44970.0
+2025-07-12,Meta Ads,Familia,228.0,1,0,0.0,21258.0
+2025-07-12,Meta Ads,Penal,59.0,0,0,0.0,20375.0
+2025-07-12,Referido,Penal,6.0,1,0,0.0,0.0
+2025-07-12,Redes orgánicas,Penal,116.0,0,0,0.0,0.0
+2025-07-12,Referido,Penal,37.0,0,0,0.0,0.0
+2025-07-12,Referido,Penal,155.0,0,0,0.0,0.0
+2025-07-12,Meta Ads,Familia,354.0,0,0,0.0,25868.0
+2025-07-12,Redes orgánicas,Penal,178.0,0,0,0.0,0.0
+2025-07-12,Directorio web,Familia,44.0,0,0,0.0,24922.0
+2025-07-13,Google (búsqueda),Familia,33.0,1,0,0.0,44534.0
+2025-07-13,Meta Ads,Familia,114.0,0,0,0.0,22027.0
+2025-07-13,Directorio web,Penal,124.0,1,0,0.0,33062.0
+2025-07-13,Meta Ads,Penal,22.0,0,0,0.0,25894.0
+2025-07-13,Meta Ads,Penal,148.0,0,0,0.0,21469.0
+2025-07-13,Meta Ads,Penal,78.0,0,0,0.0,20758.0
+2025-07-13,Directorio web,Penal,17.0,0,0,0.0,24344.0
+2025-07-13,Meta Ads,Familia,191.0,0,0,0.0,25865.0
+2025-07-13,Meta Ads,Familia,230.0,0,0,0.0,26214.0
+2025-07-13,Meta Ads,Familia,78.0,0,0,0.0,19549.0
+2025-07-13,Google (búsqueda),Penal,7.0,0,0,0.0,44899.0
+2025-07-13,Meta Ads,Familia,99.0,0,0,0.0,25909.0
+2025-07-13,Directorio web,Penal,62.0,0,0,0.0,28861.0
+2025-07-14,Google (búsqueda),Penal,34.0,0,0,0.0,41281.0
+2025-07-14,Meta Ads,Familia,194.0,1,1,3036000.0,23211.0
+2025-07-14,Meta Ads,Penal,95.0,1,1,10014000.0,23569.0
+2025-07-14,Meta Ads,Familia,515.0,0,0,0.0,24870.0
+2025-07-14,Directorio web,Penal,28.0,1,1,5624000.0,31486.0
+2025-07-14,Redes orgánicas,Familia,220.0,0,0,0.0,0.0
+2025-07-14,Google (búsqueda),Familia,58.0,0,0,0.0,45545.0
+2025-07-15,Google (búsqueda),Familia,7.0,0,0,0.0,38318.0
+2025-07-15,Redes orgánicas,Penal,50.0,1,0,0.0,0.0
+2025-07-15,Referido,Familia,91.0,0,0,0.0,0.0
+2025-07-15,Redes orgánicas,Familia,253.0,0,0,0.0,0.0
+2025-07-15,Directorio web,Penal,106.0,0,0,0.0,26367.0
+2025-07-16,Meta Ads,Penal,234.0,0,0,0.0,24317.0
+2025-07-16,Directorio web,Familia,11.0,1,0,0.0,28835.0
+2025-07-16,Google (búsqueda),Penal,29.0,1,1,5271000.0,38453.0
+2025-07-17,Meta Ads,Penal,235.0,0,0,0.0,19640.0
+2025-07-17,Redes orgánicas,Familia,25.0,1,1,3595000.0,0.0
+2025-07-17,Google (búsqueda),Penal,31.0,1,0,0.0,31939.0
+2025-07-17,Meta Ads,Penal,91.0,0,0,0.0,21040.0
+2025-07-17,Meta Ads,Familia,157.0,0,0,0.0,25257.0
+2025-07-18,Google (búsqueda),Penal,55.0,0,0,0.0,40960.0
+2025-07-18,Google (búsqueda),Penal,63.0,1,0,0.0,43418.0
+2025-07-18,Meta Ads,Familia,168.0,0,0,0.0,24899.0
+2025-07-18,Meta Ads,Familia,278.0,0,0,0.0,19313.0
+2025-07-18,Referido,Penal,15.0,1,0,0.0,0.0
+2025-07-18,Google (búsqueda),Familia,38.0,0,0,0.0,42777.0
+2025-07-18,Referido,Familia,44.0,1,0,0.0,0.0
+2025-07-19,Meta Ads,Familia,111.0,0,0,0.0,20215.0
+2025-07-19,Meta Ads,Penal,209.0,1,1,6120000.0,28263.0
+2025-07-19,Referido,Penal,41.0,0,0,0.0,0.0
+2025-07-19,Directorio web,Familia,23.0,0,0,0.0,28695.0
+2025-07-19,Meta Ads,Familia,93.0,1,0,0.0,24486.0
+2025-07-19,Referido,Penal,62.0,1,1,10648000.0,0.0
+2025-07-19,Referido,Penal,63.0,1,1,6948000.0,0.0
+2025-07-19,Meta Ads,Familia,193.0,0,0,0.0,23645.0
+2025-07-20,Meta Ads,Penal,172.0,1,0,0.0,24718.0
+2025-07-20,Google (búsqueda),Penal,119.0,1,0,0.0,44183.0
+2025-07-20,Google (búsqueda),Penal,49.0,1,0,0.0,40327.0
+2025-07-20,Google (búsqueda),Penal,147.0,0,0,0.0,40317.0
+2025-07-20,Meta Ads,Penal,117.0,0,0,0.0,26289.0
+2025-07-20,Meta Ads,Familia,84.0,0,0,0.0,21908.0
+2025-07-20,Meta Ads,Penal,84.0,0,0,0.0,19371.0
+2025-07-20,Meta Ads,Penal,122.0,1,0,0.0,26484.0
+2025-07-20,Meta Ads,Familia,196.0,0,0,0.0,19797.0
+2025-07-20,Referido,Penal,19.0,1,1,6220000.0,0.0
+2025-07-21,Google (búsqueda),Familia,47.0,1,0,0.0,38348.0
+2025-07-21,Google (búsqueda),Familia,11.0,0,0,0.0,41850.0
+2025-07-21,Referido,Penal,49.0,1,0,0.0,0.0
+2025-07-21,Google (búsqueda),Familia,78.0,0,0,0.0,32454.0
+2025-07-21,Redes orgánicas,Penal,85.0,1,0,0.0,0.0
+2025-07-21,Redes orgánicas,Familia,65.0,1,1,3268000.0,0.0
+2025-07-21,Meta Ads,Familia,65.0,0,0,0.0,27231.0
+2025-07-22,Referido,Penal,32.0,0,0,0.0,0.0
+2025-07-22,Referido,Familia,104.0,1,1,3786000.0,0.0
+2025-07-22,Directorio web,Familia,80.0,1,0,0.0,30389.0
+2025-07-22,Google (búsqueda),Familia,44.0,1,1,2521000.0,33933.0
+2025-07-22,Referido,Penal,38.0,1,1,4485000.0,0.0
+2025-07-22,Meta Ads,Familia,168.0,0,0,0.0,22009.0
+2025-07-23,Referido,Familia,57.0,1,1,2278000.0,0.0
+2025-07-23,Directorio web,Familia,75.0,1,0,0.0,31271.0
+2025-07-23,Redes orgánicas,Penal,217.0,1,1,4310000.0,0.0
+2025-07-23,Redes orgánicas,Penal,50.0,0,0,0.0,0.0
+2025-07-23,Meta Ads,Penal,114.0,0,0,0.0,25113.0
+2025-07-23,Referido,Penal,71.0,1,1,6423000.0,0.0
+2025-07-23,Google (búsqueda),Penal,20.0,0,0,0.0,32227.0
+2025-07-24,Referido,Familia,52.0,1,1,2792000.0,0.0
+2025-07-24,Directorio web,Penal,82.0,1,1,5926000.0,25117.0
+2025-07-24,Redes orgánicas,Penal,170.0,1,1,6384000.0,0.0
+2025-07-24,Google (búsqueda),Penal,105.0,0,0,0.0,33399.0
+2025-07-25,Redes orgánicas,Familia,126.0,0,0,0.0,0.0
+2025-07-25,Google (búsqueda),Penal,42.0,0,0,0.0,32771.0
+2025-07-25,Meta Ads,Penal,80.0,1,0,0.0,26147.0
+2025-07-25,Meta Ads,Penal,105.0,0,0,0.0,19361.0
+2025-07-25,Meta Ads,Familia,66.0,0,0,0.0,21708.0
+2025-07-25,Google (búsqueda),Familia,70.0,0,0,0.0,41322.0
+2025-07-25,Meta Ads,Familia,283.0,0,0,0.0,20859.0
+2025-07-25,Google (búsqueda),Penal,24.0,1,0,0.0,44309.0
+2025-07-25,Directorio web,Familia,62.0,0,0,0.0,35503.0
+2025-07-25,Directorio web,Familia,14.0,1,1,4827000.0,29001.0
+2025-07-25,Meta Ads,Familia,297.0,0,0,0.0,22113.0
+2025-07-25,Meta Ads,Familia,66.0,0,0,0.0,26092.0
+2025-07-25,Google (búsqueda),Penal,19.0,0,0,0.0,39775.0
+2025-07-26,Meta Ads,Familia,398.0,0,0,0.0,21304.0
+2025-07-26,Referido,Penal,74.0,1,1,8762000.0,0.0
+2025-07-26,Directorio web,Penal,91.0,0,0,0.0,28012.0
+2025-07-26,Referido,Familia,37.0,1,0,0.0,0.0
+2025-07-26,Referido,Penal,11.0,1,0,0.0,0.0
+2025-07-26,Directorio web,Penal,3.0,0,0,0.0,32859.0
+2025-07-27,Meta Ads,Penal,104.0,0,0,0.0,23137.0
+2025-07-27,Redes orgánicas,Familia,24.0,0,0,0.0,0.0
+2025-07-27,Referido,Penal,36.0,1,0,0.0,0.0
+2025-07-27,Meta Ads,Penal,91.0,1,0,0.0,25593.0
+2025-07-27,Referido,Familia,75.0,1,0,0.0,0.0
+2025-07-28,Referido,Penal,9.0,1,1,8028000.0,0.0
+2025-07-28,Meta Ads,Familia,79.0,0,0,0.0,21270.0
+2025-07-28,Redes orgánicas,Penal,123.0,0,0,0.0,0.0
+2025-07-28,Meta Ads,Familia,24.0,0,0,0.0,19627.0
+2025-07-28,Google (búsqueda),Penal,50.0,1,1,6989000.0,31353.0
+2025-07-28,Google (búsqueda),Familia,26.0,1,1,2647000.0,32369.0
+2025-07-28,Referido,Familia,63.0,1,1,4473000.0,0.0
+2025-07-28,Directorio web,Familia,56.0,0,0,0.0,32677.0
+2025-07-28,Google (búsqueda),Familia,119.0,1,1,4073000.0,38768.0
+2025-07-28,Meta Ads,Familia,426.0,0,0,0.0,20655.0
+2025-07-28,Meta Ads,Familia,38.0,0,0,0.0,23284.0
+2025-07-28,Meta Ads,Familia,48.0,1,0,0.0,24910.0
+2025-07-29,Google (búsqueda),Familia,83.0,1,0,0.0,33105.0
+2025-07-29,Referido,Penal,177.0,1,1,5212000.0,0.0
+2025-07-29,Directorio web,Penal,75.0,1,0,0.0,30118.0
+2025-07-29,Meta Ads,Familia,81.0,1,1,4122000.0,28520.0
+2025-07-29,Referido,Penal,13.0,1,1,6581000.0,0.0
+2025-07-29,Directorio web,Penal,28.0,1,1,4853000.0,26375.0
+2025-07-30,Meta Ads,Familia,65.0,1,0,0.0,26094.0
+2025-07-30,Meta Ads,Penal,223.0,0,0,0.0,23772.0
+2025-07-30,Google (búsqueda),Familia,10.0,1,1,1551000.0,33827.0
+2025-07-30,Google (búsqueda),Familia,45.0,0,0,0.0,34600.0
+2025-07-30,Referido,Penal,17.0,1,0,0.0,0.0
+2025-07-30,Meta Ads,Penal,77.0,1,0,0.0,26243.0
+2025-07-30,Meta Ads,Penal,125.0,1,0,0.0,27639.0
+2025-07-30,Referido,Penal,48.0,1,1,5193000.0,0.0
+2025-07-31,Referido,Familia,41.0,1,1,3537000.0,0.0
+2025-07-31,Meta Ads,Penal,70.0,1,0,0.0,22262.0
+2025-07-31,Redes orgánicas,Familia,257.0,0,0,0.0,0.0
+2025-07-31,Meta Ads,Familia,118.0,0,0,0.0,21031.0
+2025-07-31,Directorio web,Familia,44.0,0,0,0.0,34059.0
+2025-07-31,Directorio web,Penal,111.0,1,1,7218000.0,31946.0
+2025-07-31,Meta Ads,Penal,77.0,1,0,0.0,22070.0
+2025-08-01,Meta Ads,Familia,42.0,1,0,0.0,27628.0
+2025-08-01,Google (búsqueda),Penal,72.0,1,0,0.0,31027.0
+2025-08-01,Meta Ads,Familia,224.0,0,0,0.0,27424.0
+2025-08-01,Directorio web,Familia,154.0,1,0,0.0,24287.0
+2025-08-01,Referido,Penal,18.0,1,0,0.0,0.0
+2025-08-01,Referido,Penal,27.0,1,1,8173000.0,0.0
+2025-08-01,Referido,Familia,58.0,1,0,0.0,0.0
+2025-08-01,Redes orgánicas,Familia,90.0,1,0,0.0,0.0
+2025-08-01,Meta Ads,Familia,105.0,0,0,0.0,27294.0
+2025-08-01,Referido,Penal,47.0,1,0,0.0,0.0
+2025-08-01,Meta Ads,Familia,128.0,1,0,0.0,19254.0
+2025-08-01,Meta Ads,Familia,60.0,0,0,0.0,20678.0
+2025-08-01,Google (búsqueda),Familia,63.0,0,0,0.0,42156.0
+2025-08-01,Referido,Penal,98.0,1,1,8222000.0,0.0
+2025-08-02,Google (búsqueda),Familia,68.0,0,0,0.0,37125.0
+2025-08-02,Referido,Familia,19.0,1,0,0.0,0.0
+2025-08-02,Google (búsqueda),Penal,48.0,1,1,7258000.0,31493.0
+2025-08-02,Google (búsqueda),Penal,58.0,0,0,0.0,34576.0
+2025-08-02,Meta Ads,Familia,301.0,0,0,0.0,21288.0
+2025-08-03,Google (búsqueda),Familia,30.0,1,0,0.0,37078.0
+2025-08-03,Meta Ads,Familia,288.0,0,0,0.0,20917.0
+2025-08-03,Directorio web,Penal,39.0,0,0,0.0,28117.0
+2025-08-03,Referido,Familia,40.0,1,1,4387000.0,0.0
+2025-08-03,Referido,Familia,22.0,1,1,3505000.0,0.0
+2025-08-03,Referido,Penal,39.0,1,1,4177000.0,0.0
+2025-08-04,Google (búsqueda),Penal,68.0,0,0,0.0,44489.0
+2025-08-04,Directorio web,Penal,35.0,0,0,0.0,34443.0
+2025-08-04,Google (búsqueda),Penal,66.0,1,1,8553000.0,36634.0
+2025-08-04,Meta Ads,Familia,183.0,0,0,0.0,25651.0
+2025-08-05,Meta Ads,Penal,89.0,0,0,0.0,22569.0
+2025-08-05,Directorio web,Familia,130.0,0,0,0.0,35256.0
+2025-08-05,Referido,Familia,97.0,1,1,4104000.0,0.0
+2025-08-05,Directorio web,Familia,18.0,0,0,0.0,35440.0
+2025-08-05,Meta Ads,Penal,491.0,1,0,0.0,23667.0
+2025-08-05,Meta Ads,Penal,131.0,1,0,0.0,25707.0
+2025-08-05,Referido,Penal,109.0,0,0,0.0,0.0
+2025-08-06,Meta Ads,Familia,64.0,0,0,0.0,25863.0
+2025-08-06,Meta Ads,Familia,77.0,1,0,0.0,22582.0
+2025-08-06,Meta Ads,Familia,103.0,0,0,0.0,27548.0
+2025-08-06,Meta Ads,Penal,129.0,0,0,0.0,28074.0
+2025-08-06,Google (búsqueda),Familia,109.0,0,0,0.0,45468.0
+2025-08-06,Referido,Familia,105.0,1,1,2498000.0,0.0
+2025-08-06,Redes orgánicas,Penal,124.0,1,0,0.0,0.0
+2025-08-06,Meta Ads,Penal,76.0,0,0,0.0,27169.0
+2025-08-06,Referido,Familia,45.0,1,1,3389000.0,0.0
+2025-08-06,Referido,Familia,17.0,1,1,6544000.0,0.0
+2025-08-06,Meta Ads,Familia,78.0,0,0,0.0,22528.0
+2025-08-07,Google (búsqueda),Penal,36.0,0,0,0.0,36234.0
+2025-08-07,Meta Ads,Familia,82.0,0,0,0.0,20376.0
+2025-08-07,Redes orgánicas,Penal,66.0,0,0,0.0,0.0
+2025-08-07,Meta Ads,Familia,93.0,1,0,0.0,25606.0
+2025-08-07,Meta Ads,Penal,189.0,1,0,0.0,28633.0
+2025-08-07,Meta Ads,Familia,68.0,0,0,0.0,27603.0
+2025-08-07,Redes orgánicas,Familia,67.0,1,0,0.0,0.0
+2025-08-08,Redes orgánicas,Familia,211.0,1,1,3259000.0,0.0
+2025-08-08,Referido,Penal,50.0,1,1,6037000.0,0.0
+2025-08-08,Google (búsqueda),Familia,75.0,1,0,0.0,34965.0
+2025-08-08,Redes orgánicas,Penal,97.0,1,0,0.0,0.0
+2025-08-08,Redes orgánicas,Penal,229.0,1,1,2790000.0,0.0
+2025-08-08,Directorio web,Penal,66.0,1,0,0.0,26164.0
+2025-08-09,Meta Ads,Familia,332.0,0,0,0.0,22528.0
+2025-08-09,Google (búsqueda),Penal,62.0,1,1,9086000.0,33681.0
+2025-08-09,Google (búsqueda),Penal,6.0,0,0,0.0,43537.0
+2025-08-09,Google (búsqueda),Familia,24.0,1,0,0.0,43124.0
+2025-08-09,Meta Ads,Familia,59.0,0,0,0.0,21147.0
+2025-08-09,Directorio web,Familia,19.0,1,0,0.0,30432.0
+2025-08-09,Google (búsqueda),Penal,23.0,0,0,0.0,42924.0
+2025-08-09,Meta Ads,Familia,153.0,0,0,0.0,25800.0
+2025-08-10,Referido,Familia,74.0,1,0,0.0,0.0
+2025-08-10,Google (búsqueda),Familia,48.0,1,0,0.0,31985.0
+2025-08-10,Meta Ads,Familia,348.0,1,0,0.0,23228.0
+2025-08-10,Google (búsqueda),Familia,86.0,1,0,0.0,44671.0
+2025-08-10,Meta Ads,Penal,204.0,0,0,0.0,19267.0
+2025-08-11,Google (búsqueda),Penal,112.0,0,0,0.0,31406.0
+2025-08-11,Meta Ads,Penal,227.0,0,0,0.0,26470.0
+2025-08-11,Directorio web,Familia,25.0,1,1,4829000.0,25455.0
+2025-08-11,Meta Ads,Penal,141.0,0,0,0.0,24914.0
+2025-08-11,Directorio web,Familia,137.0,0,0,0.0,26366.0
+2025-08-11,Redes orgánicas,Penal,212.0,1,0,0.0,0.0
+2025-08-11,Redes orgánicas,Familia,7.0,0,0,0.0,0.0
+2025-08-11,Redes orgánicas,Familia,23.0,0,0,0.0,0.0
+2025-08-11,Directorio web,Familia,16.0,0,0,0.0,28828.0
+2025-08-11,Google (búsqueda),Familia,82.0,0,0,0.0,37110.0
+2025-08-11,Directorio web,Familia,96.0,0,0,0.0,30280.0
+2025-08-11,Meta Ads,Familia,152.0,0,0,0.0,26875.0
+2025-08-11,Meta Ads,Familia,348.0,1,0,0.0,22087.0
+2025-08-12,Referido,Penal,29.0,0,0,0.0,0.0
+2025-08-12,Referido,Familia,21.0,1,1,4150000.0,0.0
+2025-08-12,Redes orgánicas,Familia,345.0,1,0,0.0,0.0
+2025-08-12,Meta Ads,Penal,424.0,0,0,0.0,23313.0
+2025-08-12,Meta Ads,Familia,174.0,0,0,0.0,26215.0
+2025-08-12,Meta Ads,Familia,240.0,0,0,0.0,24103.0
+2025-08-12,Google (búsqueda),Penal,62.0,1,0,0.0,35011.0
+2025-08-13,Directorio web,Penal,90.0,0,0,0.0,31518.0
+2025-08-13,Meta Ads,Familia,70.0,0,0,0.0,20349.0
+2025-08-13,Referido,Penal,50.0,0,0,0.0,0.0
+2025-08-13,Google (búsqueda),Familia,16.0,0,0,0.0,45117.0
+2025-08-14,Referido,Familia,71.0,1,0,0.0,0.0
+2025-08-14,Referido,Familia,24.0,1,0,0.0,0.0
+2025-08-14,Referido,Familia,36.0,1,0,0.0,0.0
+2025-08-14,Redes orgánicas,Familia,47.0,0,0,0.0,0.0
+2025-08-14,Meta Ads,Familia,184.0,1,0,0.0,20755.0
+2025-08-14,Directorio web,Familia,73.0,0,0,0.0,24236.0
+2025-08-14,Directorio web,Familia,36.0,0,0,0.0,31065.0
+2025-08-14,Referido,Penal,46.0,1,0,0.0,0.0
+2025-08-14,Referido,Familia,33.0,1,1,3331000.0,0.0
+2025-08-15,Meta Ads,Familia,185.0,0,0,0.0,20650.0
+2025-08-15,Redes orgánicas,Penal,86.0,0,0,0.0,0.0
+2025-08-15,Google (búsqueda),Familia,97.0,0,0,0.0,44590.0
+2025-08-15,Directorio web,Familia,59.0,1,0,0.0,28360.0
+2025-08-15,Referido,Familia,66.0,1,1,4958000.0,0.0
+2025-08-15,Google (búsqueda),Familia,43.0,1,0,0.0,41445.0
+2025-08-15,Meta Ads,Familia,153.0,0,0,0.0,26310.0
+2025-08-15,Meta Ads,Penal,126.0,1,0,0.0,24922.0
+2025-08-15,Redes orgánicas,Familia,197.0,0,0,0.0,0.0
+2025-08-15,Meta Ads,Familia,112.0,0,0,0.0,25430.0
+2025-08-15,Google (búsqueda),Familia,43.0,1,1,3915000.0,41294.0
+2025-08-15,Redes orgánicas,Familia,188.0,1,1,3190000.0,0.0
+2025-08-15,Google (búsqueda),Penal,25.0,0,0,0.0,36835.0
+2025-08-15,Google (búsqueda),Familia,44.0,0,0,0.0,41970.0
+2025-08-15,Directorio web,Penal,6.0,1,1,6155000.0,33760.0
+2025-08-16,Google (búsqueda),Penal,62.0,1,0,0.0,41930.0
+2025-08-16,Google (búsqueda),Familia,36.0,0,0,0.0,34861.0
+2025-08-16,Referido,Familia,22.0,1,1,4198000.0,0.0
+2025-08-16,Referido,Familia,49.0,1,1,3360000.0,0.0
+2025-08-16,Redes orgánicas,Familia,197.0,1,0,0.0,0.0
+2025-08-16,Google (búsqueda),Penal,19.0,1,1,7979000.0,30492.0
+2025-08-16,Google (búsqueda),Penal,13.0,1,1,9371000.0,37619.0
+2025-08-16,Meta Ads,Penal,157.0,0,0,0.0,27141.0
+2025-08-17,Meta Ads,Penal,405.0,1,0,0.0,23337.0
+2025-08-17,Meta Ads,Familia,71.0,0,0,0.0,20528.0
+2025-08-17,Referido,Familia,63.0,1,0,0.0,0.0
+2025-08-17,Google (búsqueda),Familia,18.0,1,0,0.0,35111.0
+2025-08-17,Referido,Penal,38.0,1,1,6137000.0,0.0
+2025-08-17,Referido,Penal,11.0,1,1,8315000.0,0.0
+2025-08-17,Meta Ads,Familia,394.0,0,0,0.0,26698.0
+2025-08-17,Directorio web,Familia,11.0,1,0,0.0,25784.0
+2025-08-18,Referido,Familia,13.0,1,0,0.0,0.0
+2025-08-18,Google (búsqueda),Familia,57.0,1,0,0.0,33393.0
+2025-08-18,Redes orgánicas,Familia,266.0,0,0,0.0,0.0
+2025-08-18,Redes orgánicas,Penal,85.0,0,0,0.0,0.0
+2025-08-18,Referido,Familia,64.0,1,0,0.0,0.0
+2025-08-18,Referido,Penal,25.0,1,0,0.0,0.0
+2025-08-18,Meta Ads,Penal,123.0,0,0,0.0,21869.0
+2025-08-18,Redes orgánicas,Penal,374.0,1,0,0.0,0.0
+2025-08-18,Redes orgánicas,Familia,134.0,1,1,3009000.0,0.0
+2025-08-18,Meta Ads,Familia,78.0,0,0,0.0,21963.0
+2025-08-18,Referido,Penal,35.0,0,0,0.0,0.0
+2025-08-19,Directorio web,Familia,18.0,0,0,0.0,25724.0
+2025-08-19,Google (búsqueda),Familia,26.0,0,0,0.0,43905.0
+2025-08-19,Directorio web,Penal,72.0,0,0,0.0,25207.0
+2025-08-19,Google (búsqueda),Penal,62.0,1,1,3700000.0,37949.0
+2025-08-19,Meta Ads,Penal,179.0,1,0,0.0,22437.0
+2025-08-19,Meta Ads,Penal,55.0,0,0,0.0,23223.0
+2025-08-19,Meta Ads,Penal,181.0,0,0,0.0,19470.0
+2025-08-20,Referido,Familia,32.0,1,1,4554000.0,0.0
+2025-08-20,Google (búsqueda),Familia,39.0,0,0,0.0,36082.0
+2025-08-20,Meta Ads,Familia,58.0,1,0,0.0,26685.0
+2025-08-20,Meta Ads,Penal,460.0,1,0,0.0,28753.0
+2025-08-20,Meta Ads,Penal,163.0,0,0,0.0,22457.0
+2025-08-20,Meta Ads,Penal,129.0,0,0,0.0,27650.0
+2025-08-21,Redes orgánicas,Penal,71.0,0,0,0.0,0.0
+2025-08-21,Meta Ads,Penal,101.0,0,0,0.0,19749.0
+2025-08-21,Redes orgánicas,Familia,195.0,0,0,0.0,0.0
+2025-08-21,Directorio web,Familia,15.0,0,0,0.0,25516.0
+2025-08-21,Meta Ads,Penal,85.0,0,0,0.0,22423.0
+2025-08-21,Meta Ads,Familia,91.0,0,0,0.0,26195.0
+2025-08-21,Redes orgánicas,Penal,93.0,0,0,0.0,0.0
+2025-08-21,Meta Ads,Penal,380.0,1,1,6306000.0,21179.0
+2025-08-21,Directorio web,Familia,59.0,0,0,0.0,28785.0
+2025-08-21,Meta Ads,Penal,25.0,1,0,0.0,28455.0
+2025-08-22,Referido,Penal,109.0,1,0,0.0,0.0
+2025-08-22,Directorio web,Penal,19.0,0,0,0.0,26128.0
+2025-08-22,Meta Ads,Penal,253.0,1,1,4276000.0,24142.0
+2025-08-22,Google (búsqueda),Familia,33.0,1,1,4514000.0,30845.0
+2025-08-22,Redes orgánicas,Familia,52.0,0,0,0.0,0.0
+2025-08-22,Meta Ads,Familia,34.0,0,0,0.0,21251.0
+2025-08-22,Referido,Familia,58.0,0,0,0.0,0.0
+2025-08-22,Google (búsqueda),Familia,31.0,1,1,3221000.0,41640.0
+2025-08-22,Meta Ads,Familia,86.0,1,0,0.0,21590.0
+2025-08-22,Referido,Familia,27.0,1,0,0.0,0.0
+2025-08-22,Google (búsqueda),Familia,83.0,0,0,0.0,31978.0
+2025-08-22,Google (búsqueda),Familia,24.0,1,0,0.0,32391.0
+2025-08-23,Referido,Familia,57.0,1,1,3231000.0,0.0
+2025-08-23,Meta Ads,Familia,41.0,0,0,0.0,19888.0
+2025-08-23,Referido,Familia,16.0,1,0,0.0,0.0
+2025-08-24,Redes orgánicas,Familia,133.0,1,1,3248000.0,0.0
+2025-08-24,Meta Ads,Penal,262.0,0,0,0.0,27607.0
+2025-08-24,Meta Ads,Familia,43.0,0,0,0.0,26845.0
+2025-08-24,Directorio web,Penal,73.0,1,1,5907000.0,30119.0
+2025-08-24,Meta Ads,Familia,82.0,0,0,0.0,20740.0
+2025-08-24,Referido,Familia,34.0,0,0,0.0,0.0
+2025-08-24,Meta Ads,Familia,50.0,0,0,0.0,27432.0
+2025-08-24,Meta Ads,Familia,45.0,0,0,0.0,19292.0
+2025-08-24,Meta Ads,Penal,66.0,0,0,0.0,22835.0
+2025-08-24,Referido,Familia,36.0,1,0,0.0,0.0
+2025-08-24,Meta Ads,Familia,241.0,1,0,0.0,28442.0
+2025-08-24,Meta Ads,Familia,216.0,1,1,3534000.0,24849.0
+2025-08-25,Meta Ads,Penal,261.0,1,0,0.0,26955.0
+2025-08-25,Meta Ads,Familia,211.0,0,0,0.0,22722.0
+2025-08-25,Google (búsqueda),Familia,24.0,1,1,4592000.0,43096.0
+2025-08-25,Directorio web,Penal,33.0,0,0,0.0,24310.0
+2025-08-25,Meta Ads,Familia,60.0,0,0,0.0,25682.0
+2025-08-25,Meta Ads,Familia,69.0,0,0,0.0,24494.0
+2025-08-25,Redes orgánicas,Familia,168.0,0,0,0.0,0.0
+2025-08-25,Referido,Familia,5.0,1,1,3492000.0,0.0
+2025-08-25,Referido,Familia,59.0,1,0,0.0,0.0
+2025-08-26,Meta Ads,Familia,187.0,0,0,0.0,27390.0
+2025-08-26,Redes orgánicas,Familia,156.0,0,0,0.0,0.0
+2025-08-26,Meta Ads,Familia,172.0,0,0,0.0,19259.0
+2025-08-26,Meta Ads,Familia,465.0,1,0,0.0,26849.0
+2025-08-26,Meta Ads,Familia,113.0,0,0,0.0,24302.0
+2025-08-26,Meta Ads,Familia,308.0,0,0,0.0,28755.0
+2025-08-26,Google (búsqueda),Familia,150.0,0,0,0.0,40282.0
+2025-08-26,Google (búsqueda),Familia,15.0,1,1,2868000.0,36218.0
+2025-08-26,Meta Ads,Penal,94.0,0,0,0.0,23089.0
+2025-08-26,Google (búsqueda),Penal,72.0,0,0,0.0,39191.0
+2025-08-26,Referido,Penal,6.0,1,1,7231000.0,0.0
+2025-08-26,Referido,Penal,109.0,1,1,6872000.0,0.0
+2025-08-26,Google (búsqueda),Familia,31.0,0,0,0.0,40150.0
+2025-08-27,Google (búsqueda),Penal,91.0,1,1,7982000.0,32074.0
+2025-08-27,Referido,Penal,42.0,1,1,7901000.0,0.0
+2025-08-27,Google (búsqueda),Penal,107.0,1,1,6517000.0,37324.0
+2025-08-27,Google (búsqueda),Familia,29.0,1,0,0.0,30959.0
+2025-08-27,Meta Ads,Penal,105.0,0,0,0.0,21956.0
+2025-08-27,Meta Ads,Penal,155.0,0,0,0.0,26078.0
+2025-08-27,Meta Ads,Penal,60.0,0,0,0.0,22564.0
+2025-08-27,Meta Ads,Penal,72.0,1,0,0.0,20110.0
+2025-08-27,Referido,Penal,37.0,1,1,9790000.0,0.0
+2025-08-27,Directorio web,Familia,78.0,0,0,0.0,31484.0
+2025-08-27,Meta Ads,Penal,84.0,0,0,0.0,19587.0
+2025-08-27,Directorio web,Familia,59.0,1,1,3440000.0,24335.0
+2025-08-27,Meta Ads,Familia,360.0,0,0,0.0,21722.0
+2025-08-27,Referido,Familia,16.0,0,0,0.0,0.0
+2025-08-27,Google (búsqueda),Familia,71.0,1,1,3055000.0,31878.0
+2025-08-27,Meta Ads,Familia,264.0,0,0,0.0,28205.0
+2025-08-28,Referido,Familia,74.0,1,1,4917000.0,0.0
+2025-08-28,Meta Ads,Familia,212.0,1,0,0.0,23990.0
+2025-08-28,Meta Ads,Familia,140.0,0,0,0.0,26551.0
+2025-08-28,Google (búsqueda),Penal,158.0,1,0,0.0,41784.0
+2025-08-28,Meta Ads,Penal,13.0,0,0,0.0,27127.0
+2025-08-28,Directorio web,Familia,43.0,0,0,0.0,32048.0
+2025-08-28,Redes orgánicas,Familia,147.0,0,0,0.0,0.0
+2025-08-28,Meta Ads,Penal,174.0,0,0,0.0,25199.0
+2025-08-28,Redes orgánicas,Penal,162.0,1,1,7458000.0,0.0
+2025-08-29,Redes orgánicas,Penal,311.0,0,0,0.0,0.0
+2025-08-29,Directorio web,Familia,56.0,0,0,0.0,31886.0
+2025-08-29,Redes orgánicas,Familia,407.0,1,0,0.0,0.0
+2025-08-29,Google (búsqueda),Familia,49.0,1,1,2562000.0,34507.0
+2025-08-29,Directorio web,Familia,67.0,0,0,0.0,31441.0
+2025-08-29,Directorio web,Familia,88.0,0,0,0.0,31868.0
+2025-08-30,Referido,Familia,20.0,1,1,3950000.0,0.0
+2025-08-30,Meta Ads,Familia,90.0,0,0,0.0,28468.0
+2025-08-30,Redes orgánicas,Penal,444.0,1,0,0.0,0.0
+2025-08-30,Meta Ads,Familia,64.0,1,0,0.0,21976.0
+2025-08-30,Google (búsqueda),Familia,70.0,1,0,0.0,38125.0
+2025-08-30,Google (búsqueda),Penal,123.0,0,0,0.0,33405.0
+2025-08-30,Meta Ads,Familia,51.0,0,0,0.0,24162.0
+2025-08-30,Directorio web,Penal,8.0,1,0,0.0,26279.0
+2025-08-30,Redes orgánicas,Penal,399.0,1,0,0.0,0.0
+2025-08-30,Meta Ads,Familia,251.0,0,0,0.0,20771.0
+2025-08-30,Meta Ads,Familia,38.0,0,0,0.0,25829.0
+2025-08-30,Directorio web,Penal,72.0,1,0,0.0,24706.0
+2025-08-31,Redes orgánicas,Familia,222.0,0,0,0.0,0.0
+2025-08-31,Google (búsqueda),Familia,112.0,0,0,0.0,32240.0
+2025-08-31,Directorio web,Familia,37.0,0,0,0.0,28028.0
+2025-08-31,Google (búsqueda),Penal,32.0,0,0,0.0,32011.0
+2025-08-31,Referido,Penal,46.0,0,0,0.0,0.0
+2025-08-31,Redes orgánicas,Penal,213.0,1,0,0.0,0.0
+2025-08-31,Meta Ads,Penal,150.0,1,1,5875000.0,25320.0
+2025-08-31,Google (búsqueda),Familia,123.0,0,0,0.0,36996.0
+2025-08-31,Meta Ads,Familia,70.0,0,0,0.0,25042.0
+2025-08-31,Referido,Familia,25.0,0,0,0.0,0.0
+2025-08-31,Referido,Familia,47.0,1,1,4001000.0,0.0
+2025-08-31,Meta Ads,Penal,131.0,0,0,0.0,23051.0
+2025-09-01,Referido,Familia,14.0,1,0,0.0,0.0
+2025-09-01,Google (búsqueda),Familia,61.0,0,0,0.0,39340.0
+2025-09-01,Google (búsqueda),Penal,16.0,0,0,0.0,31608.0
+2025-09-01,Google (búsqueda),Familia,29.0,1,1,4220000.0,40251.0
+2025-09-02,Redes orgánicas,Familia,143.0,0,0,0.0,0.0
+2025-09-02,Referido,Familia,77.0,1,0,0.0,0.0
+2025-09-02,Meta Ads,Penal,180.0,1,0,0.0,25973.0
+2025-09-02,Redes orgánicas,Familia,48.0,1,0,0.0,0.0
+2025-09-02,Meta Ads,Familia,170.0,0,0,0.0,28702.0
+2025-09-02,Meta Ads,Familia,166.0,0,0,0.0,24854.0
+2025-09-02,Referido,Familia,12.0,1,0,0.0,0.0
+2025-09-02,Meta Ads,Familia,274.0,0,0,0.0,22275.0
+2025-09-02,Meta Ads,Penal,636.0,1,0,0.0,26787.0
+2025-09-02,Meta Ads,Penal,44.0,0,0,0.0,27007.0
+2025-09-02,Google (búsqueda),Familia,26.0,0,0,0.0,38382.0
+2025-09-02,Redes orgánicas,Penal,344.0,1,0,0.0,0.0
+2025-09-02,Referido,Familia,7.0,0,0,0.0,0.0
+2025-09-02,Google (búsqueda),Penal,84.0,1,1,8818000.0,39604.0
+2025-09-02,Meta Ads,Familia,122.0,0,0,0.0,27296.0
+2025-09-03,Referido,Penal,9.0,1,1,9005000.0,0.0
+2025-09-03,Redes orgánicas,Familia,158.0,0,0,0.0,0.0
+2025-09-03,Redes orgánicas,Penal,97.0,1,0,0.0,0.0
+2025-09-03,Meta Ads,Familia,147.0,0,0,0.0,19875.0
+2025-09-03,Referido,Familia,18.0,1,1,2821000.0,0.0
+2025-09-03,Meta Ads,Familia,417.0,0,0,0.0,22459.0
+2025-09-03,Directorio web,Penal,30.0,1,1,6491000.0,26651.0
+2025-09-03,Google (búsqueda),Familia,31.0,0,0,0.0,34708.0
+2025-09-03,Redes orgánicas,Penal,244.0,1,1,7898000.0,0.0
+2025-09-03,Referido,Familia,72.0,1,0,0.0,0.0
+2025-09-03,Meta Ads,Familia,38.0,1,0,0.0,21609.0
+2025-09-03,Meta Ads,Familia,314.0,1,0,0.0,24719.0
+2025-09-03,Meta Ads,Familia,293.0,0,0,0.0,20153.0
+2025-09-03,Meta Ads,Familia,74.0,0,0,0.0,20700.0
+2025-09-03,Redes orgánicas,Familia,194.0,1,0,0.0,0.0
+2025-09-03,Meta Ads,Penal,216.0,0,0,0.0,22584.0
+2025-09-03,Directorio web,Familia,23.0,0,0,0.0,30036.0
+2025-09-03,Google (búsqueda),Penal,56.0,1,1,8704000.0,41656.0
+2025-09-03,Redes orgánicas,Familia,144.0,1,0,0.0,0.0
+2025-09-04,Referido,Familia,26.0,1,0,0.0,0.0
+2025-09-04,Directorio web,Familia,43.0,0,0,0.0,33866.0
+2025-09-04,Google (búsqueda),Penal,45.0,1,1,7778000.0,31723.0
+2025-09-04,Referido,Familia,40.0,1,1,3678000.0,0.0
+2025-09-04,Redes orgánicas,Penal,114.0,1,1,6035000.0,0.0
+2025-09-04,Google (búsqueda),Penal,44.0,1,0,0.0,42013.0
+2025-09-04,Referido,Familia,41.0,0,0,0.0,0.0
+2025-09-04,Meta Ads,Penal,227.0,0,0,0.0,24427.0
+2025-09-04,Meta Ads,Penal,581.0,0,0,0.0,26719.0
+2025-09-05,Directorio web,Familia,19.0,0,0,0.0,29196.0
+2025-09-05,Google (búsqueda),Penal,34.0,1,0,0.0,42446.0
+2025-09-05,Referido,Familia,121.0,0,0,0.0,0.0
+2025-09-05,Google (búsqueda),Familia,18.0,0,0,0.0,37117.0
+2025-09-05,Meta Ads,Familia,283.0,0,0,0.0,21907.0
+2025-09-05,Referido,Penal,29.0,1,0,0.0,0.0
+2025-09-05,Redes orgánicas,Penal,77.0,1,1,4784000.0,0.0
+2025-09-06,Meta Ads,Familia,155.0,0,0,0.0,27928.0
+2025-09-06,Redes orgánicas,Penal,54.0,1,1,4681000.0,0.0
+2025-09-06,Meta Ads,Familia,244.0,1,1,4185000.0,24771.0
+2025-09-06,Redes orgánicas,Familia,176.0,0,0,0.0,0.0
+2025-09-06,Meta Ads,Familia,92.0,1,0,0.0,25881.0
+2025-09-06,Directorio web,Penal,11.0,0,0,0.0,33037.0
+2025-09-06,Google (búsqueda),Penal,120.0,1,1,6522000.0,32479.0
+2025-09-07,Meta Ads,Familia,148.0,0,0,0.0,28386.0
+2025-09-07,Meta Ads,Familia,103.0,1,0,0.0,19837.0
+2025-09-07,Redes orgánicas,Familia,122.0,0,0,0.0,0.0
+2025-09-07,Redes orgánicas,Familia,387.0,0,0,0.0,0.0
+2025-09-07,Meta Ads,Familia,347.0,1,0,0.0,21775.0
+2025-09-07,Meta Ads,Penal,261.0,0,0,0.0,27742.0
+2025-09-07,Redes orgánicas,Familia,73.0,1,0,0.0,0.0
+2025-09-07,Meta Ads,Penal,179.0,1,0,0.0,26692.0
+2025-09-07,Referido,Familia,52.0,0,0,0.0,0.0
+2025-09-08,Google (búsqueda),Penal,105.0,1,1,7429000.0,33995.0
+2025-09-08,Google (búsqueda),Familia,67.0,1,1,2605000.0,32605.0
+2025-09-08,Referido,Penal,39.0,1,1,4573000.0,0.0
+2025-09-08,Meta Ads,Familia,334.0,0,0,0.0,27425.0
+2025-09-08,Meta Ads,Familia,93.0,1,0,0.0,26916.0
+2025-09-08,Directorio web,Familia,39.0,1,0,0.0,26766.0
+2025-09-08,Meta Ads,Familia,35.0,0,0,0.0,25855.0
+2025-09-08,Google (búsqueda),Familia,72.0,1,0,0.0,38894.0
+2025-09-08,Redes orgánicas,Penal,122.0,1,1,7157000.0,0.0
+2025-09-09,Google (búsqueda),Familia,52.0,1,0,0.0,33451.0
+2025-09-09,Meta Ads,Familia,121.0,1,0,0.0,26561.0
+2025-09-09,Meta Ads,Familia,134.0,1,1,4117000.0,21562.0
+2025-09-09,Referido,Penal,48.0,1,1,8305000.0,0.0
+2025-09-09,Redes orgánicas,Familia,28.0,0,0,0.0,0.0
+2025-09-09,Redes orgánicas,Familia,161.0,0,0,0.0,0.0
+2025-09-09,Meta Ads,Familia,141.0,1,0,0.0,22731.0
+2025-09-09,Meta Ads,Familia,110.0,1,0,0.0,28615.0
+2025-09-09,Google (búsqueda),Familia,51.0,1,0,0.0,33135.0
+2025-09-09,Meta Ads,Penal,56.0,0,0,0.0,22887.0
+2025-09-09,Directorio web,Familia,14.0,0,0,0.0,30513.0
+2025-09-09,Referido,Penal,37.0,1,0,0.0,0.0
+2025-09-10,Meta Ads,Penal,78.0,1,0,0.0,24432.0
+2025-09-10,Directorio web,Penal,135.0,0,0,0.0,34030.0
+2025-09-10,Google (búsqueda),Penal,67.0,1,0,0.0,31965.0
+2025-09-10,Redes orgánicas,Familia,52.0,1,1,2428000.0,0.0
+2025-09-10,Redes orgánicas,Familia,187.0,1,0,0.0,0.0
+2025-09-10,Redes orgánicas,Penal,81.0,0,0,0.0,0.0
+2025-09-10,Meta Ads,Familia,151.0,1,0,0.0,25549.0
+2025-09-11,Referido,Penal,30.0,1,1,8164000.0,0.0
+2025-09-11,Referido,Familia,110.0,1,0,0.0,0.0
+2025-09-11,Meta Ads,Familia,77.0,1,1,4364000.0,25737.0
+2025-09-11,Referido,Familia,55.0,1,1,4467000.0,0.0
+2025-09-11,Meta Ads,Familia,175.0,0,0,0.0,26934.0
+2025-09-11,Meta Ads,Penal,58.0,0,0,0.0,24495.0
+2025-09-11,Meta Ads,Familia,255.0,0,0,0.0,22003.0
+2025-09-11,Referido,Familia,56.0,1,1,3927000.0,0.0
+2025-09-11,Directorio web,Familia,25.0,0,0,0.0,28522.0
+2025-09-11,Meta Ads,Penal,25.0,1,0,0.0,28632.0
+2025-09-11,Google (búsqueda),Penal,27.0,1,1,7056000.0,32954.0
+2025-09-12,Meta Ads,Penal,215.0,0,0,0.0,20750.0
+2025-09-12,Google (búsqueda),Familia,20.0,1,0,0.0,30943.0
+2025-09-12,Meta Ads,Penal,215.0,0,0,0.0,28644.0
+2025-09-12,Redes orgánicas,Penal,104.0,0,0,0.0,0.0
+2025-09-12,Referido,Penal,32.0,1,0,0.0,0.0
+2025-09-12,Meta Ads,Penal,169.0,1,0,0.0,27988.0
+2025-09-12,Referido,Familia,54.0,0,0,0.0,0.0
+2025-09-12,Redes orgánicas,Familia,173.0,1,1,2711000.0,0.0
+2025-09-12,Meta Ads,Penal,160.0,0,0,0.0,21776.0
+2025-09-13,Referido,Penal,15.0,1,0,0.0,0.0
+2025-09-13,Google (búsqueda),Penal,60.0,1,0,0.0,42691.0
+2025-09-13,Meta Ads,Penal,32.0,0,0,0.0,25712.0
+2025-09-14,Referido,Familia,9.0,1,0,0.0,0.0
+2025-09-14,Google (búsqueda),Penal,34.0,1,1,5881000.0,37302.0
+2025-09-14,Meta Ads,Penal,391.0,1,1,6926000.0,28387.0
+2025-09-14,Referido,Penal,21.0,1,0,0.0,0.0
+2025-09-14,Meta Ads,Penal,197.0,1,1,4814000.0,24255.0
+2025-09-14,Google (búsqueda),Familia,35.0,1,0,0.0,41839.0
+2025-09-14,Meta Ads,Familia,97.0,1,0,0.0,25765.0
+2025-09-15,Google (búsqueda),Familia,37.0,1,0,0.0,44039.0
+2025-09-15,Referido,Familia,10.0,1,1,3863000.0,0.0
+2025-09-15,Meta Ads,Penal,147.0,0,0,0.0,20306.0
+2025-09-15,Meta Ads,Penal,43.0,0,0,0.0,22538.0
+2025-09-15,Google (búsqueda),Familia,21.0,0,0,0.0,36896.0
+2025-09-16,Referido,Penal,43.0,1,1,5854000.0,0.0
+2025-09-16,Meta Ads,Familia,489.0,0,0,0.0,28315.0
+2025-09-16,Referido,Familia,36.0,0,0,0.0,0.0
+2025-09-16,Google (búsqueda),Penal,26.0,1,1,6681000.0,32955.0
+2025-09-16,Meta Ads,Familia,58.0,1,0,0.0,23521.0
+2025-09-17,Meta Ads,Familia,352.0,0,0,0.0,20909.0
+2025-09-17,Google (búsqueda),Penal,181.0,0,0,0.0,35385.0
+2025-09-17,Directorio web,Familia,52.0,0,0,0.0,27997.0
+2025-09-17,Meta Ads,Familia,277.0,1,1,3881000.0,20293.0
+2025-09-17,Meta Ads,Familia,92.0,0,0,0.0,25457.0
+2025-09-17,Google (búsqueda),Familia,39.0,0,0,0.0,31066.0
+2025-09-17,Google (búsqueda),Familia,72.0,1,0,0.0,45136.0
+2025-09-17,Google (búsqueda),Penal,49.0,1,0,0.0,36112.0
+2025-09-18,Redes orgánicas,Penal,67.0,0,0,0.0,0.0
+2025-09-18,Meta Ads,Penal,377.0,0,0,0.0,20648.0
+2025-09-18,Meta Ads,Familia,82.0,0,0,0.0,25084.0
+2025-09-18,Directorio web,Familia,27.0,0,0,0.0,35575.0
+2025-09-18,Google (búsqueda),Familia,20.0,0,0,0.0,30658.0
+2025-09-18,Directorio web,Penal,39.0,0,0,0.0,28986.0
+2025-09-18,Google (búsqueda),Familia,44.0,0,0,0.0,39876.0
+2025-09-19,Redes orgánicas,Familia,130.0,0,0,0.0,0.0
+2025-09-19,Meta Ads,Familia,191.0,0,0,0.0,22748.0
+2025-09-19,Directorio web,Familia,77.0,0,0,0.0,30239.0
+2025-09-19,Referido,Penal,25.0,1,0,0.0,0.0
+2025-09-19,Directorio web,Familia,14.0,1,0,0.0,26349.0
+2025-09-20,Redes orgánicas,Familia,140.0,0,0,0.0,0.0
+2025-09-20,Meta Ads,Familia,60.0,0,0,0.0,27831.0
+2025-09-20,Referido,Familia,72.0,1,1,2861000.0,0.0
+2025-09-20,Google (búsqueda),Penal,36.0,0,0,0.0,42739.0
+2025-09-20,Redes orgánicas,Familia,231.0,0,0,0.0,0.0
+2025-09-20,Directorio web,Familia,20.0,1,0,0.0,34841.0
+2025-09-20,Referido,Penal,158.0,0,0,0.0,0.0
+2025-09-21,Referido,Penal,82.0,1,0,0.0,0.0
+2025-09-21,Referido,Familia,25.0,1,1,2451000.0,0.0
+2025-09-21,Meta Ads,Penal,21.0,0,0,0.0,25271.0
+2025-09-21,Google (búsqueda),Familia,36.0,1,0,0.0,36915.0
+2025-09-21,Directorio web,Familia,10.0,0,0,0.0,34954.0
+2025-09-22,Meta Ads,Penal,155.0,1,0,0.0,21765.0
+2025-09-22,Referido,Familia,62.0,1,1,3690000.0,0.0
+2025-09-22,Meta Ads,Familia,119.0,1,1,4389000.0,20898.0
+2025-09-22,Meta Ads,Penal,317.0,0,0,0.0,20862.0
+2025-09-22,Meta Ads,Penal,102.0,0,0,0.0,22351.0
+2025-09-22,Meta Ads,Familia,298.0,0,0,0.0,19344.0
+2025-09-22,Referido,Familia,55.0,0,0,0.0,0.0
+2025-09-22,Referido,Penal,44.0,0,0,0.0,0.0
+2025-09-22,Redes orgánicas,Familia,73.0,0,0,0.0,0.0
+2025-09-22,Redes orgánicas,Familia,76.0,0,0,0.0,0.0
+2025-09-22,Google (búsqueda),Penal,27.0,0,0,0.0,38712.0
+2025-09-22,Meta Ads,Penal,82.0,0,0,0.0,23527.0
+2025-09-22,Meta Ads,Penal,193.0,1,0,0.0,20557.0
+2025-09-23,Directorio web,Familia,71.0,1,0,0.0,26780.0
+2025-09-23,Google (búsqueda),Familia,20.0,1,0,0.0,34322.0
+2025-09-23,Referido,Familia,90.0,1,1,2680000.0,0.0
+2025-09-23,Referido,Familia,45.0,0,0,0.0,0.0
+2025-09-23,Meta Ads,Penal,57.0,1,0,0.0,23646.0
+2025-09-23,Meta Ads,Familia,16.0,1,1,2370000.0,21658.0
+2025-09-23,Google (búsqueda),Penal,3.0,1,0,0.0,35920.0
+2025-09-23,Referido,Penal,74.0,1,0,0.0,0.0
+2025-09-23,Redes orgánicas,Penal,245.0,1,0,0.0,0.0
+2025-09-24,Google (búsqueda),Penal,54.0,1,0,0.0,42895.0
+2025-09-24,Directorio web,Penal,52.0,0,0,0.0,30972.0
+2025-09-24,Referido,Penal,9.0,1,1,4035000.0,0.0
+2025-09-24,Meta Ads,Familia,43.0,0,0,0.0,22747.0
+2025-09-24,Meta Ads,Penal,164.0,0,0,0.0,23498.0
+2025-09-24,Referido,Penal,73.0,1,1,4657000.0,0.0
+2025-09-24,Referido,Familia,49.0,1,0,0.0,0.0
+2025-09-24,Referido,Familia,6.0,1,1,3763000.0,0.0
+2025-09-24,Meta Ads,Familia,41.0,1,0,0.0,24626.0
+2025-09-25,Redes orgánicas,Penal,117.0,1,0,0.0,0.0
+2025-09-25,Redes orgánicas,Penal,129.0,0,0,0.0,0.0
+2025-09-25,Google (búsqueda),Penal,78.0,0,0,0.0,42322.0
+2025-09-25,Redes orgánicas,Penal,122.0,0,0,0.0,0.0
+2025-09-25,Redes orgánicas,Familia,173.0,1,0,0.0,0.0
+2025-09-25,Referido,Penal,7.0,1,1,6624000.0,0.0
+2025-09-25,Directorio web,Penal,10.0,0,0,0.0,31824.0
+2025-09-25,Directorio web,Familia,31.0,1,0,0.0,27144.0
+2025-09-25,Redes orgánicas,Penal,49.0,1,0,0.0,0.0
+2025-09-25,Directorio web,Penal,11.0,1,1,6225000.0,27585.0
+2025-09-26,Meta Ads,Familia,214.0,0,0,0.0,24935.0
+2025-09-26,Directorio web,Familia,100.0,1,0,0.0,31673.0
+2025-09-26,Meta Ads,Familia,202.0,0,0,0.0,22850.0
+2025-09-26,Meta Ads,Penal,23.0,0,0,0.0,23330.0
+2025-09-26,Directorio web,Penal,47.0,1,1,8517000.0,31861.0
+2025-09-26,Referido,Familia,97.0,1,0,0.0,0.0
+2025-09-26,Meta Ads,Familia,207.0,0,0,0.0,28651.0
+2025-09-26,Meta Ads,Penal,323.0,1,0,0.0,28341.0
+2025-09-26,Google (búsqueda),Penal,53.0,0,0,0.0,43314.0
+2025-09-26,Redes orgánicas,Familia,84.0,0,0,0.0,0.0
+2025-09-26,Referido,Penal,74.0,0,0,0.0,0.0
+2025-09-27,Google (búsqueda),Penal,48.0,1,1,5542000.0,32249.0
+2025-09-27,Referido,Penal,53.0,1,0,0.0,0.0
+2025-09-27,Google (búsqueda),Penal,17.0,0,0,0.0,38326.0
+2025-09-27,Directorio web,Penal,27.0,0,0,0.0,24789.0
+2025-09-27,Referido,Familia,17.0,1,0,0.0,0.0
+2025-09-27,Meta Ads,Familia,53.0,0,0,0.0,23426.0
+2025-09-27,Meta Ads,Familia,453.0,0,0,0.0,23965.0
+2025-09-28,Meta Ads,Familia,38.0,0,0,0.0,25122.0
+2025-09-28,Meta Ads,Familia,66.0,1,0,0.0,26763.0
+2025-09-28,Google (búsqueda),Penal,33.0,0,0,0.0,40875.0
+2025-09-28,Meta Ads,Penal,106.0,0,0,0.0,24114.0
+2025-09-28,Redes orgánicas,Familia,294.0,0,0,0.0,0.0
+2025-09-28,Referido,Penal,103.0,1,1,4830000.0,0.0
+2025-09-28,Meta Ads,Penal,19.0,0,0,0.0,28098.0
+2025-09-28,Referido,Penal,163.0,0,0,0.0,0.0
+2025-09-28,Meta Ads,Familia,644.0,0,0,0.0,22240.0
+2025-09-28,Meta Ads,Penal,55.0,0,0,0.0,22364.0
+2025-09-28,Google (búsqueda),Familia,15.0,1,0,0.0,43737.0
+2025-09-28,Google (búsqueda),Penal,27.0,1,1,7293000.0,37761.0
+2025-09-28,Directorio web,Familia,63.0,0,0,0.0,26550.0
+2025-09-28,Redes orgánicas,Familia,589.0,0,0,0.0,0.0
+2025-09-28,Google (búsqueda),Penal,90.0,0,0,0.0,31253.0
+2025-09-29,Meta Ads,Familia,364.0,0,0,0.0,21012.0
+2025-09-29,Google (búsqueda),Penal,20.0,0,0,0.0,43460.0
+2025-09-29,Google (búsqueda),Penal,130.0,0,0,0.0,37600.0
+2025-09-29,Meta Ads,Penal,131.0,0,0,0.0,22770.0
+2025-09-29,Meta Ads,Familia,111.0,0,0,0.0,26147.0
+2025-09-29,Referido,Familia,64.0,1,0,0.0,0.0
+2025-09-29,Redes orgánicas,Penal,106.0,0,0,0.0,0.0
+2025-09-29,Meta Ads,Familia,119.0,1,0,0.0,27207.0
+2025-09-29,Meta Ads,Penal,123.0,0,0,0.0,21371.0
+2025-09-29,Meta Ads,Penal,195.0,0,0,0.0,28749.0
+2025-09-30,Redes orgánicas,Penal,107.0,1,0,0.0,0.0
+2025-09-30,Meta Ads,Familia,93.0,0,0,0.0,25487.0
+2025-09-30,Google (búsqueda),Familia,54.0,0,0,0.0,34774.0
+2025-09-30,Referido,Familia,64.0,1,1,2223000.0,0.0
+2025-09-30,Directorio web,Penal,69.0,1,0,0.0,29732.0
+2025-09-30,Directorio web,Penal,83.0,0,0,0.0,30566.0
+2025-09-30,Google (búsqueda),Familia,41.0,1,1,4672000.0,43831.0
+2025-09-30,Google (búsqueda),Familia,95.0,0,0,0.0,36955.0
+2025-10-01,Google (búsqueda),Familia,67.0,0,0,0.0,39930.0
+2025-10-01,Directorio web,Familia,22.0,0,0,0.0,33071.0
+2025-10-01,Google (búsqueda),Penal,22.0,1,1,7567000.0,35410.0
+2025-10-01,Meta Ads,Familia,279.0,0,0,0.0,21444.0
+2025-10-01,Google (búsqueda),Familia,116.0,1,1,3423000.0,31838.0
+2025-10-01,Google (búsqueda),Penal,77.0,1,1,9812000.0,32466.0
+2025-10-01,Directorio web,Familia,52.0,0,0,0.0,34357.0
+2025-10-01,Referido,Penal,46.0,0,0,0.0,0.0
+2025-10-02,Meta Ads,Familia,38.0,1,0,0.0,27957.0
+2025-10-02,Meta Ads,Penal,53.0,0,0,0.0,25220.0
+2025-10-02,Google (búsqueda),Penal,43.0,1,1,7296000.0,44381.0
+2025-10-02,Google (búsqueda),Familia,43.0,0,0,0.0,37603.0
+2025-10-02,Referido,Penal,96.0,1,0,0.0,0.0
+2025-10-02,Google (búsqueda),Familia,110.0,0,0,0.0,41672.0
+2025-10-03,Meta Ads,Penal,107.0,0,0,0.0,25498.0
+2025-10-03,Referido,Penal,153.0,1,0,0.0,0.0
+2025-10-03,Meta Ads,Familia,107.0,0,0,0.0,19488.0
+2025-10-03,Google (búsqueda),Familia,64.0,1,1,2256000.0,30916.0
+2025-10-03,Redes orgánicas,Familia,153.0,1,1,4438000.0,0.0
+2025-10-03,Directorio web,Penal,42.0,0,0,0.0,35691.0
+2025-10-03,Google (búsqueda),Penal,48.0,1,1,6428000.0,33297.0
+2025-10-03,Referido,Familia,31.0,1,1,3525000.0,0.0
+2025-10-03,Meta Ads,Penal,242.0,0,0,0.0,24996.0
+2025-10-04,Google (búsqueda),Familia,42.0,1,1,4211000.0,38928.0
+2025-10-04,Google (búsqueda),Penal,12.0,0,0,0.0,43862.0
+2025-10-04,Redes orgánicas,Penal,123.0,0,0,0.0,0.0
+2025-10-04,Referido,Penal,61.0,1,1,6274000.0,0.0
+2025-10-04,Meta Ads,Familia,129.0,1,0,0.0,24968.0
+2025-10-04,Directorio web,Familia,113.0,0,0,0.0,28746.0
+2025-10-04,Meta Ads,Penal,33.0,0,0,0.0,23526.0
+2025-10-04,Meta Ads,Familia,71.0,0,0,0.0,27909.0
+2025-10-04,Meta Ads,Penal,303.0,0,0,0.0,25199.0
+2025-10-04,Referido,Penal,24.0,1,0,0.0,0.0
+2025-10-04,Google (búsqueda),Familia,37.0,1,0,0.0,44118.0
+2025-10-04,Referido,Familia,45.0,1,1,3899000.0,0.0
+2025-10-04,Directorio web,Penal,101.0,1,1,7815000.0,29356.0
+2025-10-04,Referido,Familia,20.0,1,1,3029000.0,0.0
+2025-10-04,Referido,Familia,49.0,1,1,2772000.0,0.0
+2025-10-05,Meta Ads,Familia,97.0,0,0,0.0,21207.0
+2025-10-05,Directorio web,Penal,33.0,0,0,0.0,25601.0
+2025-10-05,Meta Ads,Familia,25.0,0,0,0.0,22807.0
+2025-10-05,Redes orgánicas,Familia,299.0,1,0,0.0,0.0
+2025-10-05,Directorio web,Penal,63.0,0,0,0.0,26095.0
+2025-10-05,Meta Ads,Familia,161.0,1,1,6524000.0,26672.0
+2025-10-05,Meta Ads,Familia,34.0,1,0,0.0,23013.0
+2025-10-06,Google (búsqueda),Familia,9.0,0,0,0.0,36424.0
+2025-10-06,Meta Ads,Familia,155.0,1,0,0.0,19831.0
+2025-10-06,Redes orgánicas,Penal,71.0,1,1,6236000.0,0.0
+2025-10-06,Referido,Familia,159.0,1,0,0.0,0.0
+2025-10-06,Google (búsqueda),Familia,132.0,1,0,0.0,43307.0
+2025-10-06,Meta Ads,Penal,106.0,1,0,0.0,22309.0
+2025-10-06,Directorio web,Penal,50.0,0,0,0.0,32952.0
+2025-10-06,Google (búsqueda),Penal,59.0,1,0,0.0,45182.0
+2025-10-07,Directorio web,Penal,48.0,1,0,0.0,29375.0
+2025-10-07,Meta Ads,Familia,82.0,0,0,0.0,19829.0
+2025-10-07,Referido,Penal,99.0,0,0,0.0,0.0
+2025-10-07,Meta Ads,Familia,112.0,1,1,2367000.0,26716.0
+2025-10-07,Google (búsqueda),Penal,40.0,0,0,0.0,30465.0
+2025-10-08,Referido,Penal,8.0,1,0,0.0,0.0
+2025-10-08,Google (búsqueda),Penal,11.0,1,0,0.0,31319.0
+2025-10-08,Google (búsqueda),Penal,24.0,0,0,0.0,42548.0
+2025-10-08,Redes orgánicas,Familia,351.0,0,0,0.0,0.0
+2025-10-08,Meta Ads,Penal,147.0,0,0,0.0,19840.0
+2025-10-08,Meta Ads,Familia,58.0,0,0,0.0,23253.0
+2025-10-08,Google (búsqueda),Familia,138.0,0,0,0.0,36468.0
+2025-10-08,Google (búsqueda),Familia,63.0,1,0,0.0,35145.0
+2025-10-08,Google (búsqueda),Familia,7.0,1,0,0.0,43226.0
+2025-10-08,Referido,Familia,14.0,0,0,0.0,0.0
+2025-10-08,Referido,Penal,3.0,1,1,6439000.0,0.0
+2025-10-08,Google (búsqueda),Familia,14.0,1,1,4547000.0,35462.0
+2025-10-08,Redes orgánicas,Penal,95.0,1,1,6612000.0,0.0
+2025-10-09,Google (búsqueda),Familia,32.0,1,0,0.0,43308.0
+2025-10-09,Google (búsqueda),Familia,12.0,1,1,4117000.0,37520.0
+2025-10-09,Meta Ads,Familia,113.0,0,0,0.0,25307.0
+2025-10-09,Referido,Familia,54.0,0,0,0.0,0.0
+2025-10-09,Google (búsqueda),Familia,22.0,1,0,0.0,40949.0
+2025-10-09,Meta Ads,Familia,241.0,0,0,0.0,27375.0
+2025-10-09,Redes orgánicas,Familia,7.0,0,0,0.0,0.0
+2025-10-09,Meta Ads,Familia,328.0,1,0,0.0,22556.0
+2025-10-09,Directorio web,Penal,47.0,1,0,0.0,27248.0
+2025-10-09,Referido,Penal,54.0,1,0,0.0,0.0
+2025-10-09,Meta Ads,Penal,117.0,1,1,8778000.0,25524.0
+2025-10-09,Meta Ads,Familia,156.0,0,0,0.0,20434.0
+2025-10-10,Meta Ads,Familia,185.0,0,0,0.0,21175.0
+2025-10-10,Referido,Familia,28.0,1,1,3425000.0,0.0
+2025-10-10,Meta Ads,Penal,311.0,0,0,0.0,23302.0
+2025-10-10,Google (búsqueda),Familia,21.0,0,0,0.0,31000.0
+2025-10-10,Google (búsqueda),Penal,29.0,1,1,6071000.0,41644.0
+2025-10-10,Google (búsqueda),Penal,49.0,1,0,0.0,38728.0
+2025-10-10,Meta Ads,Penal,269.0,1,0,0.0,25060.0
+2025-10-10,Meta Ads,Familia,151.0,0,0,0.0,19575.0
+2025-10-10,Meta Ads,Penal,140.0,1,0,0.0,19875.0
+2025-10-10,Directorio web,Penal,49.0,0,0,0.0,31920.0
+2025-10-11,Google (búsqueda),Penal,67.0,0,0,0.0,41005.0
+2025-10-11,Redes orgánicas,Penal,110.0,1,0,0.0,0.0
+2025-10-11,Google (búsqueda),Familia,11.0,0,0,0.0,38389.0
+2025-10-11,Google (búsqueda),Familia,23.0,0,0,0.0,33408.0
+2025-10-11,Referido,Penal,23.0,1,1,5362000.0,0.0
+2025-10-11,Meta Ads,Penal,104.0,1,1,9247000.0,20066.0
+2025-10-11,Meta Ads,Familia,52.0,1,1,3845000.0,24718.0
+2025-10-11,Google (búsqueda),Penal,46.0,1,1,4988000.0,44531.0
+2025-10-11,Redes orgánicas,Familia,274.0,0,0,0.0,0.0
+2025-10-11,Google (búsqueda),Familia,21.0,1,0,0.0,32859.0
+2025-10-11,Google (búsqueda),Penal,36.0,1,0,0.0,41830.0
+2025-10-12,Meta Ads,Penal,452.0,1,1,10183000.0,20920.0
+2025-10-12,Meta Ads,Familia,35.0,0,0,0.0,26084.0
+2025-10-12,Meta Ads,Familia,49.0,1,0,0.0,27540.0
+2025-10-12,Referido,Familia,13.0,1,1,2462000.0,0.0
+2025-10-12,Meta Ads,Familia,163.0,0,0,0.0,19582.0
+2025-10-12,Redes orgánicas,Penal,92.0,0,0,0.0,0.0
+2025-10-13,Referido,Familia,51.0,1,1,1200000.0,0.0
+2025-10-13,Directorio web,Penal,53.0,1,0,0.0,35442.0
+2025-10-13,Meta Ads,Penal,239.0,0,0,0.0,27690.0
+2025-10-13,Google (búsqueda),Penal,57.0,1,1,3198000.0,41534.0
+2025-10-13,Referido,Penal,20.0,1,0,0.0,0.0
+2025-10-13,Referido,Penal,37.0,1,1,6010000.0,0.0
+2025-10-13,Referido,Penal,12.0,1,1,5368000.0,0.0
+2025-10-13,Meta Ads,Familia,104.0,0,0,0.0,22914.0
+2025-10-13,Meta Ads,Familia,100.0,1,0,0.0,20166.0
+2025-10-13,Referido,Familia,13.0,1,0,0.0,0.0
+2025-10-13,Meta Ads,Familia,330.0,1,0,0.0,24596.0
+2025-10-14,Meta Ads,Familia,171.0,0,0,0.0,21442.0
+2025-10-14,Meta Ads,Familia,292.0,0,0,0.0,20453.0
+2025-10-14,Referido,Penal,34.0,1,1,6731000.0,0.0
+2025-10-14,Referido,Familia,27.0,1,1,5032000.0,0.0
+2025-10-14,Google (búsqueda),Familia,50.0,0,0,0.0,39182.0
+2025-10-14,Google (búsqueda),Penal,55.0,1,0,0.0,36672.0
+2025-10-14,Google (búsqueda),Familia,94.0,1,1,1781000.0,33453.0
+2025-10-15,Google (búsqueda),Familia,33.0,0,0,0.0,36888.0
+2025-10-15,Meta Ads,Penal,247.0,0,0,0.0,25623.0
+2025-10-15,Directorio web,Familia,90.0,1,1,5009000.0,24084.0
+2025-10-15,Directorio web,Penal,142.0,0,0,0.0,30856.0
+2025-10-15,Referido,Familia,41.0,0,0,0.0,0.0
+2025-10-15,Meta Ads,Penal,92.0,0,0,0.0,26351.0
+2025-10-15,Referido,Familia,56.0,1,1,5331000.0,0.0
+2025-10-15,Meta Ads,Familia,190.0,1,0,0.0,20702.0
+2025-10-15,Referido,Familia,148.0,1,1,4153000.0,0.0
+2025-10-15,Directorio web,Familia,20.0,0,0,0.0,31483.0
+2025-10-15,Referido,Penal,28.0,1,0,0.0,0.0
+2025-10-15,Meta Ads,Penal,214.0,0,0,0.0,27066.0
+2025-10-16,Meta Ads,Penal,203.0,0,0,0.0,23167.0
+2025-10-16,Referido,Penal,7.0,1,1,7621000.0,0.0
+2025-10-16,Google (búsqueda),Familia,8.0,0,0,0.0,44089.0
+2025-10-16,Meta Ads,Familia,261.0,0,0,0.0,25362.0
+2025-10-16,Directorio web,Familia,6.0,0,0,0.0,31421.0
+2025-10-16,Directorio web,Familia,92.0,0,0,0.0,26596.0
+2025-10-16,Meta Ads,Penal,72.0,1,0,0.0,27634.0
+2025-10-16,Google (búsqueda),Familia,53.0,1,0,0.0,34037.0
+2025-10-16,Google (búsqueda),Familia,30.0,1,1,1384000.0,44018.0
+2025-10-16,Referido,Familia,24.0,0,0,0.0,0.0
+2025-10-16,Directorio web,Familia,24.0,0,0,0.0,34014.0
+2025-10-16,Redes orgánicas,Penal,75.0,1,0,0.0,0.0
+2025-10-16,Directorio web,Penal,19.0,1,0,0.0,26278.0
+2025-10-17,Directorio web,Penal,60.0,1,0,0.0,28132.0
+2025-10-17,Meta Ads,Familia,118.0,0,0,0.0,23426.0
+2025-10-17,Meta Ads,Familia,222.0,0,0,0.0,28698.0
+2025-10-17,Meta Ads,Familia,19.0,0,0,0.0,20768.0
+2025-10-17,Meta Ads,Familia,94.0,0,0,0.0,24883.0
+2025-10-17,Meta Ads,Penal,109.0,0,0,0.0,25430.0
+2025-10-17,Google (búsqueda),Familia,135.0,0,0,0.0,34383.0
+2025-10-17,Meta Ads,Familia,172.0,1,0,0.0,26064.0
+2025-10-17,Meta Ads,Familia,57.0,0,0,0.0,27414.0
+2025-10-18,Meta Ads,Familia,188.0,1,0,0.0,24389.0
+2025-10-18,Google (búsqueda),Familia,21.0,0,0,0.0,39111.0
+2025-10-18,Directorio web,Familia,28.0,0,0,0.0,31918.0
+2025-10-18,Meta Ads,Familia,315.0,1,0,0.0,26616.0
+2025-10-18,Meta Ads,Penal,108.0,0,0,0.0,28547.0
+2025-10-18,Meta Ads,Familia,76.0,0,0,0.0,25445.0
+2025-10-18,Redes orgánicas,Familia,169.0,1,1,4777000.0,0.0
+2025-10-18,Meta Ads,Penal,93.0,0,0,0.0,23360.0
+2025-10-18,Redes orgánicas,Penal,98.0,0,0,0.0,0.0
+2025-10-18,Directorio web,Familia,2.0,1,0,0.0,35242.0
+2025-10-18,Meta Ads,Familia,55.0,1,1,4375000.0,28000.0
+2025-10-18,Meta Ads,Penal,310.0,1,1,4190000.0,19905.0
+2025-10-18,Referido,Penal,18.0,1,1,7324000.0,0.0
+2025-10-18,Meta Ads,Familia,83.0,0,0,0.0,20338.0
+2025-10-19,Meta Ads,Penal,20.0,0,0,0.0,26349.0
+2025-10-19,Meta Ads,Familia,121.0,1,0,0.0,24438.0
+2025-10-19,Redes orgánicas,Penal,249.0,1,0,0.0,0.0
+2025-10-19,Referido,Penal,53.0,1,1,6797000.0,0.0
+2025-10-19,Meta Ads,Familia,83.0,0,0,0.0,20992.0
+2025-10-19,Referido,Penal,121.0,1,0,0.0,0.0
+2025-10-19,Google (búsqueda),Familia,32.0,0,0,0.0,39360.0
+2025-10-19,Referido,Penal,52.0,1,1,9675000.0,0.0
+2025-10-19,Referido,Familia,39.0,1,0,0.0,0.0
+2025-10-20,Meta Ads,Familia,181.0,0,0,0.0,24592.0
+2025-10-20,Google (búsqueda),Familia,5.0,0,0,0.0,44453.0
+2025-10-20,Referido,Penal,57.0,1,1,7588000.0,0.0
+2025-10-20,Redes orgánicas,Penal,41.0,0,0,0.0,0.0
+2025-10-20,Meta Ads,Familia,41.0,0,0,0.0,22246.0
+2025-10-20,Meta Ads,Familia,213.0,1,1,2092000.0,22026.0
+2025-10-20,Meta Ads,Familia,171.0,1,0,0.0,27681.0
+2025-10-20,Referido,Familia,59.0,1,1,4339000.0,0.0
+2025-10-20,Google (búsqueda),Familia,61.0,1,1,3917000.0,35138.0
+2025-10-21,Referido,Penal,11.0,1,1,9504000.0,0.0
+2025-10-21,Referido,Familia,87.0,1,0,0.0,0.0
+2025-10-21,Redes orgánicas,Penal,62.0,0,0,0.0,0.0
+2025-10-21,Google (búsqueda),Familia,31.0,0,0,0.0,36119.0
+2025-10-21,Referido,Penal,37.0,0,0,0.0,0.0
+2025-10-22,Google (búsqueda),Penal,61.0,1,1,5570000.0,37616.0
+2025-10-22,Referido,Familia,82.0,1,1,3978000.0,0.0
+2025-10-22,Redes orgánicas,Penal,140.0,1,1,9003000.0,0.0
+2025-10-22,Referido,Penal,205.0,1,0,0.0,0.0
+2025-10-22,Meta Ads,Penal,109.0,1,0,0.0,24843.0
+2025-10-22,Meta Ads,Familia,253.0,0,0,0.0,20432.0
+2025-10-22,Redes orgánicas,Penal,37.0,0,0,0.0,0.0
+2025-10-22,Meta Ads,Familia,33.0,0,0,0.0,20629.0
+2025-10-22,Referido,Penal,37.0,0,0,0.0,0.0
+2025-10-22,Meta Ads,Familia,132.0,0,0,0.0,21014.0
+2025-10-22,Google (búsqueda),Penal,45.0,0,0,0.0,36991.0
+2025-10-23,Google (búsqueda),Familia,5.0,0,0,0.0,35912.0
+2025-10-23,Referido,Familia,41.0,1,0,0.0,0.0
+2025-10-23,Redes orgánicas,Familia,103.0,1,0,0.0,0.0
+2025-10-23,Google (búsqueda),Familia,23.0,1,1,4431000.0,38924.0
+2025-10-23,Meta Ads,Familia,164.0,0,0,0.0,19281.0
+2025-10-23,Google (búsqueda),Familia,9.0,0,0,0.0,37741.0
+2025-10-23,Meta Ads,Familia,61.0,1,1,3093000.0,21148.0
+2025-10-23,Google (búsqueda),Penal,22.0,0,0,0.0,40452.0
+2025-10-24,Meta Ads,Penal,238.0,1,1,7694000.0,19511.0
+2025-10-24,Redes orgánicas,Familia,136.0,0,0,0.0,0.0
+2025-10-24,Meta Ads,Familia,134.0,0,0,0.0,23711.0
+2025-10-24,Google (búsqueda),Familia,41.0,0,0,0.0,36004.0
+2025-10-24,Redes orgánicas,Penal,303.0,1,0,0.0,0.0
+2025-10-24,Referido,Familia,44.0,1,0,0.0,0.0
+2025-10-24,Directorio web,Familia,7.0,0,0,0.0,33741.0
+2025-10-24,Google (búsqueda),Familia,29.0,1,1,4465000.0,33553.0
+2025-10-24,Google (búsqueda),Familia,21.0,1,0,0.0,44378.0
+2025-10-24,Google (búsqueda),Familia,40.0,1,1,3422000.0,36759.0
+2025-10-25,Meta Ads,Familia,88.0,0,0,0.0,21174.0
+2025-10-25,Directorio web,Familia,22.0,1,0,0.0,30615.0
+2025-10-25,Meta Ads,Familia,271.0,0,0,0.0,28417.0
+2025-10-25,Meta Ads,Familia,53.0,0,0,0.0,21404.0
+2025-10-25,Google (búsqueda),Penal,30.0,0,0,0.0,35562.0
+2025-10-25,Redes orgánicas,Familia,106.0,1,1,4487000.0,0.0
+2025-10-25,Redes orgánicas,Familia,131.0,0,0,0.0,0.0
+2025-10-25,Directorio web,Penal,29.0,1,0,0.0,26536.0
+2025-10-26,Google (búsqueda),Familia,12.0,1,1,4289000.0,33700.0
+2025-10-26,Meta Ads,Penal,157.0,1,0,0.0,27486.0
+2025-10-26,Redes orgánicas,Penal,203.0,0,0,0.0,0.0
+2025-10-26,Meta Ads,Familia,143.0,1,1,4270000.0,28594.0
+2025-10-26,Meta Ads,Familia,287.0,1,0,0.0,23846.0
+2025-10-26,Google (búsqueda),Familia,5.0,0,0,0.0,32024.0
+2025-10-26,Redes orgánicas,Penal,55.0,1,0,0.0,0.0
+2025-10-26,Referido,Familia,47.0,1,1,2466000.0,0.0
+2025-10-26,Meta Ads,Penal,130.0,1,0,0.0,27905.0
+2025-10-26,Meta Ads,Familia,210.0,0,0,0.0,24764.0
+2025-10-26,Google (búsqueda),Penal,34.0,1,1,6702000.0,35521.0
+2025-10-26,Google (búsqueda),Familia,36.0,1,0,0.0,36922.0
+2025-10-27,Meta Ads,Penal,218.0,0,0,0.0,26139.0
+2025-10-27,Redes orgánicas,Familia,255.0,0,0,0.0,0.0
+2025-10-27,Meta Ads,Familia,178.0,1,1,3366000.0,28367.0
+2025-10-27,Meta Ads,Penal,159.0,1,0,0.0,21873.0
+2025-10-27,Directorio web,Familia,49.0,0,0,0.0,32251.0
+2025-10-27,Google (búsqueda),Familia,84.0,0,0,0.0,38672.0
+2025-10-27,Referido,Penal,58.0,0,0,0.0,0.0
+2025-10-27,Meta Ads,Penal,190.0,0,0,0.0,27493.0
+2025-10-27,Referido,Familia,73.0,1,1,4555000.0,0.0
+2025-10-27,Redes orgánicas,Penal,86.0,0,0,0.0,0.0
+2025-10-27,Redes orgánicas,Penal,154.0,0,0,0.0,0.0
+2025-10-27,Meta Ads,Familia,150.0,1,0,0.0,22951.0
+2025-10-28,Google (búsqueda),Familia,107.0,1,0,0.0,34649.0
+2025-10-28,Meta Ads,Familia,45.0,1,0,0.0,27321.0
+2025-10-28,Meta Ads,Penal,43.0,0,0,0.0,19435.0
+2025-10-28,Meta Ads,Penal,68.0,0,0,0.0,25935.0
+2025-10-28,Meta Ads,Penal,164.0,0,0,0.0,23746.0
+2025-10-28,Meta Ads,Penal,134.0,1,1,5460000.0,25439.0
+2025-10-28,Redes orgánicas,Familia,281.0,1,0,0.0,0.0
+2025-10-29,Google (búsqueda),Familia,122.0,1,0,0.0,30411.0
+2025-10-29,Meta Ads,Familia,60.0,0,0,0.0,21271.0
+2025-10-29,Google (búsqueda),Penal,34.0,0,0,0.0,36429.0
+2025-10-29,Redes orgánicas,Penal,113.0,0,0,0.0,0.0
+2025-10-29,Referido,Familia,41.0,1,0,0.0,0.0
+2025-10-29,Google (búsqueda),Familia,96.0,1,1,3043000.0,41641.0
+2025-10-30,Google (búsqueda),Penal,47.0,1,1,9405000.0,42846.0
+2025-10-30,Directorio web,Familia,72.0,0,0,0.0,34181.0
+2025-10-30,Meta Ads,Familia,82.0,1,0,0.0,22495.0
+2025-10-31,Meta Ads,Penal,124.0,0,0,0.0,24461.0
+2025-10-31,Meta Ads,Familia,305.0,1,0,0.0,25448.0
+2025-10-31,Referido,Penal,43.0,1,1,5934000.0,0.0
+2025-10-31,Meta Ads,Familia,160.0,0,0,0.0,20337.0
+2025-10-31,Google (búsqueda),Familia,111.0,0,0,0.0,30906.0
+2025-10-31,Directorio web,Penal,18.0,0,0,0.0,24470.0
+2025-10-31,Meta Ads,Penal,106.0,0,0,0.0,27715.0
+2025-10-31,Redes orgánicas,Familia,63.0,0,0,0.0,0.0
+2025-10-31,Meta Ads,Penal,120.0,0,0,0.0,27082.0
+2025-11-01,Referido,Familia,12.0,0,0,0.0,0.0
+2025-11-01,Meta Ads,Penal,36.0,0,0,0.0,25498.0
+2025-11-01,Redes orgánicas,Familia,63.0,1,0,0.0,0.0
+2025-11-01,Meta Ads,Familia,213.0,0,0,0.0,23383.0
+2025-11-01,Google (búsqueda),Penal,13.0,1,0,0.0,35649.0
+2025-11-01,Meta Ads,Familia,172.0,1,0,0.0,25536.0
+2025-11-01,Google (búsqueda),Penal,44.0,0,0,0.0,44142.0
+2025-11-01,Google (búsqueda),Familia,5.0,0,0,0.0,30782.0
+2025-11-01,Referido,Familia,72.0,1,0,0.0,0.0
+2025-11-01,Meta Ads,Familia,66.0,0,0,0.0,23396.0
+2025-11-02,Directorio web,Penal,63.0,1,0,0.0,24564.0
+2025-11-02,Meta Ads,Penal,356.0,0,0,0.0,24697.0
+2025-11-02,Referido,Familia,44.0,1,0,0.0,0.0
+2025-11-02,Redes orgánicas,Familia,313.0,0,0,0.0,0.0
+2025-11-02,Redes orgánicas,Penal,107.0,1,0,0.0,0.0
+2025-11-02,Meta Ads,Familia,150.0,1,1,4125000.0,25709.0
+2025-11-02,Google (búsqueda),Familia,53.0,1,1,3255000.0,43999.0
+2025-11-02,Meta Ads,Familia,153.0,0,0,0.0,25529.0
+2025-11-03,Meta Ads,Penal,172.0,0,0,0.0,22802.0
+2025-11-03,Google (búsqueda),Familia,7.0,0,0,0.0,33226.0
+2025-11-03,Redes orgánicas,Familia,35.0,1,0,0.0,0.0
+2025-11-03,Meta Ads,Penal,156.0,0,0,0.0,27042.0
+2025-11-04,Meta Ads,Familia,102.0,0,0,0.0,19928.0
+2025-11-04,Google (búsqueda),Penal,30.0,0,0,0.0,31038.0
+2025-11-04,Meta Ads,Penal,271.0,0,0,0.0,24846.0
+2025-11-04,Meta Ads,Familia,396.0,0,0,0.0,27148.0
+2025-11-04,Meta Ads,Familia,69.0,1,0,0.0,20082.0
+2025-11-04,Redes orgánicas,Familia,101.0,0,0,0.0,0.0
+2025-11-05,Google (búsqueda),Penal,42.0,0,0,0.0,38547.0
+2025-11-05,Meta Ads,Penal,155.0,1,0,0.0,24797.0
+2025-11-05,Referido,Familia,3.0,1,0,0.0,0.0
+2025-11-05,Referido,Familia,64.0,0,0,0.0,0.0
+2025-11-05,Referido,Penal,16.0,1,1,8456000.0,0.0
+2025-11-05,Google (búsqueda),Familia,108.0,1,1,3931000.0,38417.0
+2025-11-05,Meta Ads,Familia,249.0,0,0,0.0,27452.0
+2025-11-05,Referido,Familia,40.0,1,1,4158000.0,0.0
+2025-11-06,Meta Ads,Penal,9.0,0,0,0.0,24793.0
+2025-11-06,Meta Ads,Familia,289.0,0,0,0.0,19922.0
+2025-11-06,Meta Ads,Familia,137.0,0,0,0.0,24497.0
+2025-11-06,Google (búsqueda),Familia,25.0,1,0,0.0,39397.0
+2025-11-06,Meta Ads,Familia,50.0,1,0,0.0,24754.0
+2025-11-06,Google (búsqueda),Familia,8.0,1,0,0.0,41484.0
+2025-11-06,Meta Ads,Penal,46.0,1,1,5665000.0,20116.0
+2025-11-06,Referido,Familia,38.0,1,0,0.0,0.0
+2025-11-07,Referido,Familia,38.0,1,1,2988000.0,0.0
+2025-11-08,Meta Ads,Penal,230.0,0,0,0.0,26260.0
+2025-11-08,Meta Ads,Familia,189.0,0,0,0.0,21783.0
+2025-11-08,Directorio web,Familia,169.0,1,1,4026000.0,31759.0
+2025-11-08,Referido,Penal,61.0,0,0,0.0,0.0
+2025-11-08,Referido,Familia,22.0,1,1,3456000.0,0.0
+2025-11-08,Redes orgánicas,Familia,32.0,1,0,0.0,0.0
+2025-11-09,Referido,Familia,91.0,1,1,2932000.0,0.0
+2025-11-09,Meta Ads,Penal,74.0,0,0,0.0,28666.0
+2025-11-09,Referido,Familia,40.0,0,0,0.0,0.0
+2025-11-09,Referido,Penal,29.0,1,1,7853000.0,0.0
+2025-11-09,Referido,Penal,51.0,1,0,0.0,0.0
+2025-11-09,Referido,Familia,25.0,1,0,0.0,0.0
+2025-11-09,Google (búsqueda),Familia,80.0,0,0,0.0,43991.0
+2025-11-09,Google (búsqueda),Familia,48.0,0,0,0.0,36990.0
+2025-11-09,Google (búsqueda),Familia,36.0,0,0,0.0,33292.0
+2025-11-09,Google (búsqueda),Penal,45.0,1,0,0.0,42065.0
+2025-11-09,Meta Ads,Familia,215.0,1,0,0.0,19343.0
+2025-11-10,Meta Ads,Familia,48.0,0,0,0.0,26633.0
+2025-11-10,Google (búsqueda),Familia,12.0,1,0,0.0,34285.0
+2025-11-10,Referido,Familia,34.0,1,0,0.0,0.0
+2025-11-10,Redes orgánicas,Familia,207.0,0,0,0.0,0.0
+2025-11-10,Google (búsqueda),Penal,84.0,0,0,0.0,33859.0
+2025-11-10,Referido,Familia,97.0,1,0,0.0,0.0
+2025-11-10,Referido,Penal,65.0,1,1,7206000.0,0.0
+2025-11-10,Meta Ads,Familia,29.0,0,0,0.0,27682.0
+2025-11-10,Google (búsqueda),Familia,31.0,1,1,3857000.0,40082.0
+2025-11-10,Meta Ads,Familia,208.0,0,0,0.0,25484.0
+2025-11-10,Directorio web,Penal,31.0,0,0,0.0,24727.0
+2025-11-11,Google (búsqueda),Familia,28.0,1,0,0.0,43680.0
+2025-11-11,Meta Ads,Familia,134.0,1,0,0.0,25874.0
+2025-11-11,Meta Ads,Familia,194.0,0,0,0.0,21976.0
+2025-11-11,Google (búsqueda),Penal,51.0,0,0,0.0,32786.0
+2025-11-11,Meta Ads,Familia,184.0,0,0,0.0,19676.0
+2025-11-11,Redes orgánicas,Familia,150.0,0,0,0.0,0.0
+2025-11-11,Meta Ads,Penal,47.0,1,0,0.0,22228.0
+2025-11-11,Referido,Penal,14.0,1,0,0.0,0.0
+2025-11-11,Meta Ads,Penal,265.0,1,0,0.0,27785.0
+2025-11-11,Directorio web,Penal,24.0,1,1,5794000.0,27909.0
+2025-11-11,Referido,Familia,91.0,1,0,0.0,0.0
+2025-11-12,Meta Ads,Penal,481.0,1,0,0.0,27121.0
+2025-11-12,Directorio web,Familia,114.0,0,0,0.0,30253.0
+2025-11-12,Meta Ads,Familia,112.0,1,0,0.0,26021.0
+2025-11-12,Google (búsqueda),Familia,18.0,1,0,0.0,44670.0
+2025-11-12,Redes orgánicas,Familia,116.0,0,0,0.0,0.0
+2025-11-12,Meta Ads,Familia,394.0,1,0,0.0,20901.0
+2025-11-12,Meta Ads,Familia,160.0,0,0,0.0,26772.0
+2025-11-12,Referido,Penal,53.0,1,1,7074000.0,0.0
+2025-11-12,Google (búsqueda),Penal,85.0,0,0,0.0,42438.0
+2025-11-12,Google (búsqueda),Familia,9.0,0,0,0.0,42465.0
+2025-11-12,Referido,Penal,145.0,1,1,5681000.0,0.0
+2025-11-12,Meta Ads,Familia,24.0,0,0,0.0,22391.0
+2025-11-12,Google (búsqueda),Penal,57.0,0,0,0.0,35030.0
+2025-11-12,Redes orgánicas,Familia,33.0,0,0,0.0,0.0
+2025-11-12,Directorio web,Penal,28.0,0,0,0.0,24314.0
+2025-11-12,Meta Ads,Familia,163.0,0,0,0.0,20465.0
+2025-11-12,Google (búsqueda),Penal,47.0,1,0,0.0,41507.0
+2025-11-12,Directorio web,Penal,53.0,0,0,0.0,30746.0
+2025-11-12,Meta Ads,Familia,248.0,1,0,0.0,22815.0
+2025-11-13,Google (búsqueda),Penal,57.0,1,1,7521000.0,37187.0
+2025-11-13,Google (búsqueda),Penal,74.0,1,1,6130000.0,35342.0
+2025-11-13,Meta Ads,Penal,123.0,1,0,0.0,22318.0
+2025-11-13,Directorio web,Penal,36.0,0,0,0.0,25736.0
+2025-11-13,Meta Ads,Familia,301.0,0,0,0.0,20936.0
+2025-11-13,Meta Ads,Penal,92.0,0,0,0.0,20605.0
+2025-11-13,Google (búsqueda),Familia,69.0,1,1,2809000.0,40612.0
+2025-11-13,Referido,Penal,41.0,0,0,0.0,0.0
+2025-11-14,Meta Ads,Penal,113.0,0,0,0.0,28071.0
+2025-11-14,Referido,Penal,44.0,1,1,5127000.0,0.0
+2025-11-14,Referido,Penal,77.0,1,1,5314000.0,0.0
+2025-11-14,Referido,Penal,79.0,1,1,6944000.0,0.0
+2025-11-14,Directorio web,Familia,35.0,0,0,0.0,24020.0
+2025-11-14,Directorio web,Familia,41.0,1,0,0.0,35397.0
+2025-11-14,Meta Ads,Familia,185.0,1,0,0.0,23600.0
+2025-11-14,Meta Ads,Familia,102.0,0,0,0.0,23031.0
+2025-11-14,Google (búsqueda),Familia,116.0,0,0,0.0,41275.0
+2025-11-14,Directorio web,Familia,27.0,1,0,0.0,31123.0
+2025-11-15,Referido,Familia,92.0,0,0,0.0,0.0
+2025-11-15,Google (búsqueda),Familia,28.0,1,1,3357000.0,42936.0
+2025-11-15,Referido,Familia,21.0,1,0,0.0,0.0
+2025-11-15,Referido,Familia,80.0,1,1,3838000.0,0.0
+2025-11-15,Google (búsqueda),Familia,50.0,0,0,0.0,40838.0
+2025-11-15,Referido,Penal,7.0,1,0,0.0,0.0
+2025-11-15,Meta Ads,Familia,178.0,1,0,0.0,23253.0
+2025-11-15,Meta Ads,Familia,135.0,0,0,0.0,28228.0
+2025-11-15,Google (búsqueda),Familia,142.0,1,1,3469000.0,30680.0
+2025-11-15,Referido,Penal,29.0,1,0,0.0,0.0
+2025-11-15,Meta Ads,Penal,153.0,1,0,0.0,27878.0
+2025-11-15,Directorio web,Penal,33.0,0,0,0.0,27889.0
+2025-11-16,Meta Ads,Familia,182.0,0,0,0.0,25495.0
+2025-11-16,Google (búsqueda),Familia,7.0,1,0,0.0,32666.0
+2025-11-16,Meta Ads,Penal,268.0,0,0,0.0,24039.0
+2025-11-16,Meta Ads,Familia,102.0,0,0,0.0,25326.0
+2025-11-16,Google (búsqueda),Familia,14.0,0,0,0.0,44680.0
+2025-11-16,Meta Ads,Penal,57.0,1,0,0.0,24430.0
+2025-11-16,Meta Ads,Penal,236.0,0,0,0.0,23382.0
+2025-11-16,Meta Ads,Familia,67.0,0,0,0.0,21872.0
+2025-11-16,Meta Ads,Familia,92.0,0,0,0.0,27897.0
+2025-11-17,Referido,Penal,23.0,1,0,0.0,0.0
+2025-11-17,Referido,Familia,60.0,1,0,0.0,0.0
+2025-11-17,Meta Ads,Familia,8.0,0,0,0.0,26012.0
+2025-11-17,Redes orgánicas,Penal,235.0,1,0,0.0,0.0
+2025-11-18,Directorio web,Penal,11.0,0,0,0.0,32763.0
+2025-11-18,Meta Ads,Familia,172.0,0,0,0.0,22759.0
+2025-11-18,Redes orgánicas,Familia,83.0,1,0,0.0,0.0
+2025-11-18,Google (búsqueda),Penal,26.0,1,1,7892000.0,43101.0
+2025-11-18,Meta Ads,Penal,209.0,1,0,0.0,23627.0
+2025-11-18,Google (búsqueda),Familia,45.0,1,1,3286000.0,31269.0
+2025-11-18,Referido,Familia,26.0,0,0,0.0,0.0
+2025-11-18,Meta Ads,Penal,177.0,0,0,0.0,24567.0
+2025-11-18,Meta Ads,Penal,263.0,1,0,0.0,21957.0
+2025-11-18,Redes orgánicas,Penal,46.0,0,0,0.0,0.0
+2025-11-18,Meta Ads,Familia,125.0,0,0,0.0,26786.0
+2025-11-18,Google (búsqueda),Penal,23.0,1,0,0.0,43954.0
+2025-11-19,Meta Ads,Familia,49.0,1,1,4228000.0,23501.0
+2025-11-19,Meta Ads,Penal,53.0,0,0,0.0,23805.0
+2025-11-19,Redes orgánicas,Penal,182.0,1,0,0.0,0.0
+2025-11-19,Meta Ads,Penal,233.0,0,0,0.0,23425.0
+2025-11-19,Directorio web,Penal,65.0,1,0,0.0,33516.0
+2025-11-19,Meta Ads,Familia,103.0,0,0,0.0,23659.0
+2025-11-19,Referido,Penal,34.0,0,0,0.0,0.0
+2025-11-19,Referido,Familia,21.0,1,1,3882000.0,0.0
+2025-11-20,Referido,Penal,3.0,1,1,5412000.0,0.0
+2025-11-20,Meta Ads,Penal,100.0,0,0,0.0,20975.0
+2025-11-20,Meta Ads,Familia,111.0,0,0,0.0,23290.0
+2025-11-20,Google (búsqueda),Penal,42.0,0,0,0.0,35417.0
+2025-11-20,Meta Ads,Penal,191.0,1,1,7257000.0,27586.0
+2025-11-20,Meta Ads,Penal,104.0,0,0,0.0,28064.0
+2025-11-20,Referido,Familia,23.0,0,0,0.0,0.0
+2025-11-20,Referido,Penal,29.0,1,0,0.0,0.0
+2025-11-20,Meta Ads,Familia,519.0,0,0,0.0,28386.0
+2025-11-21,Meta Ads,Familia,72.0,0,0,0.0,23865.0
+2025-11-21,Meta Ads,Penal,51.0,0,0,0.0,27205.0
+2025-11-21,Referido,Familia,113.0,1,1,2354000.0,0.0
+2025-11-21,Referido,Familia,75.0,0,0,0.0,0.0
+2025-11-21,Google (búsqueda),Penal,40.0,1,1,6084000.0,30419.0
+2025-11-21,Meta Ads,Penal,271.0,0,0,0.0,25194.0
+2025-11-21,Meta Ads,Familia,183.0,0,0,0.0,22276.0
+2025-11-21,Google (búsqueda),Penal,86.0,1,0,0.0,42400.0
+2025-11-21,Meta Ads,Penal,322.0,0,0,0.0,28345.0
+2025-11-21,Meta Ads,Familia,524.0,1,0,0.0,25232.0
+2025-11-21,Meta Ads,Familia,78.0,0,0,0.0,22419.0
+2025-11-21,Meta Ads,Familia,115.0,1,1,3348000.0,24655.0
+2025-11-21,Meta Ads,Familia,5.0,0,0,0.0,28660.0
+2025-11-22,Referido,Familia,31.0,1,0,0.0,0.0
+2025-11-22,Referido,Familia,128.0,1,1,4495000.0,0.0
+2025-11-22,Redes orgánicas,Familia,206.0,0,0,0.0,0.0
+2025-11-22,Meta Ads,Familia,132.0,0,0,0.0,24892.0
+2025-11-22,Referido,Familia,30.0,1,1,5200000.0,0.0
+2025-11-22,Redes orgánicas,Familia,35.0,1,0,0.0,0.0
+2025-11-22,Meta Ads,Penal,192.0,1,0,0.0,20110.0
+2025-11-22,Meta Ads,Familia,293.0,0,0,0.0,26924.0
+2025-11-22,Referido,Familia,107.0,1,1,3042000.0,0.0
+2025-11-22,Meta Ads,Familia,129.0,0,0,0.0,26319.0
+2025-11-23,Referido,Penal,64.0,1,0,0.0,0.0
+2025-11-23,Meta Ads,Familia,37.0,0,0,0.0,23824.0
+2025-11-23,Referido,Familia,81.0,1,1,3862000.0,0.0
+2025-11-23,Directorio web,Penal,61.0,0,0,0.0,28313.0
+2025-11-23,Google (búsqueda),Familia,16.0,1,0,0.0,33333.0
+2025-11-23,Meta Ads,Familia,103.0,0,0,0.0,28555.0
+2025-11-23,Directorio web,Familia,24.0,0,0,0.0,34778.0
+2025-11-23,Directorio web,Familia,23.0,1,0,0.0,35465.0
+2025-11-23,Directorio web,Penal,70.0,0,0,0.0,35593.0
+2025-11-23,Google (búsqueda),Penal,77.0,0,0,0.0,40022.0
+2025-11-23,Directorio web,Familia,45.0,1,0,0.0,30049.0
+2025-11-24,Referido,Familia,17.0,1,0,0.0,0.0
+2025-11-24,Referido,Penal,8.0,1,1,5112000.0,0.0
+2025-11-24,Google (búsqueda),Familia,9.0,1,0,0.0,38420.0
+2025-11-24,Google (búsqueda),Penal,89.0,1,0,0.0,30585.0
+2025-11-24,Referido,Penal,5.0,1,0,0.0,0.0
+2025-11-24,Meta Ads,Penal,309.0,1,0,0.0,23507.0
+2025-11-24,Google (búsqueda),Penal,14.0,0,0,0.0,37401.0
+2025-11-24,Meta Ads,Penal,226.0,1,0,0.0,20907.0
+2025-11-25,Google (búsqueda),Penal,92.0,1,0,0.0,39462.0
+2025-11-25,Meta Ads,Penal,131.0,0,0,0.0,24451.0
+2025-11-25,Meta Ads,Penal,124.0,1,1,4717000.0,27219.0
+2025-11-25,Redes orgánicas,Penal,132.0,0,0,0.0,0.0
+2025-11-25,Meta Ads,Familia,202.0,0,0,0.0,23607.0
+2025-11-25,Referido,Penal,34.0,0,0,0.0,0.0
+2025-11-25,Meta Ads,Familia,122.0,0,0,0.0,21866.0
+2025-11-26,Meta Ads,Familia,94.0,1,0,0.0,22931.0
+2025-11-26,Directorio web,Familia,41.0,0,0,0.0,28892.0
+2025-11-26,Referido,Penal,63.0,1,1,7848000.0,0.0
+2025-11-26,Meta Ads,Familia,63.0,0,0,0.0,19868.0
+2025-11-26,Referido,Penal,13.0,0,0,0.0,0.0
+2025-11-26,Meta Ads,Penal,262.0,1,1,8478000.0,28716.0
+2025-11-26,Meta Ads,Penal,165.0,0,0,0.0,22381.0
+2025-11-26,Meta Ads,Familia,178.0,0,0,0.0,23384.0
+2025-11-26,Referido,Familia,91.0,1,0,0.0,0.0
+2025-11-26,Google (búsqueda),Penal,61.0,1,0,0.0,38491.0
+2025-11-27,Google (búsqueda),Penal,90.0,0,0,0.0,33257.0
+2025-11-27,Redes orgánicas,Familia,34.0,1,0,0.0,0.0
+2025-11-27,Meta Ads,Familia,95.0,0,0,0.0,25794.0
+2025-11-27,Meta Ads,Familia,76.0,0,0,0.0,25945.0
+2025-11-27,Meta Ads,Penal,179.0,0,0,0.0,25497.0
+2025-11-28,Meta Ads,Familia,108.0,1,0,0.0,22255.0
+2025-11-28,Directorio web,Familia,87.0,0,0,0.0,32617.0
+2025-11-28,Directorio web,Familia,127.0,0,0,0.0,25502.0
+2025-11-28,Referido,Familia,85.0,1,1,2218000.0,0.0
+2025-11-28,Redes orgánicas,Penal,195.0,0,0,0.0,0.0
+2025-11-28,Google (búsqueda),Familia,38.0,1,1,3350000.0,33732.0
+2025-11-28,Meta Ads,Familia,180.0,0,0,0.0,24772.0
+2025-11-28,Meta Ads,Familia,441.0,1,0,0.0,21149.0
+2025-11-28,Google (búsqueda),Familia,47.0,0,0,0.0,43431.0
+2025-11-28,Google (búsqueda),Familia,39.0,0,0,0.0,37746.0
+2025-11-28,Directorio web,Penal,48.0,0,0,0.0,32656.0
+2025-11-28,Directorio web,Penal,63.0,1,1,8444000.0,29439.0
+2025-11-29,Referido,Familia,34.0,1,1,3146000.0,0.0
+2025-11-29,Meta Ads,Familia,72.0,1,0,0.0,21564.0
+2025-11-29,Referido,Penal,58.0,1,1,7729000.0,0.0
+2025-11-29,Redes orgánicas,Familia,204.0,1,0,0.0,0.0
+2025-11-29,Google (búsqueda),Familia,5.0,0,0,0.0,42281.0
+2025-11-29,Google (búsqueda),Familia,13.0,0,0,0.0,45054.0
+2025-11-29,Meta Ads,Familia,178.0,0,0,0.0,19514.0
+2025-11-30,Google (búsqueda),Familia,25.0,0,0,0.0,35394.0
+2025-11-30,Google (búsqueda),Familia,25.0,1,1,4071000.0,45559.0
+2025-11-30,Meta Ads,Familia,271.0,0,0,0.0,23372.0
+2025-11-30,Referido,Penal,59.0,0,0,0.0,0.0
+2025-11-30,Google (búsqueda),Penal,60.0,0,0,0.0,33053.0
+2025-11-30,Google (búsqueda),Penal,33.0,0,0,0.0,39344.0
+2025-11-30,Meta Ads,Familia,188.0,1,0,0.0,27900.0
+2025-12-01,Meta Ads,Penal,114.0,0,0,0.0,21377.0
+2025-12-01,Referido,Penal,64.0,1,1,6077000.0,0.0
+2025-12-01,Meta Ads,Penal,506.0,0,0,0.0,28075.0
+2025-12-01,Directorio web,Penal,111.0,1,1,7501000.0,34855.0
+2025-12-01,Directorio web,Penal,34.0,1,0,0.0,26026.0
+2025-12-01,Directorio web,Familia,3.0,0,0,0.0,26602.0
+2025-12-01,Google (búsqueda),Familia,73.0,1,0,0.0,30901.0
+2025-12-01,Redes orgánicas,Penal,329.0,1,0,0.0,0.0
+2025-12-02,Directorio web,Penal,39.0,1,1,4281000.0,33921.0
+2025-12-02,Google (búsqueda),Familia,65.0,1,0,0.0,40688.0
+2025-12-02,Google (búsqueda),Familia,143.0,0,0,0.0,32403.0
+2025-12-02,Meta Ads,Penal,59.0,1,0,0.0,25653.0
+2025-12-02,Meta Ads,Penal,89.0,0,0,0.0,20617.0
+2025-12-02,Directorio web,Penal,52.0,0,0,0.0,26834.0
+2025-12-03,Google (búsqueda),Penal,37.0,1,1,8293000.0,44941.0
+2025-12-03,Meta Ads,Familia,163.0,1,0,0.0,24633.0
+2025-12-03,Directorio web,Penal,30.0,0,0,0.0,25958.0
+2025-12-03,Redes orgánicas,Familia,26.0,0,0,0.0,0.0
+2025-12-03,Redes orgánicas,Familia,211.0,0,0,0.0,0.0
+2025-12-03,Meta Ads,Penal,87.0,0,0,0.0,24405.0
+2025-12-03,Meta Ads,Familia,205.0,1,1,4252000.0,19811.0
+2025-12-04,Directorio web,Penal,37.0,1,0,0.0,27645.0
+2025-12-04,Referido,Familia,12.0,0,0,0.0,0.0
+2025-12-04,Google (búsqueda),Familia,21.0,0,0,0.0,31391.0
+2025-12-04,Meta Ads,Familia,34.0,1,1,2906000.0,24067.0
+2025-12-04,Google (búsqueda),Familia,18.0,1,0,0.0,34137.0
+2025-12-04,Redes orgánicas,Penal,90.0,0,0,0.0,0.0
+2025-12-04,Referido,Penal,12.0,1,1,4999000.0,0.0
+2025-12-05,Google (búsqueda),Familia,53.0,0,0,0.0,43523.0
+2025-12-05,Meta Ads,Penal,57.0,0,0,0.0,26387.0
+2025-12-05,Referido,Familia,31.0,1,1,2090000.0,0.0
+2025-12-05,Directorio web,Penal,15.0,1,1,9153000.0,35437.0
+2025-12-05,Referido,Familia,24.0,1,1,2701000.0,0.0
+2025-12-05,Meta Ads,Familia,141.0,0,0,0.0,24974.0
+2025-12-05,Google (búsqueda),Familia,139.0,1,1,2501000.0,42684.0
+2025-12-06,Redes orgánicas,Familia,35.0,1,0,0.0,0.0
+2025-12-06,Meta Ads,Penal,38.0,0,0,0.0,21332.0
+2025-12-06,Meta Ads,Penal,209.0,0,0,0.0,19479.0
+2025-12-06,Referido,Penal,25.0,1,1,9867000.0,0.0
+2025-12-06,Directorio web,Familia,119.0,1,0,0.0,27597.0
+2025-12-06,Meta Ads,Penal,115.0,1,0,0.0,28307.0
+2025-12-06,Redes orgánicas,Familia,139.0,0,0,0.0,0.0
+2025-12-06,Referido,Familia,73.0,1,1,3481000.0,0.0
+2025-12-06,Google (búsqueda),Familia,35.0,0,0,0.0,34731.0
+2025-12-06,Meta Ads,Penal,171.0,0,0,0.0,21415.0
+2025-12-06,Google (búsqueda),Familia,8.0,1,1,2903000.0,39289.0
+2025-12-06,Redes orgánicas,Penal,385.0,0,0,0.0,0.0
+2025-12-06,Google (búsqueda),Penal,69.0,0,0,0.0,31316.0
+2025-12-06,Referido,Familia,63.0,1,1,4205000.0,0.0
+2025-12-07,Redes orgánicas,Penal,75.0,0,0,0.0,0.0
+2025-12-07,Meta Ads,Penal,105.0,0,0,0.0,28612.0
+2025-12-07,Redes orgánicas,Penal,31.0,0,0,0.0,0.0
+2025-12-07,Google (búsqueda),Penal,74.0,0,0,0.0,39737.0
+2025-12-07,Redes orgánicas,Penal,74.0,0,0,0.0,0.0
+2025-12-07,Meta Ads,Familia,108.0,0,0,0.0,23049.0
+2025-12-08,Referido,Familia,115.0,1,1,4370000.0,0.0
+2025-12-08,Directorio web,Familia,77.0,1,1,1946000.0,27589.0
+2025-12-08,Referido,Familia,14.0,1,1,4476000.0,0.0
+2025-12-08,Referido,Penal,54.0,1,1,7194000.0,0.0
+2025-12-08,Meta Ads,Familia,47.0,1,0,0.0,25423.0
+2025-12-08,Redes orgánicas,Familia,130.0,0,0,0.0,0.0
+2025-12-08,Referido,Penal,68.0,1,0,0.0,0.0
+2025-12-09,Redes orgánicas,Penal,243.0,1,1,4559000.0,0.0
+2025-12-09,Google (búsqueda),Penal,19.0,0,0,0.0,45337.0
+2025-12-09,Referido,Familia,39.0,1,0,0.0,0.0
+2025-12-09,Referido,Familia,76.0,1,0,0.0,0.0
+2025-12-09,Directorio web,Penal,46.0,1,1,8632000.0,31278.0
+2025-12-09,Meta Ads,Familia,167.0,1,0,0.0,22923.0
+2025-12-09,Meta Ads,Penal,129.0,1,1,7046000.0,22900.0
+2025-12-09,Redes orgánicas,Penal,304.0,0,0,0.0,0.0
+2025-12-10,Directorio web,Familia,21.0,0,0,0.0,33346.0
+2025-12-10,Referido,Penal,81.0,1,1,5518000.0,0.0
+2025-12-10,Referido,Penal,70.0,0,0,0.0,0.0
+2025-12-10,Meta Ads,Familia,206.0,1,0,0.0,22841.0
+2025-12-10,Redes orgánicas,Familia,52.0,0,0,0.0,0.0
+2025-12-10,Google (búsqueda),Familia,57.0,1,1,3168000.0,37629.0
+2025-12-10,Redes orgánicas,Penal,90.0,0,0,0.0,0.0
+2025-12-11,Redes orgánicas,Penal,190.0,0,0,0.0,0.0
+2025-12-11,Google (búsqueda),Familia,104.0,1,0,0.0,36064.0
+2025-12-11,Referido,Familia,10.0,1,1,2853000.0,0.0
+2025-12-11,Meta Ads,Familia,64.0,1,1,2234000.0,24480.0
+2025-12-11,Redes orgánicas,Penal,190.0,1,1,6035000.0,0.0
+2025-12-12,Redes orgánicas,Penal,480.0,0,0,0.0,0.0
+2025-12-12,Google (búsqueda),Familia,84.0,1,0,0.0,44152.0
+2025-12-12,Meta Ads,Familia,314.0,0,0,0.0,28250.0
+2025-12-12,Meta Ads,Penal,383.0,1,0,0.0,28369.0
+2025-12-12,Meta Ads,Penal,108.0,0,0,0.0,22715.0
+2025-12-12,Referido,Familia,9.0,1,0,0.0,0.0
+2025-12-12,Google (búsqueda),Penal,34.0,1,0,0.0,34948.0
+2025-12-12,Referido,Familia,12.0,1,1,3504000.0,0.0
+2025-12-12,Referido,Penal,54.0,1,1,8451000.0,0.0
+2025-12-12,Referido,Familia,36.0,1,1,2638000.0,0.0
+2025-12-12,Referido,Familia,13.0,1,1,3773000.0,0.0
+2025-12-12,Meta Ads,Penal,38.0,1,0,0.0,27523.0
+2025-12-12,Google (búsqueda),Familia,27.0,0,0,0.0,34553.0
+2025-12-12,Meta Ads,Penal,27.0,1,1,8121000.0,19639.0
+2025-12-13,Directorio web,Penal,40.0,1,0,0.0,24340.0
+2025-12-13,Directorio web,Penal,38.0,0,0,0.0,35761.0
+2025-12-13,Google (búsqueda),Penal,20.0,0,0,0.0,39492.0
+2025-12-13,Google (búsqueda),Penal,57.0,0,0,0.0,40434.0
+2025-12-13,Redes orgánicas,Familia,24.0,0,0,0.0,0.0
+2025-12-13,Referido,Familia,67.0,1,1,4386000.0,0.0
+2025-12-13,Referido,Penal,14.0,1,1,7683000.0,0.0
+2025-12-14,Meta Ads,Penal,370.0,0,0,0.0,19683.0
+2025-12-14,Redes orgánicas,Penal,30.0,1,0,0.0,0.0
+2025-12-14,Meta Ads,Familia,507.0,0,0,0.0,20328.0
+2025-12-14,Google (búsqueda),Penal,125.0,0,0,0.0,32162.0
+2025-12-14,Google (búsqueda),Penal,83.0,0,0,0.0,32994.0
+2025-12-14,Meta Ads,Familia,215.0,0,0,0.0,20913.0
+2025-12-14,Google (búsqueda),Familia,43.0,1,1,4927000.0,35774.0
+2025-12-14,Google (búsqueda),Familia,55.0,0,0,0.0,44882.0
+2025-12-14,Google (búsqueda),Familia,25.0,0,0,0.0,44861.0
+2025-12-14,Directorio web,Penal,44.0,0,0,0.0,35417.0
+2025-12-14,Redes orgánicas,Penal,262.0,0,0,0.0,0.0
+2025-12-14,Meta Ads,Familia,179.0,1,0,0.0,22022.0
+2025-12-15,Meta Ads,Familia,156.0,1,0,0.0,21810.0
+2025-12-15,Google (búsqueda),Familia,54.0,1,1,2855000.0,32166.0
+2025-12-15,Redes orgánicas,Familia,178.0,0,0,0.0,0.0
+2025-12-15,Meta Ads,Penal,143.0,0,0,0.0,20598.0
+2025-12-15,Google (búsqueda),Penal,9.0,1,1,4326000.0,32933.0
+2025-12-15,Meta Ads,Penal,104.0,1,0,0.0,21302.0
+2025-12-15,Meta Ads,Penal,106.0,1,1,5663000.0,27152.0
+2025-12-15,Google (búsqueda),Penal,45.0,0,0,0.0,42976.0
+2025-12-15,Meta Ads,Familia,73.0,1,0,0.0,22313.0
+2025-12-15,Referido,Familia,46.0,1,1,3590000.0,0.0
+2025-12-16,Referido,Familia,31.0,1,0,0.0,0.0
+2025-12-16,Directorio web,Penal,29.0,0,0,0.0,31927.0
+2025-12-16,Meta Ads,Familia,140.0,0,0,0.0,19384.0
+2025-12-16,Google (búsqueda),Familia,30.0,0,0,0.0,43482.0
+2025-12-16,Google (búsqueda),Familia,16.0,0,0,0.0,45414.0
+2025-12-16,Google (búsqueda),Familia,17.0,0,0,0.0,37197.0
+2025-12-16,Google (búsqueda),Penal,6.0,1,1,5915000.0,31754.0
+2025-12-16,Meta Ads,Penal,45.0,1,0,0.0,19409.0
+2025-12-16,Meta Ads,Familia,53.0,0,0,0.0,28659.0
+2025-12-16,Google (búsqueda),Penal,24.0,0,0,0.0,43895.0
+2025-12-17,Google (búsqueda),Familia,175.0,1,1,3550000.0,43706.0
+2025-12-17,Redes orgánicas,Familia,369.0,0,0,0.0,0.0
+2025-12-17,Meta Ads,Penal,346.0,1,1,5523000.0,20178.0
+2025-12-17,Google (búsqueda),Familia,66.0,0,0,0.0,44652.0
+2025-12-17,Referido,Penal,16.0,1,0,0.0,0.0
+2025-12-17,Meta Ads,Penal,128.0,1,0,0.0,20540.0
+2025-12-17,Google (búsqueda),Familia,16.0,1,0,0.0,40462.0
+2025-12-17,Meta Ads,Penal,82.0,0,0,0.0,27750.0
+2025-12-17,Redes orgánicas,Penal,79.0,0,0,0.0,0.0
+2025-12-17,Google (búsqueda),Familia,10.0,1,1,3982000.0,34808.0
+2025-12-18,Referido,Familia,28.0,1,0,0.0,0.0
+2025-12-18,Google (búsqueda),Familia,23.0,1,1,3875000.0,37109.0
+2025-12-18,Meta Ads,Familia,417.0,0,0,0.0,27244.0
+2025-12-18,Meta Ads,Penal,75.0,0,0,0.0,20337.0
+2025-12-18,Referido,Familia,28.0,1,0,0.0,0.0
+2025-12-18,Google (búsqueda),Penal,51.0,1,1,7269000.0,41400.0
+2025-12-18,Referido,Penal,61.0,1,1,4422000.0,0.0
+2025-12-18,Directorio web,Familia,25.0,1,0,0.0,33431.0
+2025-12-19,Redes orgánicas,Penal,205.0,0,0,0.0,0.0
+2025-12-19,Meta Ads,Familia,95.0,0,0,0.0,25004.0
+2025-12-19,Directorio web,Familia,79.0,0,0,0.0,28384.0
+2025-12-19,Google (búsqueda),Familia,14.0,1,0,0.0,31577.0
+2025-12-20,Google (búsqueda),Penal,13.0,1,0,0.0,32340.0
+2025-12-20,Meta Ads,Penal,83.0,1,0,0.0,21339.0
+2025-12-20,Redes orgánicas,Familia,118.0,0,0,0.0,0.0
+2025-12-20,Redes orgánicas,Familia,140.0,0,0,0.0,0.0
+2025-12-20,Referido,Penal,68.0,1,1,8708000.0,0.0
+2025-12-20,Meta Ads,Penal,160.0,0,0,0.0,24612.0
+2025-12-20,Meta Ads,Penal,118.0,0,0,0.0,24473.0
+2025-12-20,Redes orgánicas,Penal,122.0,1,0,0.0,0.0
+2025-12-21,Redes orgánicas,Penal,276.0,0,0,0.0,0.0
+2025-12-21,Referido,Familia,60.0,1,1,2889000.0,0.0
+2025-12-21,Meta Ads,Familia,119.0,0,0,0.0,23657.0
+2025-12-21,Directorio web,Penal,69.0,1,1,4944000.0,33526.0
+2025-12-21,Redes orgánicas,Familia,82.0,1,0,0.0,0.0
+2025-12-21,Google (búsqueda),Familia,7.0,1,0,0.0,37271.0
+2025-12-21,Directorio web,Familia,28.0,1,0,0.0,31328.0
+2025-12-21,Redes orgánicas,Familia,79.0,1,0,0.0,0.0
+2025-12-21,Meta Ads,Familia,110.0,0,0,0.0,22383.0
+2025-12-21,Directorio web,Penal,86.0,1,0,0.0,25063.0
+2025-12-21,Google (búsqueda),Penal,16.0,1,1,5123000.0,44580.0
+2025-12-21,Directorio web,Familia,167.0,1,1,3366000.0,26550.0
+2025-12-22,Meta Ads,Familia,96.0,1,0,0.0,24282.0
+2025-12-22,Meta Ads,Familia,55.0,1,1,2647000.0,28333.0
+2025-12-22,Meta Ads,Familia,170.0,0,0,0.0,28007.0
+2025-12-22,Google (búsqueda),Penal,18.0,0,0,0.0,35165.0
+2025-12-22,Redes orgánicas,Penal,265.0,1,1,5330000.0,0.0
+2025-12-22,Redes orgánicas,Familia,265.0,0,0,0.0,0.0
+2025-12-22,Referido,Penal,24.0,1,1,6727000.0,0.0
+2025-12-23,Redes orgánicas,Penal,234.0,0,0,0.0,0.0
+2025-12-23,Google (búsqueda),Penal,40.0,0,0,0.0,30637.0
+2025-12-23,Meta Ads,Familia,218.0,0,0,0.0,20975.0
+2025-12-23,Meta Ads,Penal,66.0,0,0,0.0,27427.0
+2025-12-23,Referido,Familia,39.0,0,0,0.0,0.0
+2025-12-23,Directorio web,Penal,12.0,1,0,0.0,33028.0
+2025-12-23,Directorio web,Familia,91.0,1,0,0.0,25151.0
+2025-12-23,Referido,Familia,5.0,0,0,0.0,0.0
+2025-12-23,Directorio web,Penal,18.0,1,0,0.0,28252.0
+2025-12-23,Meta Ads,Familia,299.0,1,0,0.0,27111.0
+2025-12-23,Meta Ads,Familia,347.0,0,0,0.0,27847.0
+2025-12-24,Meta Ads,Penal,88.0,1,0,0.0,21041.0
+2025-12-24,Google (búsqueda),Familia,21.0,1,0,0.0,39033.0
+2025-12-24,Meta Ads,Familia,125.0,0,0,0.0,25507.0
+2025-12-24,Meta Ads,Familia,50.0,0,0,0.0,27563.0
+2025-12-24,Meta Ads,Familia,96.0,0,0,0.0,23617.0
+2025-12-24,Redes orgánicas,Familia,207.0,1,1,5637000.0,0.0
+2025-12-24,Meta Ads,Penal,233.0,0,0,0.0,22745.0
+2025-12-24,Google (búsqueda),Familia,93.0,1,0,0.0,42614.0
+2025-12-24,Redes orgánicas,Penal,222.0,1,1,8118000.0,0.0
+2025-12-24,Directorio web,Penal,13.0,0,0,0.0,34755.0
+2025-12-25,Referido,Familia,54.0,1,1,1923000.0,0.0
+2025-12-25,Referido,Familia,15.0,1,1,2561000.0,0.0
+2025-12-25,Directorio web,Familia,17.0,0,0,0.0,32446.0
+2025-12-25,Meta Ads,Familia,11.0,0,0,0.0,24450.0
+2025-12-25,Meta Ads,Familia,50.0,0,0,0.0,19701.0
+2025-12-25,Meta Ads,Familia,108.0,0,0,0.0,23299.0
+2025-12-25,Redes orgánicas,Familia,77.0,0,0,0.0,0.0
+2025-12-25,Redes orgánicas,Penal,117.0,0,0,0.0,0.0
+2025-12-25,Referido,Familia,27.0,1,0,0.0,0.0
+2025-12-25,Redes orgánicas,Familia,112.0,0,0,0.0,0.0
+2025-12-25,Google (búsqueda),Penal,43.0,0,0,0.0,38911.0
+2025-12-25,Referido,Familia,73.0,0,0,0.0,0.0
+2025-12-25,Meta Ads,Familia,254.0,1,0,0.0,19360.0
+2025-12-25,Google (búsqueda),Familia,29.0,0,0,0.0,43674.0
+2025-12-25,Redes orgánicas,Familia,43.0,1,0,0.0,0.0
+2025-12-25,Directorio web,Familia,13.0,0,0,0.0,29725.0
+2025-12-25,Directorio web,Familia,52.0,0,0,0.0,26293.0
+2025-12-25,Google (búsqueda),Penal,36.0,0,0,0.0,37887.0
+2025-12-25,Directorio web,Familia,11.0,0,0,0.0,24189.0
+2025-12-26,Meta Ads,Penal,113.0,1,1,7868000.0,22476.0
+2025-12-26,Referido,Familia,50.0,1,1,3485000.0,0.0
+2025-12-26,Meta Ads,Familia,120.0,0,0,0.0,24715.0
+2025-12-26,Referido,Familia,2.0,1,1,4329000.0,0.0
+2025-12-26,Meta Ads,Familia,159.0,1,0,0.0,26474.0
+2025-12-26,Meta Ads,Familia,76.0,1,1,4556000.0,27395.0
+2025-12-26,Meta Ads,Familia,77.0,0,0,0.0,23788.0
+2025-12-26,Meta Ads,Familia,228.0,1,1,3590000.0,22164.0
+2025-12-26,Redes orgánicas,Familia,75.0,0,0,0.0,0.0
+2025-12-26,Meta Ads,Familia,117.0,0,0,0.0,24309.0
+2025-12-26,Referido,Familia,25.0,0,0,0.0,0.0
+2025-12-26,Referido,Familia,18.0,1,1,3168000.0,0.0
+2025-12-26,Referido,Penal,63.0,1,0,0.0,0.0
+2025-12-27,Meta Ads,Familia,248.0,0,0,0.0,21170.0
+2025-12-27,Google (búsqueda),Penal,6.0,0,0,0.0,41328.0
+2025-12-27,Meta Ads,Penal,161.0,0,0,0.0,27153.0
+2025-12-27,Google (búsqueda),Penal,48.0,0,0,0.0,37712.0
+2025-12-27,Google (búsqueda),Familia,38.0,1,0,0.0,35092.0
+2025-12-27,Meta Ads,Penal,103.0,0,0,0.0,22932.0
+2025-12-27,Meta Ads,Familia,451.0,0,0,0.0,21311.0
+2025-12-27,Meta Ads,Penal,207.0,1,1,5056000.0,25972.0
+2025-12-27,Meta Ads,Familia,163.0,1,1,4568000.0,27689.0
+2025-12-27,Meta Ads,Familia,61.0,0,0,0.0,23702.0
+2025-12-28,Redes orgánicas,Penal,66.0,0,0,0.0,0.0
+2025-12-28,Meta Ads,Familia,134.0,0,0,0.0,19246.0
+2025-12-28,Redes orgánicas,Penal,148.0,0,0,0.0,0.0
+2025-12-28,Referido,Penal,50.0,0,0,0.0,0.0
+2025-12-28,Meta Ads,Familia,47.0,0,0,0.0,28548.0
+2025-12-28,Meta Ads,Penal,78.0,1,0,0.0,21552.0
+2025-12-28,Referido,Penal,111.0,1,0,0.0,0.0
+2025-12-28,Meta Ads,Familia,248.0,0,0,0.0,28360.0
+2025-12-29,Meta Ads,Penal,177.0,1,1,7805000.0,27767.0
+2025-12-29,Referido,Familia,9.0,1,1,4825000.0,0.0
+2025-12-29,Meta Ads,Familia,237.0,0,0,0.0,24409.0
+2025-12-29,Referido,Familia,63.0,1,1,5690000.0,0.0
+2025-12-29,Meta Ads,Penal,140.0,1,0,0.0,25294.0
+2025-12-29,Referido,Familia,50.0,1,1,5177000.0,0.0
+2025-12-30,Meta Ads,Familia,203.0,0,0,0.0,27654.0
+2025-12-30,Directorio web,Familia,13.0,1,0,0.0,25426.0
+2025-12-30,Referido,Penal,34.0,1,0,0.0,0.0
+2025-12-30,Directorio web,Penal,58.0,1,0,0.0,33116.0
+2025-12-30,Google (búsqueda),Familia,36.0,1,1,3567000.0,36425.0
+2025-12-30,Meta Ads,Familia,126.0,0,0,0.0,23015.0
+2025-12-30,Meta Ads,Familia,133.0,0,0,0.0,20280.0
+2025-12-31,Google (búsqueda),Penal,33.0,0,0,0.0,38842.0
+2025-12-31,Google (búsqueda),Penal,38.0,1,1,5389000.0,45089.0
+2025-12-31,Redes orgánicas,Familia,132.0,0,0,0.0,0.0
+2025-12-31,Meta Ads,Familia,177.0,1,1,3286000.0,26568.0
+2025-12-31,Meta Ads,Familia,27.0,1,1,3389000.0,25481.0
