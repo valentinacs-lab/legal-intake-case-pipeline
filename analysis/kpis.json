@@ -1,0 +1,10 @@
+{
+ "leads": 3200,
+ "consultas": 1578,
+ "contratos": 717,
+ "conv": 0.2240625,
+ "honorarios": 3593081000.0,
+ "costo": 65318522.0,
+ "pct_resp_gt4": 0.081875,
+ "resp_med": 71.0
+}
