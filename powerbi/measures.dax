@@ -1,0 +1,6 @@
+Leads = COUNTROWS(leads)
+Contratos = SUM(leads[contrato])
+% Contratación = DIVIDE([Contratos],[Leads])
+Honorarios COP = SUM(leads[honorarios_cop])
+Costo por contrato = DIVIDE(SUM(leads[costo_lead_cop]),[Contratos])
+% Contratación respuesta > 4 h = CALCULATE([% Contratación],leads[tiempo_respuesta_min]>240)
